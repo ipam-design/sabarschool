@@ -1,27 +1,35 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#6C3DD6">
-  <link rel="icon" href="data:,">
-  <title>@yield('title', 'Edukids — Better Future for Your Kids')</title>
+  <link rel="icon" href="{{ asset('assets/sabar-logo.jpg') }}">
+  <title>@yield('title', 'Sekolah Alam Baturraden (SABar) — Belajar Bersama Alam')</title>
+  <script>
+    (function () {
+      var saved = localStorage.getItem('sabar-theme');
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+    })();
+  </script>
   <link rel="stylesheet" href="{{ asset('css/theme.css') }}">
   <link rel="stylesheet" href="{{ asset('css/app.css') }}">
   @stack('styles')
   <script src="{{ asset('app.js') }}" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Lewati ke konten utama</a>
 <main class="page-frame @yield('page-class')">
-  @hasSection('hero')
-  <section class="hero" data-spec-id="section-01">
-    <x-site-header />
-    @yield('hero')
-  </section>
-  @else
-    <x-site-header />
-  @endif
-  @yield('content')
+  <x-site-header />
+  <div id="main-content" tabindex="-1">
+    @hasSection('hero')
+      <section class="hero" data-spec-id="section-01">
+        @yield('hero')
+      </section>
+    @endif
+    @yield('content')
+  </div>
   <x-site-footer />
 </main>
 </body>
