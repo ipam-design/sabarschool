@@ -1,0 +1,56 @@
+[
+  {
+    "name": "desktop",
+    "status": 200,
+    "url": "http://127.0.0.1:8000/persyaratan",
+    "checks": {
+      "title": "PERSYARATAN\nPENDAFTARAN",
+      "header": true,
+      "footer": true,
+      "listItems": 9,
+      "imageLoaded": true,
+      "horizontalOverflow": false,
+      "pageWidth": 680,
+      "pageHeight": 1048,
+      "fontHeading": "Georgia, \"Times New Roman\", serif",
+      "fontBody": "Arial, sans-serif"
+    },
+    "errors": []
+  },
+  {
+    "name": "mobile",
+    "status": 200,
+    "url": "http://127.0.0.1:8000/persyaratan",
+    "checks": {
+      "title": "PERSYARATAN\nPENDAFTARAN",
+      "header": true,
+      "footer": true,
+      "listItems": 9,
+      "imageLoaded": true,
+      "horizontalOverflow": false,
+      "pageWidth": 358,
+      "pageHeight": 1322,
+      "fontHeading": "Georgia, \"Times New Roman\", serif",
+      "fontBody": "Arial, sans-serif"
+    },
+    "errors": []
+  },
+  {
+    "name": "home",
+    "status": 200,
+    "url": "http://127.0.0.1:8000/",
+    "checks": {
+      "title": "Better Future For Your Kids\n◦",
+      "header": true,
+      "footer": true,
+      "listItems": 0,
+      "imageLoaded": true,
+      "horizontalOverflow": false,
+      "pageWidth": 680,
+      "pageHeight": 2397,
+      "fontHeading": "Georgia, \"Times New Roman\", serif",
+      "fontBody": "Arial, sans-serif"
+    },
+    "errors": []
+  }
+]

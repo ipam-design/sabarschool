@@ -1,0 +1,812 @@
+[
+  {
+    "file": "cara-belajar-belajar-dengan-tangan.md",
+    "title": "Belajar lewat pengalaman",
+    "source_url": "https://sabar.sch.id/cara-belajar/belajar-dengan-tangan",
+    "type": "cara-belajar",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 934
+  },
+  {
+    "file": "cara-belajar-berkebun.md",
+    "title": "Berkebun",
+    "source_url": "https://sabar.sch.id/cara-belajar/berkebun",
+    "type": "cara-belajar",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 744
+  },
+  {
+    "file": "cara-belajar-bermain-peran.md",
+    "title": "Bermain peran",
+    "source_url": "https://sabar.sch.id/cara-belajar/bermain-peran",
+    "type": "cara-belajar",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 751
+  },
+  {
+    "file": "cara-belajar-bukan-hanya-nilai-rapor.md",
+    "title": "Lebih dari nilai rapor",
+    "source_url": "https://sabar.sch.id/cara-belajar/bukan-hanya-nilai-rapor",
+    "type": "cara-belajar",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 874
+  },
+  {
+    "file": "cara-belajar-discover-the-great-in-you.md",
+    "title": "discover the great in you",
+    "source_url": "https://sabar.sch.id/cara-belajar/discover-the-great-in-you",
+    "type": "cara-belajar",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 807
+  },
+  {
+    "file": "cara-belajar-mengurus-diri-sendiri.md",
+    "title": "Mengurus diri",
+    "source_url": "https://sabar.sch.id/cara-belajar/mengurus-diri-sendiri",
+    "type": "cara-belajar",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 803
+  },
+  {
+    "file": "cara-belajar-merawat-fitrah.md",
+    "title": "Merawat Fitrah",
+    "source_url": "https://sabar.sch.id/cara-belajar/merawat-fitrah",
+    "type": "cara-belajar",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 966
+  },
+  {
+    "file": "cara-belajar-pagi-dimulai-dengan-adab.md",
+    "title": "Dimulai dari adab",
+    "source_url": "https://sabar.sch.id/cara-belajar/pagi-dimulai-dengan-adab",
+    "type": "cara-belajar",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 863
+  },
+  {
+    "file": "cara-belajar-piring-tidak-hilang-sendiri.md",
+    "title": "Mencuci piring sendiri",
+    "source_url": "https://sabar.sch.id/cara-belajar/piring-tidak-hilang-sendiri",
+    "type": "cara-belajar",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 902
+  },
+  {
+    "file": "cara-belajar-sehari-bersama-sobat-sabar.md",
+    "title": "Alur sehari",
+    "source_url": "https://sabar.sch.id/cara-belajar/sehari-bersama-sobat-sabar",
+    "type": "cara-belajar",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 959
+  },
+  {
+    "file": "cara-belajar-setiap-anak-berbeda.md",
+    "title": "Setiap anak berharga",
+    "source_url": "https://sabar.sch.id/cara-belajar/setiap-anak-berbeda",
+    "type": "cara-belajar",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 1077
+  },
+  {
+    "file": "cara-belajar-tidak-selalu-di-balik-meja.md",
+    "title": "Belajar di luar kelas",
+    "source_url": "https://sabar.sch.id/cara-belajar/tidak-selalu-di-balik-meja",
+    "type": "cara-belajar",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 1077
+  },
+  {
+    "file": "cara-belajar-wellbeing-school.md",
+    "title": "wellbeing school",
+    "source_url": "https://sabar.sch.id/cara-belajar/wellbeing-school",
+    "type": "cara-belajar",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 912
+  },
+  {
+    "file": "english-club-project.md",
+    "title": "English Club",
+    "source_url": "https://sabar.sch.id/english-club-project",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 510
+  },
+  {
+    "file": "inklusi-belajar-bersama.md",
+    "title": "belajar Bersama",
+    "source_url": "https://sabar.sch.id/inklusi/belajar-bersama",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 867
+  },
+  {
+    "file": "inklusi-kemandirian-bermakna.md",
+    "title": "Menuju Mandiri",
+    "source_url": "https://sabar.sch.id/inklusi/kemandirian-bermakna",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 830
+  },
+  {
+    "file": "inklusi-pendidikan-dan-terapi.md",
+    "title": "pendidikan & Terapi",
+    "source_url": "https://sabar.sch.id/inklusi/pendidikan-dan-terapi",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 871
+  },
+  {
+    "file": "inklusi-sangat.md",
+    "title": "Sangat SABar",
+    "source_url": "https://sabar.sch.id/inklusi/sangat",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 1017
+  },
+  {
+    "file": "inklusi-unit-kemandirian.md",
+    "title": "Unit Kemandirian",
+    "source_url": "https://sabar.sch.id/inklusi/unit-kemandirian",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 979
+  },
+  {
+    "file": "inklusi.md",
+    "title": "Sekolah Untuk Semua",
+    "source_url": "https://sabar.sch.id/inklusi",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 777
+  },
+  {
+    "file": "kurikulum-akhlak-sebagai-pijakan.md",
+    "title": "akhlak sebagai pijakan",
+    "source_url": "https://sabar.sch.id/kurikulum/akhlak-sebagai-pijakan",
+    "type": "Kurikulum",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 870
+  },
+  {
+    "file": "kurikulum-bertumbuh-bersama-al-quran.md",
+    "title": "Bersama Al-Quran",
+    "source_url": "https://sabar.sch.id/kurikulum/bertumbuh-bersama-al-quran",
+    "type": "Kurikulum",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 920
+  },
+  {
+    "file": "kurikulum-empat-pilar.md",
+    "title": "Empat pilar",
+    "source_url": "https://sabar.sch.id/kurikulum/empat-pilar",
+    "type": "Kurikulum",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 909
+  },
+  {
+    "file": "kurikulum-penilaian-dan-progress-report.md",
+    "title": "Penilaian Tanpa Ranking",
+    "source_url": "https://sabar.sch.id/kurikulum/penilaian-dan-progress-report",
+    "type": "Kurikulum",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 967
+  },
+  {
+    "file": "kurikulum-pilar-akhlak.md",
+    "title": "Pilar akhlak",
+    "source_url": "https://sabar.sch.id/kurikulum/pilar-akhlak",
+    "type": "Kurikulum",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 844
+  },
+  {
+    "file": "kurikulum-pilar-bisnis.md",
+    "title": "Pilar bisnis",
+    "source_url": "https://sabar.sch.id/kurikulum/pilar-bisnis",
+    "type": "Kurikulum",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 880
+  },
+  {
+    "file": "kurikulum-pilar-leadership.md",
+    "title": "Pilar leadership",
+    "source_url": "https://sabar.sch.id/kurikulum/pilar-leadership",
+    "type": "Kurikulum",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 910
+  },
+  {
+    "file": "kurikulum-pilar-logika.md",
+    "title": "Pilar logika",
+    "source_url": "https://sabar.sch.id/kurikulum/pilar-logika",
+    "type": "Kurikulum",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 836
+  },
+  {
+    "file": "kurikulum-target-qurani.md",
+    "title": "target Qur'ani",
+    "source_url": "https://sabar.sch.id/kurikulum/target-qurani",
+    "type": "Kurikulum",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 905
+  },
+  {
+    "file": "kurikulum-tidak-hanya-menghafal.md",
+    "title": "Menghafal & Mengamalkan",
+    "source_url": "https://sabar.sch.id/kurikulum/tidak-hanya-menghafal",
+    "type": "Kurikulum",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 913
+  },
+  {
+    "file": "lulusan.md",
+    "title": "Profil Lulusan",
+    "source_url": "https://sabar.sch.id/lulusan",
+    "type": "mengenal",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 836
+  },
+  {
+    "file": "mengenal-apa-itu-sekolah-alam.md",
+    "title": "konsep sekolah alam",
+    "source_url": "https://sabar.sch.id/mengenal/apa-itu-sekolah-alam",
+    "type": "mengenal",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 902
+  },
+  {
+    "file": "mengenal-dalam-angka.md",
+    "title": "SABar dalam angka",
+    "source_url": "https://sabar.sch.id/mengenal/dalam-angka",
+    "type": "mengenal",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 384
+  },
+  {
+    "file": "mengenal-legalitas.md",
+    "title": "Legalitas & Akreditasi",
+    "source_url": "https://sabar.sch.id/mengenal/legalitas",
+    "type": "mengenal",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 947
+  },
+  {
+    "file": "mengenal-mengapa-sekolah-alam.md",
+    "title": "Mengapa sekolah alam",
+    "source_url": "https://sabar.sch.id/mengenal/mengapa-sekolah-alam",
+    "type": "mengenal",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 984
+  },
+  {
+    "file": "mengenal-perjalanan.md",
+    "title": "Sejarah SABar",
+    "source_url": "https://sabar.sch.id/mengenal/perjalanan",
+    "type": "mengenal",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 837
+  },
+  {
+    "file": "mengenal-sabar-hari-ini.md",
+    "title": "SABar hari inI",
+    "source_url": "https://sabar.sch.id/mengenal/sabar-hari-ini",
+    "type": "mengenal",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 1135
+  },
+  {
+    "file": "mengenal-visi-misi-nilai.md",
+    "title": "Visi, Misi dan Nilai",
+    "source_url": "https://sabar.sch.id/mengenal/visi-misi-nilai",
+    "type": "mengenal",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 1021
+  },
+  {
+    "file": "mengenal-yayasan.md",
+    "title": "Yayasan pengelola",
+    "source_url": "https://sabar.sch.id/mengenal/yayasan",
+    "type": "mengenal",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 897
+  },
+  {
+    "file": "mengenal.md",
+    "title": "Mengenal Sabar",
+    "source_url": "https://sabar.sch.id/mengenal",
+    "type": "mengenal",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 791
+  },
+  {
+    "file": "orang-tua-family-day-dan-family-camp.md",
+    "title": "Family Day & Camp",
+    "source_url": "https://sabar.sch.id/orang-tua/family-day-dan-family-camp",
+    "type": "Wali murid & PPDB",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 679
+  },
+  {
+    "file": "orang-tua-parent-day.md",
+    "title": "Parent Day",
+    "source_url": "https://sabar.sch.id/orang-tua/parent-day",
+    "type": "Wali murid & PPDB",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 700
+  },
+  {
+    "file": "orang-tua-progress-report.md",
+    "title": "Progress Report",
+    "source_url": "https://sabar.sch.id/orang-tua/progress-report",
+    "type": "Wali murid & PPDB",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 734
+  },
+  {
+    "file": "orang-tua-sekolah-orang-tua.md",
+    "title": "Sekolah Orang Tua SABar (SOS)",
+    "source_url": "https://sabar.sch.id/orang-tua/sekolah-orang-tua",
+    "type": "Wali murid & PPDB",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 719
+  },
+  {
+    "file": "orang-tua-tapake-ramane.md",
+    "title": "Tapake Ramane",
+    "source_url": "https://sabar.sch.id/orang-tua/tapake-ramane",
+    "type": "Wali murid & PPDB",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 713
+  },
+  {
+    "file": "orang-tua.md",
+    "title": "Peran Orang Tua",
+    "source_url": "https://sabar.sch.id/orang-tua",
+    "type": "Wali murid & PPDB",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 626
+  },
+  {
+    "file": "program-alam-laboratorium.md",
+    "title": "Laboratorium Alam",
+    "source_url": "https://sabar.sch.id/program/alam-laboratorium",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 982
+  },
+  {
+    "file": "program-bahasa-inggris.md",
+    "title": "Sabtu Berbahasa Inggris",
+    "source_url": "https://sabar.sch.id/program/bahasa-inggris",
+    "type": "Program",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 827
+  },
+  {
+    "file": "program-belajar-dari-masyarakat.md",
+    "title": "belajar Dari Masyarakat",
+    "source_url": "https://sabar.sch.id/program/belajar-dari-masyarakat",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 869
+  },
+  {
+    "file": "program-camping-dan-sekolah-malam.md",
+    "title": "Camping & sekolah malam",
+    "source_url": "https://sabar.sch.id/program/camping-dan-sekolah-malam",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 786
+  },
+  {
+    "file": "program-capturing-talent.md",
+    "title": "capturing Talent",
+    "source_url": "https://sabar.sch.id/program/capturing-talent",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 932
+  },
+  {
+    "file": "program-dari-dibantu-menjadi-bisa.md",
+    "title": "Dari Dibantu Jadi Bisa",
+    "source_url": "https://sabar.sch.id/program/dari-dibantu-menjadi-bisa",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 880
+  },
+  {
+    "file": "program-entrepreneurship.md",
+    "title": "Entrepreneurship",
+    "source_url": "https://sabar.sch.id/program/entrepreneurship",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 917
+  },
+  {
+    "file": "program-festival-budaya.md",
+    "title": "Festival Budaya",
+    "source_url": "https://sabar.sch.id/program/festival-budaya",
+    "type": "Program",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 860
+  },
+  {
+    "file": "program-festival-talent.md",
+    "title": "Pentas Akhir Tahun",
+    "source_url": "https://sabar.sch.id/program/festival-talent",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 911
+  },
+  {
+    "file": "program-kemandirian-hal-kecil.md",
+    "title": "Mulai Dari Hal Kecil",
+    "source_url": "https://sabar.sch.id/program/kemandirian-hal-kecil",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 798
+  },
+  {
+    "file": "program-learn-to-maestro.md",
+    "title": "Learn From Maestro",
+    "source_url": "https://sabar.sch.id/program/learn-to-maestro",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 903
+  },
+  {
+    "file": "program-life-skill-bertumbuh.md",
+    "title": "Life Skill per Usia",
+    "source_url": "https://sabar.sch.id/program/life-skill-bertumbuh",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 937
+  },
+  {
+    "file": "program-life-skill.md",
+    "title": "Mengapa Life skill?",
+    "source_url": "https://sabar.sch.id/program/life-skill",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 838
+  },
+  {
+    "file": "program-magang.md",
+    "title": "Magang",
+    "source_url": "https://sabar.sch.id/program/magang",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 857
+  },
+  {
+    "file": "program-market-day.md",
+    "title": "Market Day",
+    "source_url": "https://sabar.sch.id/program/market-day",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 878
+  },
+  {
+    "file": "program-melampaui-batas-sekolah.md",
+    "title": "Belajar di Luar Sekolah",
+    "source_url": "https://sabar.sch.id/program/melampaui-batas-sekolah",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 765
+  },
+  {
+    "file": "program-memasak-mencuci-berkebun.md",
+    "title": "Memasak & Berkebun",
+    "source_url": "https://sabar.sch.id/program/memasak-mencuci-berkebun",
+    "type": "Program",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 985
+  },
+  {
+    "file": "program-membuat-menawarkan-bertanggung-jawab.md",
+    "title": "Membuat & Menawarkan",
+    "source_url": "https://sabar.sch.id/program/membuat-menawarkan-bertanggung-jawab",
+    "type": "Program",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 946
+  },
+  {
+    "file": "program-minat-bakat.md",
+    "title": "Setiap Anak Hebat",
+    "source_url": "https://sabar.sch.id/program/minat-bakat",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 1015
+  },
+  {
+    "file": "program-outbound.md",
+    "title": "outbound",
+    "source_url": "https://sabar.sch.id/program/outbound",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 842
+  },
+  {
+    "file": "program-outing-live-in-backpacker.md",
+    "title": "Outing & Live-in",
+    "source_url": "https://sabar.sch.id/program/outing-live-in-backpacker",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 831
+  },
+  {
+    "file": "program-project-dan-portfolio.md",
+    "title": "Project & Portofolio",
+    "source_url": "https://sabar.sch.id/program/project-dan-portfolio",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 736
+  },
+  {
+    "file": "program-ruang-bersuara.md",
+    "title": "Ruang Bersuara",
+    "source_url": "https://sabar.sch.id/program/ruang-bersuara",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 970
+  },
+  {
+    "file": "program-satu-tahun-bersama-sabar.md",
+    "title": "Setahun di SABar",
+    "source_url": "https://sabar.sch.id/program/satu-tahun-bersama-sabar",
+    "type": "Program",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 772
+  },
+  {
+    "file": "program-trekking-mountaineering-survival.md",
+    "title": "Trekking & Survival",
+    "source_url": "https://sabar.sch.id/program/trekking-mountaineering-survival",
+    "type": "Program",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 756
+  },
+  {
+    "file": "sekilas.md",
+    "title": "Sekilas",
+    "source_url": "https://sabar.sch.id/mengenal/satu-pandangan",
+    "type": "mengenal",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 1109
+  },
+  {
+    "file": "selamat-datang.md",
+    "title": "Selamat datang",
+    "source_url": "https://sabar.sch.id/mengenal/selamat-datang",
+    "type": "mengenal",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 976
+  },
+  {
+    "file": "spmb-biaya.md",
+    "title": "Biaya Sekolah",
+    "source_url": "https://sabar.sch.id/spmb/biaya",
+    "type": "Wali murid & PPDB",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 613
+  },
+  {
+    "file": "spmb-faq.md",
+    "title": "Tanya Jawab",
+    "source_url": "https://sabar.sch.id/spmb/faq",
+    "type": "Wali murid & PPDB",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 1080
+  },
+  {
+    "file": "spmb-murid-pindahan.md",
+    "title": "Murid Pindahan",
+    "source_url": "https://sabar.sch.id/spmb/murid-pindahan",
+    "type": "Wali murid & PPDB",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 819
+  },
+  {
+    "file": "unit-sabar-learning-centre.md",
+    "title": "SABar Learning Centre (Cilacap)",
+    "source_url": "https://sabar.sch.id/unit/sabar-learning-centre",
+    "type": "Unit & Jenjang",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 1023
+  },
+  {
+    "file": "unit-sd.md",
+    "title": "SD Alam Baturraden",
+    "source_url": "https://sabar.sch.id/unit/sd",
+    "type": "Unit & Jenjang",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 1134
+  },
+  {
+    "file": "unit-sekolah-kemandirian.md",
+    "title": "Sekolah Kemandirian",
+    "source_url": "https://sabar.sch.id/unit/sekolah-kemandirian",
+    "type": "Unit & Jenjang",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 1103
+  },
+  {
+    "file": "unit-sekolah-menengah.md",
+    "title": "Sekolah Menengah Alam",
+    "source_url": "https://sabar.sch.id/unit/sekolah-menengah",
+    "type": "Unit & Jenjang",
+    "status": "needs_human_rewrite",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 1220
+  },
+  {
+    "file": "unit-tk.md",
+    "title": "Play Group & TK Alam Baturraden",
+    "source_url": "https://sabar.sch.id/unit/tk",
+    "type": "Unit & Jenjang",
+    "status": "needs_review",
+    "rewritten": "2026-12-03",
+    "rewriter": "muse-spark-1.3",
+    "words": 1196
+  }
+]

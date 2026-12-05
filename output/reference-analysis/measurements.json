@@ -1,0 +1,3556 @@
+{
+  "schema_version": "3.0",
+  "source": "reference.png",
+  "source_metadata": {
+    "file": "reference.png",
+    "image_size_px": [
+      752,
+      2474
+    ],
+    "css_viewport_estimate_px": [
+      752,
+      2474
+    ],
+    "dpr": 1.0
+  },
+  "coordinate_system": {
+    "origin": "top_left",
+    "bbox_order": "[x1, y1, x2, y2]",
+    "pixel_endpoint": "x2/y2 exclusive",
+    "image_units": "source image pixels",
+    "css_units": "estimated CSS pixels = image pixels / DPR",
+    "dpr_is_user_supplied": true
+  },
+  "measurement_authority": {
+    "measured_from_pixels": [
+      "image dimensions",
+      "sampled palette clusters",
+      "candidate surface bounds",
+      "text-line candidate bounds",
+      "row-region transitions"
+    ],
+    "heuristic_candidates": [
+      "background role",
+      "surface classification",
+      "font-size scale",
+      "spacing patterns",
+      "section boundaries",
+      "corner-radius proxy"
+    ],
+    "not_recoverable_from_screenshot": [
+      "original DOM",
+      "original CSS declarations",
+      "exact font family",
+      "hidden interaction states",
+      "responsive breakpoints"
+    ]
+  },
+  "image_size_px": [
+    752,
+    2474
+  ],
+  "css_viewport_estimate_px": [
+    752,
+    2474
+  ],
+  "dpr": 1.0,
+  "background": {
+    "candidate_hex": "#231C31",
+    "perimeter_median_hex": "#231C31",
+    "confidence": "medium; assumes page background reaches screenshot perimeter"
+  },
+  "palette": [
+    {
+      "hex": "#F4F1FC",
+      "share": 0.3339,
+      "luminance": 242.3,
+      "chroma": 11.5,
+      "suggested_role": "light_surface_or_background"
+    },
+    {
+      "hex": "#231C31",
+      "share": 0.1285,
+      "luminance": 31.3,
+      "chroma": 20.3,
+      "suggested_role": "dark_ink_or_surface"
+    },
+    {
+      "hex": "#F9F7FE",
+      "share": 0.1158,
+      "luminance": 248.2,
+      "chroma": 6.6,
+      "suggested_role": "light_surface_or_background"
+    },
+    {
+      "hex": "#FEFDFF",
+      "share": 0.0695,
+      "luminance": 253.4,
+      "chroma": 1.5,
+      "suggested_role": "light_surface_or_background"
+    },
+    {
+      "hex": "#1A0742",
+      "share": 0.0626,
+      "luminance": 15.6,
+      "chroma": 59.1,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#28164C",
+      "share": 0.0572,
+      "luminance": 29.5,
+      "chroma": 53.8,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#FDD15B",
+      "share": 0.0336,
+      "luminance": 210.0,
+      "chroma": 161.9,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#352657",
+      "share": 0.0271,
+      "luminance": 44.7,
+      "chroma": 49.1,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#FE7C53",
+      "share": 0.0207,
+      "luminance": 148.8,
+      "chroma": 171.2,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#E6E2EC",
+      "share": 0.015,
+      "luminance": 227.7,
+      "chroma": 9.5,
+      "suggested_role": "light_surface_or_background"
+    },
+    {
+      "hex": "#090513",
+      "share": 0.0146,
+      "luminance": 7.1,
+      "chroma": 14.0,
+      "suggested_role": "dark_ink_or_surface"
+    },
+    {
+      "hex": "#CFCBD3",
+      "share": 0.0111,
+      "luminance": 204.3,
+      "chroma": 8.7,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#C67738",
+      "share": 0.0104,
+      "luminance": 131.4,
+      "chroma": 142.4,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#6C3DD6",
+      "share": 0.0087,
+      "luminance": 81.9,
+      "chroma": 152.9,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#E1A139",
+      "share": 0.0087,
+      "luminance": 167.4,
+      "chroma": 168.9,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#6C637E",
+      "share": 0.0077,
+      "luminance": 103.0,
+      "chroma": 26.6,
+      "suggested_role": "neutral_border_or_text"
+    },
+    {
+      "hex": "#382415",
+      "share": 0.0077,
+      "luminance": 39.0,
+      "chroma": 34.6,
+      "suggested_role": "dark_ink_or_surface"
+    },
+    {
+      "hex": "#D8A285",
+      "share": 0.0068,
+      "luminance": 171.1,
+      "chroma": 83.0,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#6A311E",
+      "share": 0.0063,
+      "luminance": 59.6,
+      "chroma": 75.4,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#B6A8BD",
+      "share": 0.0061,
+      "luminance": 172.2,
+      "chroma": 21.1,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#BD8266",
+      "share": 0.0058,
+      "luminance": 140.8,
+      "chroma": 87.4,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#91613F",
+      "share": 0.0057,
+      "luminance": 104.9,
+      "chroma": 81.3,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#5A5740",
+      "share": 0.0055,
+      "luminance": 86.0,
+      "chroma": 26.9,
+      "suggested_role": "neutral_border_or_text"
+    },
+    {
+      "hex": "#EBC8A4",
+      "share": 0.0053,
+      "luminance": 205.0,
+      "chroma": 71.0,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#92889E",
+      "share": 0.0053,
+      "luminance": 139.9,
+      "chroma": 21.9,
+      "suggested_role": "neutral_border_or_text"
+    },
+    {
+      "hex": "#24B9F9",
+      "share": 0.004,
+      "luminance": 157.6,
+      "chroma": 212.8,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#3AB495",
+      "share": 0.004,
+      "luminance": 151.8,
+      "chroma": 122.5,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#67BD41",
+      "share": 0.0032,
+      "luminance": 161.7,
+      "chroma": 124.2,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#AAC15A",
+      "share": 0.0026,
+      "luminance": 180.5,
+      "chroma": 102.8,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#1869B5",
+      "share": 0.0025,
+      "luminance": 93.1,
+      "chroma": 157.1,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#1B6A55",
+      "share": 0.0022,
+      "luminance": 87.9,
+      "chroma": 79.6,
+      "suggested_role": "accent_or_colored_surface"
+    },
+    {
+      "hex": "#CD2E23",
+      "share": 0.0019,
+      "luminance": 79.1,
+      "chroma": 170.3,
+      "suggested_role": "accent_or_colored_surface"
+    }
+  ],
+  "surfaces": [
+    {
+      "bbox_px": [
+        38,
+        38,
+        718,
+        2440
+      ],
+      "bbox_css_px": [
+        38.0,
+        38.0,
+        718.0,
+        2440.0
+      ],
+      "size_css_px": [
+        680.0,
+        2402.0
+      ],
+      "area_share": 0.8779,
+      "aspect_ratio": 0.28,
+      "fill_color_median": "#F5F1FD",
+      "perimeter_color_median": "#282136",
+      "perimeter_fill_deltaE_approx": 207.2,
+      "fill_variation": 84.2,
+      "corner_cut_in_proxy_css_px": 0.0,
+      "confidence": 0.6,
+      "note": "candidate surface; confirm this contour is a card/container"
+    }
+  ],
+  "crop_manifest_path": "output/reference-analysis/crop_manifest.json",
+  "crop_manifest": {
+    "schema_version": "1.0",
+    "source": "references/reference.png",
+    "image_size_px": [
+      752,
+      2474
+    ],
+    "dpr": 1,
+    "coordinate_convention": "bbox is [x1, y1, x2, y2], origin at top-left, x2/y2 exclusive",
+    "crops": [
+      {
+        "id": "full-page",
+        "type": "reference",
+        "file": "references/reference.png",
+        "bbox_px": [
+          0,
+          0,
+          752,
+          2474
+        ],
+        "semantic_label": "full screenshot"
+      },
+      {
+        "id": "section-01",
+        "type": "section",
+        "file": "output/crops/sections/section-01.png",
+        "bbox_px": [
+          0,
+          0,
+          752,
+          476
+        ],
+        "content_bbox_px": [
+          0,
+          0,
+          752,
+          464
+        ],
+        "bbox_css_px": [
+          0,
+          0,
+          752,
+          476
+        ],
+        "confidence": 0.35,
+        "semantic_label": null,
+        "parent": "full-page"
+      },
+      {
+        "id": "section-02",
+        "type": "section",
+        "file": "output/crops/sections/section-02.png",
+        "bbox_px": [
+          0,
+          452,
+          752,
+          601
+        ],
+        "content_bbox_px": [
+          0,
+          464,
+          752,
+          589
+        ],
+        "bbox_css_px": [
+          0,
+          452,
+          752,
+          601
+        ],
+        "confidence": 0.85,
+        "semantic_label": null,
+        "parent": "full-page"
+      },
+      {
+        "id": "section-03",
+        "type": "section",
+        "file": "output/crops/sections/section-03.png",
+        "bbox_px": [
+          0,
+          577,
+          752,
+          744
+        ],
+        "content_bbox_px": [
+          0,
+          589,
+          752,
+          732
+        ],
+        "bbox_css_px": [
+          0,
+          577,
+          752,
+          744
+        ],
+        "confidence": 0.85,
+        "semantic_label": null,
+        "parent": "full-page"
+      },
+      {
+        "id": "section-04",
+        "type": "section",
+        "file": "output/crops/sections/section-04.png",
+        "bbox_px": [
+          0,
+          720,
+          752,
+          902
+        ],
+        "content_bbox_px": [
+          0,
+          732,
+          752,
+          890
+        ],
+        "bbox_css_px": [
+          0,
+          720,
+          752,
+          902
+        ],
+        "confidence": 0.83,
+        "semantic_label": null,
+        "parent": "full-page"
+      },
+      {
+        "id": "section-05",
+        "type": "section",
+        "file": "output/crops/sections/section-05.png",
+        "bbox_px": [
+          0,
+          878,
+          752,
+          1268
+        ],
+        "content_bbox_px": [
+          0,
+          890,
+          752,
+          1256
+        ],
+        "bbox_css_px": [
+          0,
+          878,
+          752,
+          1268
+        ],
+        "confidence": 0.85,
+        "semantic_label": null,
+        "parent": "full-page"
+      },
+      {
+        "id": "section-06",
+        "type": "section",
+        "file": "output/crops/sections/section-06.png",
+        "bbox_px": [
+          0,
+          1244,
+          752,
+          1461
+        ],
+        "content_bbox_px": [
+          0,
+          1256,
+          752,
+          1449
+        ],
+        "bbox_css_px": [
+          0,
+          1244,
+          752,
+          1461
+        ],
+        "confidence": 0.78,
+        "semantic_label": null,
+        "parent": "full-page"
+      },
+      {
+        "id": "section-07",
+        "type": "section",
+        "file": "output/crops/sections/section-07.png",
+        "bbox_px": [
+          0,
+          1437,
+          752,
+          1779
+        ],
+        "content_bbox_px": [
+          0,
+          1449,
+          752,
+          1767
+        ],
+        "bbox_css_px": [
+          0,
+          1437,
+          752,
+          1779
+        ],
+        "confidence": 0.79,
+        "semantic_label": null,
+        "parent": "full-page"
+      },
+      {
+        "id": "section-08",
+        "type": "section",
+        "file": "output/crops/sections/section-08.png",
+        "bbox_px": [
+          0,
+          1755,
+          752,
+          2029
+        ],
+        "content_bbox_px": [
+          0,
+          1767,
+          752,
+          2017
+        ],
+        "bbox_css_px": [
+          0,
+          1755,
+          752,
+          2029
+        ],
+        "confidence": 0.57,
+        "semantic_label": null,
+        "parent": "full-page"
+      },
+      {
+        "id": "section-09",
+        "type": "section",
+        "file": "output/crops/sections/section-09.png",
+        "bbox_px": [
+          0,
+          2005,
+          752,
+          2202
+        ],
+        "content_bbox_px": [
+          0,
+          2017,
+          752,
+          2190
+        ],
+        "bbox_css_px": [
+          0,
+          2005,
+          752,
+          2202
+        ],
+        "confidence": 0.74,
+        "semantic_label": null,
+        "parent": "full-page"
+      },
+      {
+        "id": "section-10",
+        "type": "section",
+        "file": "output/crops/sections/section-10.png",
+        "bbox_px": [
+          0,
+          2178,
+          752,
+          2474
+        ],
+        "content_bbox_px": [
+          0,
+          2190,
+          752,
+          2474
+        ],
+        "bbox_css_px": [
+          0,
+          2178,
+          752,
+          2474
+        ],
+        "confidence": 0.85,
+        "semantic_label": null,
+        "parent": "full-page"
+      }
+    ],
+    "path_base": "project_root",
+    "crop_root": "output/crops"
+  },
+  "section_candidates": [
+    {
+      "id": "section-01",
+      "type": "section",
+      "file": "output/crops/sections/section-01.png",
+      "bbox_px": [
+        0,
+        0,
+        752,
+        476
+      ],
+      "content_bbox_px": [
+        0,
+        0,
+        752,
+        464
+      ],
+      "bbox_css_px": [
+        0,
+        0.0,
+        752.0,
+        476.0
+      ],
+      "confidence": 0.35,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-02",
+      "type": "section",
+      "file": "output/crops/sections/section-02.png",
+      "bbox_px": [
+        0,
+        452,
+        752,
+        601
+      ],
+      "content_bbox_px": [
+        0,
+        464,
+        752,
+        589
+      ],
+      "bbox_css_px": [
+        0,
+        452.0,
+        752.0,
+        601.0
+      ],
+      "confidence": 0.85,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-03",
+      "type": "section",
+      "file": "output/crops/sections/section-03.png",
+      "bbox_px": [
+        0,
+        577,
+        752,
+        744
+      ],
+      "content_bbox_px": [
+        0,
+        589,
+        752,
+        732
+      ],
+      "bbox_css_px": [
+        0,
+        577.0,
+        752.0,
+        744.0
+      ],
+      "confidence": 0.85,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-04",
+      "type": "section",
+      "file": "output/crops/sections/section-04.png",
+      "bbox_px": [
+        0,
+        720,
+        752,
+        902
+      ],
+      "content_bbox_px": [
+        0,
+        732,
+        752,
+        890
+      ],
+      "bbox_css_px": [
+        0,
+        720.0,
+        752.0,
+        902.0
+      ],
+      "confidence": 0.83,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-05",
+      "type": "section",
+      "file": "output/crops/sections/section-05.png",
+      "bbox_px": [
+        0,
+        878,
+        752,
+        1268
+      ],
+      "content_bbox_px": [
+        0,
+        890,
+        752,
+        1256
+      ],
+      "bbox_css_px": [
+        0,
+        878.0,
+        752.0,
+        1268.0
+      ],
+      "confidence": 0.85,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-06",
+      "type": "section",
+      "file": "output/crops/sections/section-06.png",
+      "bbox_px": [
+        0,
+        1244,
+        752,
+        1461
+      ],
+      "content_bbox_px": [
+        0,
+        1256,
+        752,
+        1449
+      ],
+      "bbox_css_px": [
+        0,
+        1244.0,
+        752.0,
+        1461.0
+      ],
+      "confidence": 0.78,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-07",
+      "type": "section",
+      "file": "output/crops/sections/section-07.png",
+      "bbox_px": [
+        0,
+        1437,
+        752,
+        1779
+      ],
+      "content_bbox_px": [
+        0,
+        1449,
+        752,
+        1767
+      ],
+      "bbox_css_px": [
+        0,
+        1437.0,
+        752.0,
+        1779.0
+      ],
+      "confidence": 0.79,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-08",
+      "type": "section",
+      "file": "output/crops/sections/section-08.png",
+      "bbox_px": [
+        0,
+        1755,
+        752,
+        2029
+      ],
+      "content_bbox_px": [
+        0,
+        1767,
+        752,
+        2017
+      ],
+      "bbox_css_px": [
+        0,
+        1755.0,
+        752.0,
+        2029.0
+      ],
+      "confidence": 0.57,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-09",
+      "type": "section",
+      "file": "output/crops/sections/section-09.png",
+      "bbox_px": [
+        0,
+        2005,
+        752,
+        2202
+      ],
+      "content_bbox_px": [
+        0,
+        2017,
+        752,
+        2190
+      ],
+      "bbox_css_px": [
+        0,
+        2005.0,
+        752.0,
+        2202.0
+      ],
+      "confidence": 0.74,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-10",
+      "type": "section",
+      "file": "output/crops/sections/section-10.png",
+      "bbox_px": [
+        0,
+        2178,
+        752,
+        2474
+      ],
+      "content_bbox_px": [
+        0,
+        2190,
+        752,
+        2474
+      ],
+      "bbox_css_px": [
+        0,
+        2178.0,
+        752.0,
+        2474.0
+      ],
+      "confidence": 0.85,
+      "semantic_label": null,
+      "parent": "full-page"
+    }
+  ],
+  "crop_summary": {
+    "total_crops": 11,
+    "section_crops": 10,
+    "component_candidate_crops": 0
+  },
+  "typography": {
+    "scale": {
+      "status": "heuristic",
+      "suggested_sizes_css_px": [
+        {
+          "px": 20,
+          "observations": 11
+        },
+        {
+          "px": 12,
+          "observations": 8
+        },
+        {
+          "px": 16,
+          "observations": 7
+        },
+        {
+          "px": 24,
+          "observations": 7
+        },
+        {
+          "px": 18,
+          "observations": 4
+        },
+        {
+          "px": 26,
+          "observations": 4
+        },
+        {
+          "px": 36,
+          "observations": 4
+        },
+        {
+          "px": 48,
+          "observations": 3
+        },
+        {
+          "px": 38,
+          "observations": 3
+        },
+        {
+          "px": 30,
+          "observations": 3
+        },
+        {
+          "px": 34,
+          "observations": 3
+        },
+        {
+          "px": 42,
+          "observations": 3
+        }
+      ],
+      "caveat": "Ink bounds estimate font size only approximately; glyph typeface, weight and antialiasing affect the result."
+    },
+    "text_line_candidates": [
+      {
+        "bbox_px": [
+          102,
+          55,
+          641,
+          68
+        ],
+        "bbox_css_px": [
+          102.0,
+          55.0,
+          641.0,
+          68.0
+        ],
+        "ink_height_css_px": 13.0,
+        "estimated_font_size_css_px": 18.1,
+        "component_count": 26,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          628,
+          68,
+          649,
+          71
+        ],
+        "bbox_css_px": [
+          628.0,
+          68.0,
+          649.0,
+          71.0
+        ],
+        "ink_height_css_px": 3.0,
+        "estimated_font_size_css_px": 4.2,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          550,
+          109,
+          561,
+          120
+        ],
+        "bbox_css_px": [
+          550.0,
+          109.0,
+          561.0,
+          120.0
+        ],
+        "ink_height_css_px": 11.0,
+        "estimated_font_size_css_px": 15.3,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          191,
+          118,
+          562,
+          141
+        ],
+        "bbox_css_px": [
+          191.0,
+          118.0,
+          562.0,
+          141.0
+        ],
+        "ink_height_css_px": 23.0,
+        "estimated_font_size_css_px": 31.9,
+        "component_count": 22,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          111,
+          154,
+          490,
+          173
+        ],
+        "bbox_css_px": [
+          111.0,
+          154.0,
+          490.0,
+          173.0
+        ],
+        "ink_height_css_px": 19.0,
+        "estimated_font_size_css_px": 26.4,
+        "component_count": 31,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          138,
+          170,
+          156,
+          176
+        ],
+        "bbox_css_px": [
+          138.0,
+          170.0,
+          156.0,
+          176.0
+        ],
+        "ink_height_css_px": 6.0,
+        "estimated_font_size_css_px": 8.3,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          135,
+          173,
+          151,
+          179
+        ],
+        "bbox_css_px": [
+          135.0,
+          173.0,
+          151.0,
+          179.0
+        ],
+        "ink_height_css_px": 6.0,
+        "estimated_font_size_css_px": 8.3,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          663,
+          173,
+          694,
+          202
+        ],
+        "bbox_css_px": [
+          663.0,
+          173.0,
+          694.0,
+          202.0
+        ],
+        "ink_height_css_px": 29.0,
+        "estimated_font_size_css_px": 40.3,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          204,
+          225,
+          576,
+          260
+        ],
+        "bbox_css_px": [
+          204.0,
+          225.0,
+          576.0,
+          260.0
+        ],
+        "ink_height_css_px": 35.0,
+        "estimated_font_size_css_px": 48.6,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          521,
+          231,
+          598,
+          291
+        ],
+        "bbox_css_px": [
+          521.0,
+          231.0,
+          598.0,
+          291.0
+        ],
+        "ink_height_css_px": 60.0,
+        "estimated_font_size_css_px": 83.3,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          293,
+          248,
+          472,
+          256
+        ],
+        "bbox_css_px": [
+          293.0,
+          248.0,
+          472.0,
+          256.0
+        ],
+        "ink_height_css_px": 8.0,
+        "estimated_font_size_css_px": 11.1,
+        "component_count": 18,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          77,
+          259,
+          598,
+          286
+        ],
+        "bbox_css_px": [
+          77.0,
+          259.0,
+          598.0,
+          286.0
+        ],
+        "ink_height_css_px": 27.0,
+        "estimated_font_size_css_px": 37.5,
+        "component_count": 6,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          154,
+          261,
+          610,
+          272
+        ],
+        "bbox_css_px": [
+          154.0,
+          261.0,
+          610.0,
+          272.0
+        ],
+        "ink_height_css_px": 11.0,
+        "estimated_font_size_css_px": 15.3,
+        "component_count": 17,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          229,
+          265,
+          640,
+          291
+        ],
+        "bbox_css_px": [
+          229.0,
+          265.0,
+          640.0,
+          291.0
+        ],
+        "ink_height_css_px": 26.0,
+        "estimated_font_size_css_px": 36.1,
+        "component_count": 14,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          201,
+          286,
+          545,
+          308
+        ],
+        "bbox_css_px": [
+          201.0,
+          286.0,
+          545.0,
+          308.0
+        ],
+        "ink_height_css_px": 22.0,
+        "estimated_font_size_css_px": 30.6,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          81,
+          290,
+          642,
+          298
+        ],
+        "bbox_css_px": [
+          81.0,
+          290.0,
+          642.0,
+          298.0
+        ],
+        "ink_height_css_px": 8.0,
+        "estimated_font_size_css_px": 11.1,
+        "component_count": 7,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          488,
+          293,
+          652,
+          318
+        ],
+        "bbox_css_px": [
+          488.0,
+          293.0,
+          652.0,
+          318.0
+        ],
+        "ink_height_css_px": 25.0,
+        "estimated_font_size_css_px": 34.7,
+        "component_count": 6,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          130,
+          307,
+          214,
+          326
+        ],
+        "bbox_css_px": [
+          130.0,
+          307.0,
+          214.0,
+          326.0
+        ],
+        "ink_height_css_px": 19.0,
+        "estimated_font_size_css_px": 26.4,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          120,
+          311,
+          649,
+          341
+        ],
+        "bbox_css_px": [
+          120.0,
+          311.0,
+          649.0,
+          341.0
+        ],
+        "ink_height_css_px": 30.0,
+        "estimated_font_size_css_px": 41.7,
+        "component_count": 9,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          139,
+          315,
+          611,
+          362
+        ],
+        "bbox_css_px": [
+          139.0,
+          315.0,
+          611.0,
+          362.0
+        ],
+        "ink_height_css_px": 47.0,
+        "estimated_font_size_css_px": 65.3,
+        "component_count": 5,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          119,
+          320,
+          650,
+          348
+        ],
+        "bbox_css_px": [
+          119.0,
+          320.0,
+          650.0,
+          348.0
+        ],
+        "ink_height_css_px": 28.0,
+        "estimated_font_size_css_px": 38.9,
+        "component_count": 9,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          125,
+          332,
+          400,
+          363
+        ],
+        "bbox_css_px": [
+          125.0,
+          332.0,
+          400.0,
+          363.0
+        ],
+        "ink_height_css_px": 31.0,
+        "estimated_font_size_css_px": 43.1,
+        "component_count": 11,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          133,
+          337,
+          625,
+          348
+        ],
+        "bbox_css_px": [
+          133.0,
+          337.0,
+          625.0,
+          348.0
+        ],
+        "ink_height_css_px": 11.0,
+        "estimated_font_size_css_px": 15.3,
+        "component_count": 5,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          129,
+          347,
+          146,
+          368
+        ],
+        "bbox_css_px": [
+          129.0,
+          347.0,
+          146.0,
+          368.0
+        ],
+        "ink_height_css_px": 21.0,
+        "estimated_font_size_css_px": 29.2,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          299,
+          361,
+          352,
+          370
+        ],
+        "bbox_css_px": [
+          299.0,
+          361.0,
+          352.0,
+          370.0
+        ],
+        "ink_height_css_px": 9.0,
+        "estimated_font_size_css_px": 12.5,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          409,
+          381,
+          470,
+          395
+        ],
+        "bbox_css_px": [
+          409.0,
+          381.0,
+          470.0,
+          395.0
+        ],
+        "ink_height_css_px": 14.0,
+        "estimated_font_size_css_px": 19.4,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          40,
+          390,
+          523,
+          416
+        ],
+        "bbox_css_px": [
+          40.0,
+          390.0,
+          523.0,
+          416.0
+        ],
+        "ink_height_css_px": 26.0,
+        "estimated_font_size_css_px": 36.1,
+        "component_count": 7,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          156,
+          395,
+          424,
+          401
+        ],
+        "bbox_css_px": [
+          156.0,
+          395.0,
+          424.0,
+          401.0
+        ],
+        "ink_height_css_px": 6.0,
+        "estimated_font_size_css_px": 8.3,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          694,
+          411,
+          709,
+          420
+        ],
+        "bbox_css_px": [
+          694.0,
+          411.0,
+          709.0,
+          420.0
+        ],
+        "ink_height_css_px": 9.0,
+        "estimated_font_size_css_px": 12.5,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          279,
+          415,
+          713,
+          450
+        ],
+        "bbox_css_px": [
+          279.0,
+          415.0,
+          713.0,
+          450.0
+        ],
+        "ink_height_css_px": 35.0,
+        "estimated_font_size_css_px": 48.6,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          435,
+          419,
+          711,
+          428
+        ],
+        "bbox_css_px": [
+          435.0,
+          419.0,
+          711.0,
+          428.0
+        ],
+        "ink_height_css_px": 9.0,
+        "estimated_font_size_css_px": 12.5,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          688,
+          442,
+          705,
+          452
+        ],
+        "bbox_css_px": [
+          688.0,
+          442.0,
+          705.0,
+          452.0
+        ],
+        "ink_height_css_px": 10.0,
+        "estimated_font_size_css_px": 13.9,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          133,
+          487,
+          590,
+          532
+        ],
+        "bbox_css_px": [
+          133.0,
+          487.0,
+          590.0,
+          532.0
+        ],
+        "ink_height_css_px": 45.0,
+        "estimated_font_size_css_px": 62.5,
+        "component_count": 10,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          124,
+          501,
+          271,
+          557
+        ],
+        "bbox_css_px": [
+          124.0,
+          501.0,
+          271.0,
+          557.0
+        ],
+        "ink_height_css_px": 56.0,
+        "estimated_font_size_css_px": 77.8,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          299,
+          536,
+          624,
+          566
+        ],
+        "bbox_css_px": [
+          299.0,
+          536.0,
+          624.0,
+          566.0
+        ],
+        "ink_height_css_px": 30.0,
+        "estimated_font_size_css_px": 41.7,
+        "component_count": 6,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          549,
+          559,
+          598,
+          564
+        ],
+        "bbox_css_px": [
+          549.0,
+          559.0,
+          598.0,
+          564.0
+        ],
+        "ink_height_css_px": 5.0,
+        "estimated_font_size_css_px": 6.9,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          296,
+          647,
+          457,
+          665
+        ],
+        "bbox_css_px": [
+          296.0,
+          647.0,
+          457.0,
+          665.0
+        ],
+        "ink_height_css_px": 18.0,
+        "estimated_font_size_css_px": 25.0,
+        "component_count": 11,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          252,
+          681,
+          501,
+          692
+        ],
+        "bbox_css_px": [
+          252.0,
+          681.0,
+          501.0,
+          692.0
+        ],
+        "ink_height_css_px": 11.0,
+        "estimated_font_size_css_px": 15.3,
+        "component_count": 32,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          67,
+          686,
+          649,
+          718
+        ],
+        "bbox_css_px": [
+          67.0,
+          686.0,
+          649.0,
+          718.0
+        ],
+        "ink_height_css_px": 32.0,
+        "estimated_font_size_css_px": 44.4,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          285,
+          739,
+          613,
+          744
+        ],
+        "bbox_css_px": [
+          285.0,
+          739.0,
+          613.0,
+          744.0
+        ],
+        "ink_height_css_px": 5.0,
+        "estimated_font_size_css_px": 6.9,
+        "component_count": 6,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          108,
+          744,
+          638,
+          784
+        ],
+        "bbox_css_px": [
+          108.0,
+          744.0,
+          638.0,
+          784.0
+        ],
+        "ink_height_css_px": 40.0,
+        "estimated_font_size_css_px": 55.6,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          145,
+          744,
+          329,
+          756
+        ],
+        "bbox_css_px": [
+          145.0,
+          744.0,
+          329.0,
+          756.0
+        ],
+        "ink_height_css_px": 12.0,
+        "estimated_font_size_css_px": 16.7,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          199,
+          752,
+          616,
+          763
+        ],
+        "bbox_css_px": [
+          199.0,
+          752.0,
+          616.0,
+          763.0
+        ],
+        "ink_height_css_px": 11.0,
+        "estimated_font_size_css_px": 15.3,
+        "component_count": 8,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          208,
+          770,
+          626,
+          775
+        ],
+        "bbox_css_px": [
+          208.0,
+          770.0,
+          626.0,
+          775.0
+        ],
+        "ink_height_css_px": 5.0,
+        "estimated_font_size_css_px": 6.9,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          265,
+          778,
+          635,
+          802
+        ],
+        "bbox_css_px": [
+          265.0,
+          778.0,
+          635.0,
+          802.0
+        ],
+        "ink_height_css_px": 24.0,
+        "estimated_font_size_css_px": 33.3,
+        "component_count": 6,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          257,
+          793,
+          432,
+          819
+        ],
+        "bbox_css_px": [
+          257.0,
+          793.0,
+          432.0,
+          819.0
+        ],
+        "ink_height_css_px": 26.0,
+        "estimated_font_size_css_px": 36.1,
+        "component_count": 6,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          108,
+          795,
+          637,
+          845
+        ],
+        "bbox_css_px": [
+          108.0,
+          795.0,
+          637.0,
+          845.0
+        ],
+        "ink_height_css_px": 50.0,
+        "estimated_font_size_css_px": 69.4,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          157,
+          802,
+          474,
+          816
+        ],
+        "bbox_css_px": [
+          157.0,
+          802.0,
+          474.0,
+          816.0
+        ],
+        "ink_height_css_px": 14.0,
+        "estimated_font_size_css_px": 19.4,
+        "component_count": 6,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          162,
+          811,
+          469,
+          819
+        ],
+        "bbox_css_px": [
+          162.0,
+          811.0,
+          469.0,
+          819.0
+        ],
+        "ink_height_css_px": 8.0,
+        "estimated_font_size_css_px": 11.1,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          162,
+          820,
+          199,
+          830
+        ],
+        "bbox_css_px": [
+          162.0,
+          820.0,
+          199.0,
+          830.0
+        ],
+        "ink_height_css_px": 10.0,
+        "estimated_font_size_css_px": 13.9,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          331,
+          834,
+          450,
+          841
+        ],
+        "bbox_css_px": [
+          331.0,
+          834.0,
+          450.0,
+          841.0
+        ],
+        "ink_height_css_px": 7.0,
+        "estimated_font_size_css_px": 9.7,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          156,
+          838,
+          166,
+          841
+        ],
+        "bbox_css_px": [
+          156.0,
+          838.0,
+          166.0,
+          841.0
+        ],
+        "ink_height_css_px": 3.0,
+        "estimated_font_size_css_px": 4.2,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          314,
+          838,
+          340,
+          851
+        ],
+        "bbox_css_px": [
+          314.0,
+          838.0,
+          340.0,
+          851.0
+        ],
+        "ink_height_css_px": 13.0,
+        "estimated_font_size_css_px": 18.1,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          115,
+          853,
+          206,
+          861
+        ],
+        "bbox_css_px": [
+          115.0,
+          853.0,
+          206.0,
+          861.0
+        ],
+        "ink_height_css_px": 8.0,
+        "estimated_font_size_css_px": 11.1,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          121,
+          860,
+          313,
+          867
+        ],
+        "bbox_css_px": [
+          121.0,
+          860.0,
+          313.0,
+          867.0
+        ],
+        "ink_height_css_px": 7.0,
+        "estimated_font_size_css_px": 9.7,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          201,
+          866,
+          562,
+          872
+        ],
+        "bbox_css_px": [
+          201.0,
+          866.0,
+          562.0,
+          872.0
+        ],
+        "ink_height_css_px": 6.0,
+        "estimated_font_size_css_px": 8.3,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          122,
+          874,
+          274,
+          879
+        ],
+        "bbox_css_px": [
+          122.0,
+          874.0,
+          274.0,
+          879.0
+        ],
+        "ink_height_css_px": 5.0,
+        "estimated_font_size_css_px": 6.9,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          102,
+          892,
+          650,
+          907
+        ],
+        "bbox_css_px": [
+          102.0,
+          892.0,
+          650.0,
+          907.0
+        ],
+        "ink_height_css_px": 15.0,
+        "estimated_font_size_css_px": 20.8,
+        "component_count": 6,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          505,
+          967,
+          517,
+          973
+        ],
+        "bbox_css_px": [
+          505.0,
+          967.0,
+          517.0,
+          973.0
+        ],
+        "ink_height_css_px": 6.0,
+        "estimated_font_size_css_px": 8.3,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          434,
+          979,
+          539,
+          992
+        ],
+        "bbox_css_px": [
+          434.0,
+          979.0,
+          539.0,
+          992.0
+        ],
+        "ink_height_css_px": 13.0,
+        "estimated_font_size_css_px": 18.1,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          424,
+          993,
+          531,
+          1001
+        ],
+        "bbox_css_px": [
+          424.0,
+          993.0,
+          531.0,
+          1001.0
+        ],
+        "ink_height_css_px": 8.0,
+        "estimated_font_size_css_px": 11.1,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          147,
+          1004,
+          583,
+          1019
+        ],
+        "bbox_css_px": [
+          147.0,
+          1004.0,
+          583.0,
+          1019.0
+        ],
+        "ink_height_css_px": 15.0,
+        "estimated_font_size_css_px": 20.8,
+        "component_count": 6,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          158,
+          1004,
+          584,
+          1023
+        ],
+        "bbox_css_px": [
+          158.0,
+          1004.0,
+          584.0,
+          1023.0
+        ],
+        "ink_height_css_px": 19.0,
+        "estimated_font_size_css_px": 26.4,
+        "component_count": 21,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          452,
+          1019,
+          578,
+          1023
+        ],
+        "bbox_css_px": [
+          452.0,
+          1019.0,
+          578.0,
+          1023.0
+        ],
+        "ink_height_css_px": 4.0,
+        "estimated_font_size_css_px": 5.6,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          147,
+          1028,
+          576,
+          1046
+        ],
+        "bbox_css_px": [
+          147.0,
+          1028.0,
+          576.0,
+          1046.0
+        ],
+        "ink_height_css_px": 18.0,
+        "estimated_font_size_css_px": 25.0,
+        "component_count": 20,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          568,
+          1051,
+          585,
+          1059
+        ],
+        "bbox_css_px": [
+          568.0,
+          1051.0,
+          585.0,
+          1059.0
+        ],
+        "ink_height_css_px": 8.0,
+        "estimated_font_size_css_px": 11.1,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          147,
+          1052,
+          575,
+          1066
+        ],
+        "bbox_css_px": [
+          147.0,
+          1052.0,
+          575.0,
+          1066.0
+        ],
+        "ink_height_css_px": 14.0,
+        "estimated_font_size_css_px": 19.4,
+        "component_count": 8,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          41,
+          1053,
+          552,
+          1118
+        ],
+        "bbox_css_px": [
+          41.0,
+          1053.0,
+          552.0,
+          1118.0
+        ],
+        "ink_height_css_px": 65.0,
+        "estimated_font_size_css_px": 90.3,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          39,
+          1084,
+          435,
+          1136
+        ],
+        "bbox_css_px": [
+          39.0,
+          1084.0,
+          435.0,
+          1136.0
+        ],
+        "ink_height_css_px": 52.0,
+        "estimated_font_size_css_px": 72.2,
+        "component_count": 12,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          410,
+          1127,
+          594,
+          1138
+        ],
+        "bbox_css_px": [
+          410.0,
+          1127.0,
+          594.0,
+          1138.0
+        ],
+        "ink_height_css_px": 11.0,
+        "estimated_font_size_css_px": 15.3,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          573,
+          1137,
+          598,
+          1151
+        ],
+        "bbox_css_px": [
+          573.0,
+          1137.0,
+          598.0,
+          1151.0
+        ],
+        "ink_height_css_px": 14.0,
+        "estimated_font_size_css_px": 19.4,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          147,
+          1142,
+          594,
+          1156
+        ],
+        "bbox_css_px": [
+          147.0,
+          1142.0,
+          594.0,
+          1156.0
+        ],
+        "ink_height_css_px": 14.0,
+        "estimated_font_size_css_px": 19.4,
+        "component_count": 14,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          582,
+          1152,
+          604,
+          1165
+        ],
+        "bbox_css_px": [
+          582.0,
+          1152.0,
+          604.0,
+          1165.0
+        ],
+        "ink_height_css_px": 13.0,
+        "estimated_font_size_css_px": 18.1,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          353,
+          1177,
+          527,
+          1195
+        ],
+        "bbox_css_px": [
+          353.0,
+          1177.0,
+          527.0,
+          1195.0
+        ],
+        "ink_height_css_px": 18.0,
+        "estimated_font_size_css_px": 25.0,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          173,
+          1279,
+          552,
+          1324
+        ],
+        "bbox_css_px": [
+          173.0,
+          1279.0,
+          552.0,
+          1324.0
+        ],
+        "ink_height_css_px": 45.0,
+        "estimated_font_size_css_px": 62.5,
+        "component_count": 7,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          96,
+          1298,
+          120,
+          1315
+        ],
+        "bbox_css_px": [
+          96.0,
+          1298.0,
+          120.0,
+          1315.0
+        ],
+        "ink_height_css_px": 17.0,
+        "estimated_font_size_css_px": 23.6,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          91,
+          1317,
+          571,
+          1330
+        ],
+        "bbox_css_px": [
+          91.0,
+          1317.0,
+          571.0,
+          1330.0
+        ],
+        "ink_height_css_px": 13.0,
+        "estimated_font_size_css_px": 18.1,
+        "component_count": 8,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          236,
+          1320,
+          663,
+          1351
+        ],
+        "bbox_css_px": [
+          236.0,
+          1320.0,
+          663.0,
+          1351.0
+        ],
+        "ink_height_css_px": 31.0,
+        "estimated_font_size_css_px": 43.1,
+        "component_count": 5,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          236,
+          1323,
+          285,
+          1333
+        ],
+        "bbox_css_px": [
+          236.0,
+          1323.0,
+          285.0,
+          1333.0
+        ],
+        "ink_height_css_px": 10.0,
+        "estimated_font_size_css_px": 13.9,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          300,
+          1342,
+          519,
+          1355
+        ],
+        "bbox_css_px": [
+          300.0,
+          1342.0,
+          519.0,
+          1355.0
+        ],
+        "ink_height_css_px": 13.0,
+        "estimated_font_size_css_px": 18.1,
+        "component_count": 7,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          221,
+          1349,
+          235,
+          1362
+        ],
+        "bbox_css_px": [
+          221.0,
+          1349.0,
+          235.0,
+          1362.0
+        ],
+        "ink_height_css_px": 13.0,
+        "estimated_font_size_css_px": 18.1,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          184,
+          1359,
+          215,
+          1368
+        ],
+        "bbox_css_px": [
+          184.0,
+          1359.0,
+          215.0,
+          1368.0
+        ],
+        "ink_height_css_px": 9.0,
+        "estimated_font_size_css_px": 12.5,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          173,
+          1360,
+          321,
+          1386
+        ],
+        "bbox_css_px": [
+          173.0,
+          1360.0,
+          321.0,
+          1386.0
+        ],
+        "ink_height_css_px": 26.0,
+        "estimated_font_size_css_px": 36.1,
+        "component_count": 5,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          168,
+          1373,
+          548,
+          1391
+        ],
+        "bbox_css_px": [
+          168.0,
+          1373.0,
+          548.0,
+          1391.0
+        ],
+        "ink_height_css_px": 18.0,
+        "estimated_font_size_css_px": 25.0,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          110,
+          1381,
+          303,
+          1396
+        ],
+        "bbox_css_px": [
+          110.0,
+          1381.0,
+          303.0,
+          1396.0
+        ],
+        "ink_height_css_px": 15.0,
+        "estimated_font_size_css_px": 20.8,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          180,
+          1390,
+          227,
+          1402
+        ],
+        "bbox_css_px": [
+          180.0,
+          1390.0,
+          227.0,
+          1402.0
+        ],
+        "ink_height_css_px": 12.0,
+        "estimated_font_size_css_px": 16.7,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          185,
+          1394,
+          332,
+          1412
+        ],
+        "bbox_css_px": [
+          185.0,
+          1394.0,
+          332.0,
+          1412.0
+        ],
+        "ink_height_css_px": 18.0,
+        "estimated_font_size_css_px": 25.0,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          308,
+          1399,
+          345,
+          1420
+        ],
+        "bbox_css_px": [
+          308.0,
+          1399.0,
+          345.0,
+          1420.0
+        ],
+        "ink_height_css_px": 21.0,
+        "estimated_font_size_css_px": 29.2,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          143,
+          1412,
+          618,
+          1450
+        ],
+        "bbox_css_px": [
+          143.0,
+          1412.0,
+          618.0,
+          1450.0
+        ],
+        "ink_height_css_px": 38.0,
+        "estimated_font_size_css_px": 52.8,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          307,
+          1414,
+          326,
+          1418
+        ],
+        "bbox_css_px": [
+          307.0,
+          1414.0,
+          326.0,
+          1418.0
+        ],
+        "ink_height_css_px": 4.0,
+        "estimated_font_size_css_px": 5.6,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          257,
+          1422,
+          343,
+          1426
+        ],
+        "bbox_css_px": [
+          257.0,
+          1422.0,
+          343.0,
+          1426.0
+        ],
+        "ink_height_css_px": 4.0,
+        "estimated_font_size_css_px": 5.6,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          137,
+          1427,
+          625,
+          1455
+        ],
+        "bbox_css_px": [
+          137.0,
+          1427.0,
+          625.0,
+          1455.0
+        ],
+        "ink_height_css_px": 28.0,
+        "estimated_font_size_css_px": 38.9,
+        "component_count": 7,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          264,
+          1429,
+          305,
+          1437
+        ],
+        "bbox_css_px": [
+          264.0,
+          1429.0,
+          305.0,
+          1437.0
+        ],
+        "ink_height_css_px": 8.0,
+        "estimated_font_size_css_px": 11.1,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          101,
+          1516,
+          256,
+          1534
+        ],
+        "bbox_css_px": [
+          101.0,
+          1516.0,
+          256.0,
+          1534.0
+        ],
+        "ink_height_css_px": 18.0,
+        "estimated_font_size_css_px": 25.0,
+        "component_count": 11,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          101,
+          1529,
+          634,
+          1565
+        ],
+        "bbox_css_px": [
+          101.0,
+          1529.0,
+          634.0,
+          1565.0
+        ],
+        "ink_height_css_px": 36.0,
+        "estimated_font_size_css_px": 50.0,
+        "component_count": 10,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          83,
+          1583,
+          549,
+          1632
+        ],
+        "bbox_css_px": [
+          83.0,
+          1583.0,
+          549.0,
+          1632.0
+        ],
+        "ink_height_css_px": 49.0,
+        "estimated_font_size_css_px": 68.1,
+        "component_count": 5,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          146,
+          1621,
+          345,
+          1629
+        ],
+        "bbox_css_px": [
+          146.0,
+          1621.0,
+          345.0,
+          1629.0
+        ],
+        "ink_height_css_px": 8.0,
+        "estimated_font_size_css_px": 11.1,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          329,
+          1621,
+          544,
+          1641
+        ],
+        "bbox_css_px": [
+          329.0,
+          1621.0,
+          544.0,
+          1641.0
+        ],
+        "ink_height_css_px": 20.0,
+        "estimated_font_size_css_px": 27.8,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          133,
+          1635,
+          504,
+          1646
+        ],
+        "bbox_css_px": [
+          133.0,
+          1635.0,
+          504.0,
+          1646.0
+        ],
+        "ink_height_css_px": 11.0,
+        "estimated_font_size_css_px": 15.3,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          122,
+          1651,
+          644,
+          1701
+        ],
+        "bbox_css_px": [
+          122.0,
+          1651.0,
+          644.0,
+          1701.0
+        ],
+        "ink_height_css_px": 50.0,
+        "estimated_font_size_css_px": 69.4,
+        "component_count": 19,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          117,
+          1685,
+          568,
+          1705
+        ],
+        "bbox_css_px": [
+          117.0,
+          1685.0,
+          568.0,
+          1705.0
+        ],
+        "ink_height_css_px": 20.0,
+        "estimated_font_size_css_px": 27.8,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          349,
+          1685,
+          537,
+          1691
+        ],
+        "bbox_css_px": [
+          349.0,
+          1685.0,
+          537.0,
+          1691.0
+        ],
+        "ink_height_css_px": 6.0,
+        "estimated_font_size_css_px": 8.3,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          140,
+          1704,
+          533,
+          1708
+        ],
+        "bbox_css_px": [
+          140.0,
+          1704.0,
+          533.0,
+          1708.0
+        ],
+        "ink_height_css_px": 4.0,
+        "estimated_font_size_css_px": 5.6,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          120,
+          1790,
+          610,
+          1805
+        ],
+        "bbox_css_px": [
+          120.0,
+          1790.0,
+          610.0,
+          1805.0
+        ],
+        "ink_height_css_px": 15.0,
+        "estimated_font_size_css_px": 20.8,
+        "component_count": 41,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          145,
+          1790,
+          322,
+          1793
+        ],
+        "bbox_css_px": [
+          145.0,
+          1790.0,
+          322.0,
+          1793.0
+        ],
+        "ink_height_css_px": 3.0,
+        "estimated_font_size_css_px": 4.2,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          120,
+          1809,
+          566,
+          1824
+        ],
+        "bbox_css_px": [
+          120.0,
+          1809.0,
+          566.0,
+          1824.0
+        ],
+        "ink_height_css_px": 15.0,
+        "estimated_font_size_css_px": 20.8,
+        "component_count": 25,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          120,
+          1838,
+          455,
+          1847
+        ],
+        "bbox_css_px": [
+          120.0,
+          1838.0,
+          455.0,
+          1847.0
+        ],
+        "ink_height_css_px": 9.0,
+        "estimated_font_size_css_px": 12.5,
+        "component_count": 15,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          626,
+          1845,
+          648,
+          1860
+        ],
+        "bbox_css_px": [
+          626.0,
+          1845.0,
+          648.0,
+          1860.0
+        ],
+        "ink_height_css_px": 15.0,
+        "estimated_font_size_css_px": 20.8,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          224,
+          1858,
+          651,
+          1897
+        ],
+        "bbox_css_px": [
+          224.0,
+          1858.0,
+          651.0,
+          1897.0
+        ],
+        "ink_height_css_px": 39.0,
+        "estimated_font_size_css_px": 54.2,
+        "component_count": 7,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          626,
+          1859,
+          651,
+          1870
+        ],
+        "bbox_css_px": [
+          626.0,
+          1859.0,
+          651.0,
+          1870.0
+        ],
+        "ink_height_css_px": 11.0,
+        "estimated_font_size_css_px": 15.3,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          101,
+          1860,
+          537,
+          1902
+        ],
+        "bbox_css_px": [
+          101.0,
+          1860.0,
+          537.0,
+          1902.0
+        ],
+        "ink_height_css_px": 42.0,
+        "estimated_font_size_css_px": 58.3,
+        "component_count": 5,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          101,
+          1883,
+          416,
+          1912
+        ],
+        "bbox_css_px": [
+          101.0,
+          1883.0,
+          416.0,
+          1912.0
+        ],
+        "ink_height_css_px": 29.0,
+        "estimated_font_size_css_px": 40.3,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          154,
+          1912,
+          597,
+          1942
+        ],
+        "bbox_css_px": [
+          154.0,
+          1912.0,
+          597.0,
+          1942.0
+        ],
+        "ink_height_css_px": 30.0,
+        "estimated_font_size_css_px": 41.7,
+        "component_count": 7,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          427,
+          1998,
+          713,
+          2049
+        ],
+        "bbox_css_px": [
+          427.0,
+          1998.0,
+          713.0,
+          2049.0
+        ],
+        "ink_height_css_px": 51.0,
+        "estimated_font_size_css_px": 70.8,
+        "component_count": 5,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          456,
+          2034,
+          503,
+          2043
+        ],
+        "bbox_css_px": [
+          456.0,
+          2034.0,
+          503.0,
+          2043.0
+        ],
+        "ink_height_css_px": 9.0,
+        "estimated_font_size_css_px": 12.5,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          385,
+          2040,
+          713,
+          2059
+        ],
+        "bbox_css_px": [
+          385.0,
+          2040.0,
+          713.0,
+          2059.0
+        ],
+        "ink_height_css_px": 19.0,
+        "estimated_font_size_css_px": 26.4,
+        "component_count": 9,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          102,
+          2048,
+          688,
+          2063
+        ],
+        "bbox_css_px": [
+          102.0,
+          2048.0,
+          688.0,
+          2063.0
+        ],
+        "ink_height_css_px": 15.0,
+        "estimated_font_size_css_px": 20.8,
+        "component_count": 13,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          385,
+          2048,
+          658,
+          2070
+        ],
+        "bbox_css_px": [
+          385.0,
+          2048.0,
+          658.0,
+          2070.0
+        ],
+        "ink_height_css_px": 22.0,
+        "estimated_font_size_css_px": 30.6,
+        "component_count": 5,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          164,
+          2056,
+          713,
+          2094
+        ],
+        "bbox_css_px": [
+          164.0,
+          2056.0,
+          713.0,
+          2094.0
+        ],
+        "ink_height_css_px": 38.0,
+        "estimated_font_size_css_px": 52.8,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          659,
+          2068,
+          679,
+          2071
+        ],
+        "bbox_css_px": [
+          659.0,
+          2068.0,
+          679.0,
+          2071.0
+        ],
+        "ink_height_css_px": 3.0,
+        "estimated_font_size_css_px": 4.2,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          101,
+          2072,
+          664,
+          2088
+        ],
+        "bbox_css_px": [
+          101.0,
+          2072.0,
+          664.0,
+          2088.0
+        ],
+        "ink_height_css_px": 16.0,
+        "estimated_font_size_css_px": 22.2,
+        "component_count": 8,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          101,
+          2111,
+          623,
+          2120
+        ],
+        "bbox_css_px": [
+          101.0,
+          2111.0,
+          623.0,
+          2120.0
+        ],
+        "ink_height_css_px": 9.0,
+        "estimated_font_size_css_px": 12.5,
+        "component_count": 13,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          606,
+          2126,
+          648,
+          2133
+        ],
+        "bbox_css_px": [
+          606.0,
+          2126.0,
+          648.0,
+          2133.0
+        ],
+        "ink_height_css_px": 7.0,
+        "estimated_font_size_css_px": 9.7,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          113,
+          2137,
+          623,
+          2161
+        ],
+        "bbox_css_px": [
+          113.0,
+          2137.0,
+          623.0,
+          2161.0
+        ],
+        "ink_height_css_px": 24.0,
+        "estimated_font_size_css_px": 33.3,
+        "component_count": 6,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          582,
+          2137,
+          623,
+          2146
+        ],
+        "bbox_css_px": [
+          582.0,
+          2137.0,
+          623.0,
+          2146.0
+        ],
+        "ink_height_css_px": 9.0,
+        "estimated_font_size_css_px": 12.5,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          440,
+          2138,
+          605,
+          2151
+        ],
+        "bbox_css_px": [
+          440.0,
+          2138.0,
+          605.0,
+          2151.0
+        ],
+        "ink_height_css_px": 13.0,
+        "estimated_font_size_css_px": 18.1,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          440,
+          2150,
+          624,
+          2162
+        ],
+        "bbox_css_px": [
+          440.0,
+          2150.0,
+          624.0,
+          2162.0
+        ],
+        "ink_height_css_px": 12.0,
+        "estimated_font_size_css_px": 16.7,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          591,
+          2171,
+          605,
+          2181
+        ],
+        "bbox_css_px": [
+          591.0,
+          2171.0,
+          605.0,
+          2181.0
+        ],
+        "ink_height_css_px": 10.0,
+        "estimated_font_size_css_px": 13.9,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          501,
+          2201,
+          512,
+          2206
+        ],
+        "bbox_css_px": [
+          501.0,
+          2201.0,
+          512.0,
+          2206.0
+        ],
+        "ink_height_css_px": 5.0,
+        "estimated_font_size_css_px": 6.9,
+        "component_count": 1,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          37,
+          2221,
+          643,
+          2255
+        ],
+        "bbox_css_px": [
+          37.0,
+          2221.0,
+          643.0,
+          2255.0
+        ],
+        "ink_height_css_px": 34.0,
+        "estimated_font_size_css_px": 47.2,
+        "component_count": 10,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          94,
+          2235,
+          184,
+          2264
+        ],
+        "bbox_css_px": [
+          94.0,
+          2235.0,
+          184.0,
+          2264.0
+        ],
+        "ink_height_css_px": 29.0,
+        "estimated_font_size_css_px": 40.3,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          99,
+          2260,
+          634,
+          2301
+        ],
+        "bbox_css_px": [
+          99.0,
+          2260.0,
+          634.0,
+          2301.0
+        ],
+        "ink_height_css_px": 41.0,
+        "estimated_font_size_css_px": 56.9,
+        "component_count": 5,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          255,
+          2260,
+          614,
+          2276
+        ],
+        "bbox_css_px": [
+          255.0,
+          2260.0,
+          614.0,
+          2276.0
+        ],
+        "ink_height_css_px": 16.0,
+        "estimated_font_size_css_px": 22.2,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          255,
+          2278,
+          610,
+          2314
+        ],
+        "bbox_css_px": [
+          255.0,
+          2278.0,
+          610.0,
+          2314.0
+        ],
+        "ink_height_css_px": 36.0,
+        "estimated_font_size_css_px": 50.0,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          255,
+          2315,
+          653,
+          2332
+        ],
+        "bbox_css_px": [
+          255.0,
+          2315.0,
+          653.0,
+          2332.0
+        ],
+        "ink_height_css_px": 17.0,
+        "estimated_font_size_css_px": 23.6,
+        "component_count": 4,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          96,
+          2321,
+          500,
+          2357
+        ],
+        "bbox_css_px": [
+          96.0,
+          2321.0,
+          500.0,
+          2357.0
+        ],
+        "ink_height_css_px": 36.0,
+        "estimated_font_size_css_px": 50.0,
+        "component_count": 6,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          129,
+          2346,
+          154,
+          2349
+        ],
+        "bbox_css_px": [
+          129.0,
+          2346.0,
+          154.0,
+          2349.0
+        ],
+        "ink_height_css_px": 3.0,
+        "estimated_font_size_css_px": 4.2,
+        "component_count": 3,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          680,
+          2349,
+          717,
+          2393
+        ],
+        "bbox_css_px": [
+          680.0,
+          2349.0,
+          717.0,
+          2393.0
+        ],
+        "ink_height_css_px": 44.0,
+        "estimated_font_size_css_px": 61.1,
+        "component_count": 8,
+        "confidence": "higher"
+      },
+      {
+        "bbox_px": [
+          701,
+          2358,
+          714,
+          2363
+        ],
+        "bbox_css_px": [
+          701.0,
+          2358.0,
+          714.0,
+          2363.0
+        ],
+        "ink_height_css_px": 5.0,
+        "estimated_font_size_css_px": 6.9,
+        "component_count": 2,
+        "confidence": "low"
+      },
+      {
+        "bbox_px": [
+          100,
+          2403,
+          656,
+          2423
+        ],
+        "bbox_css_px": [
+          100.0,
+          2403.0,
+          656.0,
+          2423.0
+        ],
+        "ink_height_css_px": 20.0,
+        "estimated_font_size_css_px": 27.8,
+        "component_count": 6,
+        "confidence": "medium"
+      },
+      {
+        "bbox_px": [
+          195,
+          2417,
+          222,
+          2440
+        ],
+        "bbox_css_px": [
+          195.0,
+          2417.0,
+          222.0,
+          2440.0
+        ],
+        "ink_height_css_px": 23.0,
+        "estimated_font_size_css_px": 31.9,
+        "component_count": 2,
+        "confidence": "low"
+      }
+    ]
+  },
+  "spacing": {
+    "between_candidate_surfaces": {
+      "horizontal": {
+        "observations": 0,
+        "common_gaps_css_px": []
+      },
+      "vertical": {
+        "observations": 0,
+        "common_gaps_css_px": []
+      }
+    },
+    "caveat": "Only gaps between detected candidate surfaces; this does not directly measure CSS padding or margins."
+  },
+  "horizontal_regions": [
+    {
+      "y_css_px": 38.0,
+      "height_css_px": 2153.0
+    },
+    {
+      "y_css_px": 2240.0,
+      "height_css_px": 15.0
+    }
+  ],
+  "css_token_candidates": {
+    "color": {
+      "background_candidate": "#231C31",
+      "accent_candidates": [
+        "#1A0742",
+        "#28164C",
+        "#FDD15B",
+        "#352657",
+        "#FE7C53",
+        "#CFCBD3"
+      ],
+      "ink_candidates": [
+        "#231C31",
+        "#090513",
+        "#6C637E",
+        "#382415",
+        "#5A5740",
+        "#92889E"
+      ],
+      "frequent_surface_fills": [
+        {
+          "hex": "#F5F1FD",
+          "count": 1
+        }
+      ]
+    },
+    "typography": {
+      "font_size_candidates_css_px": [
+        20,
+        12,
+        16,
+        24,
+        18,
+        26,
+        36,
+        48
+      ],
+      "font_family": "not inferable from pixels alone",
+      "font_weight": "not reliably inferable from pixels alone"
+    },
+    "radius": {
+      "candidate_values_css_px": [],
+      "confidence": "low_to_medium; validate individual card crops"
+    },
+    "spacing": {
+      "horizontal_gap_candidates": [],
+      "vertical_gap_candidates": []
+    }
+  },
+  "evidence_index": {
+    "color_samples": "palette",
+    "background_candidate": "background",
+    "component_geometry_candidates": "surfaces",
+    "typography_geometry_candidates": "typography.text_line_candidates",
+    "spacing_candidates": "spacing",
+    "section_geometry_candidates": "section_candidates",
+    "crop_to_source_mapping": "crop_manifest.crops"
+  },
+  "limitations": [
+    "A screenshot cannot reveal original CSS declarations or font family.",
+    "DPR must be supplied correctly to convert image pixels to CSS pixels.",
+    "Surface and text detection are heuristic; inspect debug overlay and crops.",
+    "Automatic section boundaries are visual candidates, not confirmed DOM section boundaries.",
+    "Component crops are unclassified surface candidates; a VLM or human must assign semantic names.",
+    "Photographs, gradients, shadows, overlays and transparent layers can confuse color and surface detection."
+  ]
+}

@@ -1,0 +1,548 @@
+[
+  {
+    "url": "https://sabar.sch.id/mengenal/apa-itu-sekolah-alam",
+    "file": "/tmp/scrape-v2/mengenal-apa-itu-sekolah-alam.md",
+    "ok": true,
+    "words": 983,
+    "description": "Sekolah alam bukan sekadar sering belajar di luar ruangan. Di SABar, alam adalah ruang, media, konteks, dan sumber belajar lewat pengalaman nyata."
+  },
+  {
+    "url": "https://sabar.sch.id/mengenal/mengapa-sekolah-alam",
+    "file": "/tmp/scrape-v2/mengenal-mengapa-sekolah-alam.md",
+    "ok": true,
+    "words": 1135,
+    "description": "Mengapa memilih sekolah alam untuk anak? Di SABar anak belajar dengan mengalami, mencoba, bertanya, bekerja sama, gagal, memperbaiki, dan bertanggung jawab."
+  },
+  {
+    "url": "https://sabar.sch.id/mengenal/perjalanan",
+    "file": "/tmp/scrape-v2/mengenal-perjalanan.md",
+    "ok": true,
+    "words": 754,
+    "description": "Perjalanan Sekolah Alam Baturraden dari sekolah usia dini pada 2011, jenjang SD, PKBM untuk remaja, layanan inklusi, hingga Yayasan Sekolah Rumah Indonesia."
+  },
+  {
+    "url": "https://sabar.sch.id/mengenal/sabar-hari-ini",
+    "file": "/tmp/scrape-v2/mengenal-sabar-hari-ini.md",
+    "ok": true,
+    "words": 1011,
+    "description": "Potret SABar School hari ini: TK, SD, PKBM dengan Sekolah Menengah dan Sekolah Kemandirian, SLC, yayasan, lokasi di lereng Gunung Slamet, dan arah ke depan."
+  },
+  {
+    "url": "https://sabar.sch.id/mengenal/visi-misi-nilai",
+    "file": "/tmp/scrape-v2/mengenal-visi-misi-nilai.md",
+    "ok": true,
+    "words": 1039,
+    "description": "Visi, misi, tujuan, dan nilai SABAR (Soulful, Akhlak, Beyond, Achieve, Responsibility) Sekolah Alam Baturraden, serta bagaimana semuanya hidup dalam keseharian..."
+  },
+  {
+    "url": "https://sabar.sch.id/mengenal/yayasan",
+    "file": "/tmp/scrape-v2/mengenal-yayasan.md",
+    "ok": true,
+    "words": 864,
+    "description": "SABar School berada di bawah Yayasan Sekolah Rumah Indonesia. Kenali struktur yayasan, pengelolaan oleh pengurus dan kepala sekolah, serta tiga satuan pendidika..."
+  },
+  {
+    "url": "https://sabar.sch.id/mengenal/legalitas",
+    "file": "/tmp/scrape-v2/mengenal-legalitas.md",
+    "ok": true,
+    "words": 872,
+    "description": "Status resmi TK Alam Baturraden, SD Alam Baturraden, dan PKBM Alam Purwokerto: NPSN, izin operasional, akreditasi BAN-PDM, dan cara memeriksanya di sumber resmi..."
+  },
+  {
+    "url": "https://sabar.sch.id/mengenal/dalam-angka",
+    "file": "/tmp/scrape-v2/mengenal-dalam-angka.md",
+    "ok": true,
+    "words": 280,
+    "description": "Jumlah murid aktif, guru dan tenaga kependidikan, serta rombongan belajar di TK Alam Baturraden, SD Alam Baturraden, dan PKBM Alam Purwokerto, diperbarui otomat..."
+  },
+  {
+    "url": "https://sabar.sch.id/lulusan",
+    "file": "/tmp/scrape-v2/lulusan.md",
+    "ok": true,
+    "words": 782,
+    "description": "Gambaran manusia yang ingin ditumbuhkan SABar School: berakhlak, berlogika, mandiri, produktif, mengenal diri, dan siap belajar sepanjang hayat."
+  },
+  {
+    "url": "https://sabar.sch.id/cara-belajar/setiap-anak-berbeda",
+    "file": "/tmp/scrape-v2/cara-belajar-setiap-anak-berbeda.md",
+    "ok": true,
+    "words": 1065,
+    "description": "Di Sekolah Alam Baturraden, perbedaan tempo belajar, minat, dan kebutuhan anak bukan gangguan. Tanpa ranking, setiap anak diamati dari perjalanannya sendiri."
+  },
+  {
+    "url": "https://sabar.sch.id/cara-belajar/merawat-fitrah",
+    "file": "/tmp/scrape-v2/cara-belajar-merawat-fitrah.md",
+    "ok": true,
+    "words": 903,
+    "description": "Makna \"Merawat Fitrah, Menyalakan Potensi\" dalam praktik harian di Sekolah Alam Baturraden: ruang aman untuk bertanya dan pengalaman beragam untuk tumbuh."
+  },
+  {
+    "url": "https://sabar.sch.id/cara-belajar/discover-the-great-in-you",
+    "file": "/tmp/scrape-v2/cara-belajar-discover-the-great-in-you.md",
+    "ok": true,
+    "words": 789,
+    "description": "Bagaimana SABar membantu anak, dari SD akhir hingga remaja, mengenali kekuatan, minat, dan jalan tumbuhnya lewat rapor bakat, proyek, Learn to Maestro, dan maga..."
+  },
+  {
+    "url": "https://sabar.sch.id/cara-belajar/wellbeing-school",
+    "file": "/tmp/scrape-v2/cara-belajar-wellbeing-school.md",
+    "ok": true,
+    "words": 854,
+    "description": "Apa arti wellbeing school bagi anak dan orang tua: aman, diterima, sehat, terhubung, berkembang, dan punya ruang menjadi diri sendiri. Begini SABar menjalankann..."
+  },
+  {
+    "url": "https://sabar.sch.id/cara-belajar/bukan-hanya-nilai-rapor",
+    "file": "/tmp/scrape-v2/cara-belajar-bukan-hanya-nilai-rapor.md",
+    "ok": true,
+    "words": 930,
+    "description": "Di Sekolah Alam Baturraden, perkembangan anak dilihat utuh: akhlak, pikiran, sosial, emosi, fisik, kemandirian, dan minat, lewat Progress Report naratif."
+  },
+  {
+    "url": "https://sabar.sch.id/cara-belajar/sehari-bersama-sobat-sabar",
+    "file": "/tmp/scrape-v2/cara-belajar-sehari-bersama-sobat-sabar.md",
+    "ok": true,
+    "words": 885,
+    "description": "Ikuti satu hari Sobat SABar dari sambutan pagi, circle time, Al-Qur'an, eksplorasi tema, sampai makan siang dan cuci piring sendiri, untuk TK sampai remaja."
+  },
+  {
+    "url": "https://sabar.sch.id/cara-belajar/pagi-dimulai-dengan-adab",
+    "file": "/tmp/scrape-v2/cara-belajar-pagi-dimulai-dengan-adab.md",
+    "ok": true,
+    "words": 836,
+    "description": "Salam, salim, doa, circle time, muroja'ah, dan shalat dhuha: begini pagi di Sekolah Alam Baturraden membangun kesiapan emosi anak sebelum belajar, lewat pembias..."
+  },
+  {
+    "url": "https://sabar.sch.id/cara-belajar/tidak-selalu-di-balik-meja",
+    "file": "/tmp/scrape-v2/cara-belajar-tidak-selalu-di-balik-meja.md",
+    "ok": true,
+    "words": 1060,
+    "description": "Di SABar School, saung, kebun, sungai, pasar, dan masyarakat Baturraden adalah ruang belajar harian anak. Seperti inilah kelas yang tidak berdinding."
+  },
+  {
+    "url": "https://sabar.sch.id/cara-belajar/belajar-dengan-tangan",
+    "file": "/tmp/scrape-v2/cara-belajar-belajar-dengan-tangan.md",
+    "ok": true,
+    "words": 924,
+    "description": "Eksperimen, fun cooking, crafting, gerak dan lagu, storytelling, dan role play: beginilah anak di SABar School belajar dengan tangan, tubuh, dan pengalaman nyat..."
+  },
+  {
+    "url": "https://sabar.sch.id/cara-belajar/mengurus-diri-sendiri",
+    "file": "/tmp/scrape-v2/cara-belajar-mengurus-diri-sendiri.md",
+    "ok": true,
+    "words": 741,
+    "description": "Makan sendiri, ke toilet sendiri, menyikat gigi, menata sepatu, mengikat tali, melipat baju: beginilah anak di SABar School belajar mengurus diri sesuai usianya..."
+  },
+  {
+    "url": "https://sabar.sch.id/cara-belajar/piring-tidak-hilang-sendiri",
+    "file": "/tmp/scrape-v2/cara-belajar-piring-tidak-hilang-sendiri.md",
+    "ok": true,
+    "words": 944,
+    "description": "Di SABar School, setelah makan siang anak mencuci peralatan makannya sendiri, membersihkan tempat makan, dan memilah sampah. Tanggung jawab tumbuh dari hal keci..."
+  },
+  {
+    "url": "https://sabar.sch.id/cara-belajar/berkebun",
+    "file": "/tmp/scrape-v2/cara-belajar-berkebun.md",
+    "ok": true,
+    "words": 715,
+    "description": "Menanam benih di kapas, membuat kompos mini, memanen bayam: dari berkebun di raised bed, anak SABar School belajar sains, hitung, sabar, syukur, dan bisnis."
+  },
+  {
+    "url": "https://sabar.sch.id/cara-belajar/bermain-peran",
+    "file": "/tmp/scrape-v2/cara-belajar-bermain-peran.md",
+    "ok": true,
+    "words": 729,
+    "description": "Pasar-pasaran, arak-arakan desa, astronot, petugas bencana, dalang wayang: lewat bermain peran, anak di SABar School belajar bahasa, empati, sosial, dan komunik..."
+  },
+  {
+    "url": "https://sabar.sch.id/kurikulum/empat-pilar",
+    "file": "/tmp/scrape-v2/kurikulum-empat-pilar.md",
+    "ok": true,
+    "words": 819,
+    "description": "Akhlak, logika, leadership, dan bisnis: empat pilar yang menjadi kerangka belajar di semua jenjang SABar, dari TK sampai Sekolah Menengah dan Kemandirian."
+  },
+  {
+    "url": "https://sabar.sch.id/kurikulum/pilar-akhlak",
+    "file": "/tmp/scrape-v2/kurikulum-pilar-akhlak.md",
+    "ok": true,
+    "words": 803,
+    "description": "Pilar akhlak di SABar menumbuhkan adab, ibadah, empati, dan tanggung jawab kepada manusia dan alam lewat keteladanan fasilitator dan kebiasaan harian, bukan cer..."
+  },
+  {
+    "url": "https://sabar.sch.id/kurikulum/pilar-logika",
+    "file": "/tmp/scrape-v2/kurikulum-pilar-logika.md",
+    "ok": true,
+    "words": 777,
+    "description": "Pilar logika di SABar melatih anak bertanya, mengamati, bernalar, membaca, berhitung, dan meneliti lewat alam, sehingga tidak hanya menghafal jawaban."
+  },
+  {
+    "url": "https://sabar.sch.id/kurikulum/pilar-leadership",
+    "file": "/tmp/scrape-v2/kurikulum-pilar-leadership.md",
+    "ok": true,
+    "words": 825,
+    "description": "Leadership di SABar bukan jabatan ketua. Anak belajar memimpin diri: mandiri, berani memutuskan, bangkit setelah gagal, dan bekerja sama lewat outbound."
+  },
+  {
+    "url": "https://sabar.sch.id/kurikulum/pilar-bisnis",
+    "file": "/tmp/scrape-v2/kurikulum-pilar-bisnis.md",
+    "ok": true,
+    "words": 816,
+    "description": "Pilar bisnis di SABar bukan mencetak pengusaha, melainkan melatih anak berkarya, menawarkan, melayani, dan bertanggung jawab lewat Market Day dan magang."
+  },
+  {
+    "url": "https://sabar.sch.id/kurikulum/akhlak-sebagai-pijakan",
+    "file": "/tmp/scrape-v2/kurikulum-akhlak-sebagai-pijakan.md",
+    "ok": true,
+    "words": 805,
+    "description": "Di SABar, nilai Islam tidak berhenti di pelajaran agama. Apa pun kegiatannya, akhlak menjadi pijakan: dari salim pagi, adab makan, sampai cara memperlakukan ala..."
+  },
+  {
+    "url": "https://sabar.sch.id/kurikulum/bertumbuh-bersama-al-quran",
+    "file": "/tmp/scrape-v2/kurikulum-bertumbuh-bersama-al-quran.md",
+    "ok": true,
+    "words": 886,
+    "description": "Program Al-Qur'an SABar: belajar membaca dengan metode Ummi, hafalan dan muroja'ah harian, halaqah, tasmi', hadits, dan Quranic Camp, menekankan pengamalan."
+  },
+  {
+    "url": "https://sabar.sch.id/kurikulum/tidak-hanya-menghafal",
+    "file": "/tmp/scrape-v2/kurikulum-tidak-hanya-menghafal.md",
+    "ok": true,
+    "words": 869,
+    "description": "Tadabbur alam, adab makan, kejujuran saat berjualan, menjaga lingkungan, dan ibadah sebagai pengalaman. Begini Al-Qur'an dijalani, bukan hanya dihafal, di SABar..."
+  },
+  {
+    "url": "https://sabar.sch.id/kurikulum/target-qurani",
+    "file": "/tmp/scrape-v2/kurikulum-target-qurani.md",
+    "ok": true,
+    "words": 800,
+    "description": "Ekspektasi Al-Qur'an di SABar bertahap: surat pendek dan doa harian di TK, tahfidz bertahap di SD, hingga juz dan hadits berjenjang di Sekolah Menengah."
+  },
+  {
+    "url": "https://sabar.sch.id/kurikulum/penilaian-dan-progress-report",
+    "file": "/tmp/scrape-v2/kurikulum-penilaian-dan-progress-report.md",
+    "ok": true,
+    "words": 885,
+    "description": "SABar tidak memeringkat anak. Perkembangan dilaporkan lewat Progress Report tiap triwulan: narasi dari observasi, portofolio, dan karya, dibahas bersama orang t..."
+  },
+  {
+    "url": "https://sabar.sch.id/program/alam-laboratorium",
+    "file": "/tmp/scrape-v2/program-alam-laboratorium.md",
+    "ok": true,
+    "words": 903,
+    "description": "Di SABar School, hutan damar, kebun, curug, sungai, dan desa di kaki Gunung Slamet menjadi laboratorium harian untuk observasi, eksperimen, riset, dan tadabbur."
+  },
+  {
+    "url": "https://sabar.sch.id/program/outbound",
+    "file": "/tmp/scrape-v2/program-outbound.md",
+    "ok": true,
+    "words": 719,
+    "description": "Outbound di SABar School melatih keberanian, komunikasi, kerja sama, dan pantang menyerah. Dari permainan TK sampai rappelling remaja, setiap tantangan punya tu..."
+  },
+  {
+    "url": "https://sabar.sch.id/program/camping-dan-sekolah-malam",
+    "file": "/tmp/scrape-v2/program-camping-dan-sekolah-malam.md",
+    "ok": true,
+    "words": 736,
+    "description": "Sekolah Malam, Quranic Camp, Family Camp, dan camping remaja di SABar School: anak belajar mengurus diri, kebersamaan, dan spiritualitas di luar rutinitas rumah..."
+  },
+  {
+    "url": "https://sabar.sch.id/program/trekking-mountaineering-survival",
+    "file": "/tmp/scrape-v2/program-trekking-mountaineering-survival.md",
+    "ok": true,
+    "words": 639,
+    "description": "Dari trekking curug di TK sampai mountaineering basic, survival, dan advance bagi remaja: SABar School melatih kesiapan fisik, kepemimpinan, dan keputusan."
+  },
+  {
+    "url": "https://sabar.sch.id/program/outing-live-in-backpacker",
+    "file": "/tmp/scrape-v2/program-outing-live-in-backpacker.md",
+    "ok": true,
+    "words": 729,
+    "description": "Dari outing TK ke balai desa sampai live-in remaja di luar provinsi dan backpacker ke luar negeri: SABar School mengajak anak belajar dari tempat dan perjalanan..."
+  },
+  {
+    "url": "https://sabar.sch.id/program/life-skill",
+    "file": "/tmp/scrape-v2/program-life-skill.md",
+    "ok": true,
+    "words": 781,
+    "description": "Nilai bagus tidak otomatis membuat anak bisa mengurus diri. Di SABar School, life skill dan kemandirian dilatih setiap hari, dari TK hingga remaja."
+  },
+  {
+    "url": "https://sabar.sch.id/program/kemandirian-hal-kecil",
+    "file": "/tmp/scrape-v2/program-kemandirian-hal-kecil.md",
+    "ok": true,
+    "words": 763,
+    "description": "Sikat gigi, sepatu bot, tas, piring, antre, dan barang pribadi. Di SABar School, kemandirian anak dibangun dari kebiasaan kecil yang diulang setiap hari sejak T..."
+  },
+  {
+    "url": "https://sabar.sch.id/program/memasak-mencuci-berkebun",
+    "file": "/tmp/scrape-v2/program-memasak-mencuci-berkebun.md",
+    "ok": true,
+    "words": 930,
+    "description": "Fun cooking, jungle cooking, mencuci baju, farming di raised bed, kompos, Infaq Sampah, dan ecobrick: practical life yang dikerjakan anak sendiri di SABar Schoo..."
+  },
+  {
+    "url": "https://sabar.sch.id/program/life-skill-bertumbuh",
+    "file": "/tmp/scrape-v2/program-life-skill-bertumbuh.md",
+    "ok": true,
+    "words": 836,
+    "description": "Tugas anak TK tidak sama dengan SD, dan SD tidak sama dengan remaja. Lihat bagaimana tanggung jawab life skill di SABar School naik bertahap sesuai usia."
+  },
+  {
+    "url": "https://sabar.sch.id/program/dari-dibantu-menjadi-bisa",
+    "file": "/tmp/scrape-v2/program-dari-dibantu-menjadi-bisa.md",
+    "ok": true,
+    "words": 823,
+    "description": "Dari disuapi menjadi makan sendiri, dari ditunggui menjadi berani sendiri. Begitulah SABar School mengamati dan merayakan kemandirian anak, tanpa ranking."
+  },
+  {
+    "url": "https://sabar.sch.id/program/minat-bakat",
+    "file": "/tmp/scrape-v2/program-minat-bakat.md",
+    "ok": true,
+    "words": 991,
+    "description": "Cara SABar School mengamati dan menumbuhkan minat bakat anak dari TK sampai remaja: Capturing Talent, Learn to Maestro, project, portfolio, dan magang."
+  },
+  {
+    "url": "https://sabar.sch.id/program/capturing-talent",
+    "file": "/tmp/scrape-v2/program-capturing-talent.md",
+    "ok": true,
+    "words": 862,
+    "description": "Capturing Talent di SABar School: potensi anak diamati lewat aktivitas, karya, dan pola ketertarikan, lalu dibicarakan bersama orang tua tiap triwulan."
+  },
+  {
+    "url": "https://sabar.sch.id/program/learn-to-maestro",
+    "file": "/tmp/scrape-v2/program-learn-to-maestro.md",
+    "ok": true,
+    "words": 916,
+    "description": "Learn to Maestro di SABar School: anak belajar langsung dari orang yang sungguh-sungguh berkarya di bidangnya, dari pegiat sejarah Banyumas sampai pelaku usaha."
+  },
+  {
+    "url": "https://sabar.sch.id/program/project-dan-portfolio",
+    "file": "/tmp/scrape-v2/program-project-dan-portfolio.md",
+    "ok": true,
+    "words": 665,
+    "description": "Di SABar School, karya anak menjadi jejak perkembangan: portofolio sejak TK, rapor naratif dan rapor bakat di SD, serta project berjenjang di SM."
+  },
+  {
+    "url": "https://sabar.sch.id/program/magang",
+    "file": "/tmp/scrape-v2/program-magang.md",
+    "ok": true,
+    "words": 912,
+    "description": "Magang berjenjang di Sekolah Menengah SABar: kreatif dan kuliner, manajemen dan UMKM, lalu industri. Remaja belajar dari dunia kerja sesuai usianya."
+  },
+  {
+    "url": "https://sabar.sch.id/program/market-day",
+    "file": "/tmp/scrape-v2/program-market-day.md",
+    "ok": true,
+    "words": 781,
+    "description": "Market Day digelar di semua unit SABar dua pekan sekali dengan tema berganti, dari bermain jual beli di TK hingga business plan dan magang di SM."
+  },
+  {
+    "url": "https://sabar.sch.id/program/membuat-menawarkan-bertanggung-jawab",
+    "file": "/tmp/scrape-v2/program-membuat-menawarkan-bertanggung-jawab.md",
+    "ok": true,
+    "words": 868,
+    "description": "Lewat Market Day dan project bisnis, anak SABar belajar produk, modal, harga, pelayanan, komunikasi, pencatatan, dan evaluasi secara utuh."
+  },
+  {
+    "url": "https://sabar.sch.id/program/entrepreneurship",
+    "file": "/tmp/scrape-v2/program-entrepreneurship.md",
+    "ok": true,
+    "words": 816,
+    "description": "Pilar bisnis di SABar School melatih ownership, kreativitas, problem solving, komunikasi, dan value creation. Bukan mencetak pedagang."
+  },
+  {
+    "url": "https://sabar.sch.id/english-club-project",
+    "file": "/tmp/scrape-v2/english-club-project.md",
+    "ok": true,
+    "words": 395,
+    "description": "English Club dirancang untuk melatih kemampuan berbahasa Inggris secara alami melalui aktivitas yang menyenangkan, interaktif, dan eksploratif."
+  },
+  {
+    "url": "https://sabar.sch.id/program/ruang-bersuara",
+    "file": "/tmp/scrape-v2/program-ruang-bersuara.md",
+    "ok": true,
+    "words": 959,
+    "description": "Storytelling, perkusi, gerak dan lagu, crafting, hingga bermain peran: cara SABar memberi anak ruang untuk mengolah imajinasi, suara, dan keberanian."
+  },
+  {
+    "url": "https://sabar.sch.id/program/festival-budaya",
+    "file": "/tmp/scrape-v2/program-festival-budaya.md",
+    "ok": true,
+    "words": 973,
+    "description": "Festival Budaya tahunan SABar: sepekan mengenal budaya Nusantara dan dunia lewat pertunjukan, stand budaya, kuliner, dan keterlibatan keluarga di tiap kelas."
+  },
+  {
+    "url": "https://sabar.sch.id/program/festival-talent",
+    "file": "/tmp/scrape-v2/program-festival-talent.md",
+    "ok": true,
+    "words": 949,
+    "description": "Festival Talent, drama musikal, dan Student Recognition di SABar: panggung sebagai ruang apresiasi dan cara melihat pertumbuhan anak, bukan kemegahan acara."
+  },
+  {
+    "url": "https://sabar.sch.id/program/satu-tahun-bersama-sabar",
+    "file": "/tmp/scrape-v2/program-satu-tahun-bersama-sabar.md",
+    "ok": true,
+    "words": 738,
+    "description": "Perjalanan satu tahun ajaran di SABar: MPLS, Market Day, Family Camp, Festival Talent, Festival Budaya, Quranic Camp, Qurban, hingga Akhirussanah."
+  },
+  {
+    "url": "https://sabar.sch.id/program/belajar-dari-masyarakat",
+    "file": "/tmp/scrape-v2/program-belajar-dari-masyarakat.md",
+    "ok": true,
+    "words": 810,
+    "description": "Live-in, kunjungan UMKM, Safari Ramadhan, taman baca, dan proyek sosial: cara SABar menjadikan masyarakat sekitar sebagai ruang belajar nyata bagi anak dan rema..."
+  },
+  {
+    "url": "https://sabar.sch.id/program/melampaui-batas-sekolah",
+    "file": "/tmp/scrape-v2/program-melampaui-batas-sekolah.md",
+    "ok": true,
+    "words": 727,
+    "description": "Dari Banyumas ke luar kota, luar pulau, dan luar negeri: cara SABar memperluas ruang belajar anak lewat live-in berjenjang, backpacker, Edutrain, dan jejaring m..."
+  },
+  {
+    "url": "https://sabar.sch.id/program/bahasa-inggris",
+    "file": "/tmp/scrape-v2/program-bahasa-inggris.md",
+    "ok": true,
+    "words": 805,
+    "description": "Setiap Sabtu SABar menggelar program bahasa Inggris. Di hari biasa, bahasa Inggris hadir lewat kosakata tematik, Fun English, dan percakapan sehari-hari."
+  },
+  {
+    "url": "https://sabar.sch.id/inklusi",
+    "file": "/tmp/scrape-v2/inklusi.md",
+    "ok": true,
+    "words": 763,
+    "description": "SABar adalah sekolah inklusi: anak reguler dan anak berkebutuhan khusus belajar bersama. Kenali kelas inklusi, Sekolah Kemandirian, SLC, dan pendekatan SaNGaT."
+  },
+  {
+    "url": "https://sabar.sch.id/inklusi/belajar-bersama",
+    "file": "/tmp/scrape-v2/inklusi-belajar-bersama.md",
+    "ok": true,
+    "words": 822,
+    "description": "Di kelas inklusi SABar, anak berkebutuhan khusus dan teman-temannya belajar bersama. Manfaatnya dua arah: penerimaan, empati, dan kemampuan sosial yang nyata."
+  },
+  {
+    "url": "https://sabar.sch.id/inklusi/sangat",
+    "file": "/tmp/scrape-v2/inklusi-sangat.md",
+    "ok": true,
+    "words": 1059,
+    "description": "SaNGaT SABar (SNGT) adalah pendekatan terapi berbasis alam: sensori motor, komunikasi, sosial, bantu diri, dan akademik dilatih lewat kegiatan nyata di sekolah."
+  },
+  {
+    "url": "https://sabar.sch.id/inklusi/pendidikan-dan-terapi",
+    "file": "/tmp/scrape-v2/inklusi-pendidikan-dan-terapi.md",
+    "ok": true,
+    "words": 847,
+    "description": "Di SABar, kemampuan yang dilatih dalam terapi langsung dipakai di kelas, kebun, dapur, dan rumah. Terapis, pendamping, dan orang tua memegang satu rencana."
+  },
+  {
+    "url": "https://sabar.sch.id/inklusi/unit-kemandirian",
+    "file": "/tmp/scrape-v2/inklusi-unit-kemandirian.md",
+    "ok": true,
+    "words": 916,
+    "description": "Unit Kemandirian SABar memadukan pendidikan, terapi, pendampingan, social skill, self-help, dan life skill untuk Sobat Kemandirian di Sun Class dan Coral Class."
+  },
+  {
+    "url": "https://sabar.sch.id/inklusi/kemandirian-bermakna",
+    "file": "/tmp/scrape-v2/inklusi-kemandirian-bermakna.md",
+    "ok": true,
+    "words": 830,
+    "description": "Pendampingan di SABar tidak menyeragamkan anak, tetapi mengoptimalkan kemampuan hidup sesuai kapasitasnya: mengurus diri, berkomunikasi, dan berkarya."
+  },
+  {
+    "url": "https://sabar.sch.id/unit/tk",
+    "file": "/tmp/scrape-v2/unit-tk.md",
+    "ok": true,
+    "words": 1355,
+    "description": "Play Group dan TK Alam Baturraden, unit usia dini SABar School. Kenali Mercury Class dan Venus Class, ritme hari, farming, outbound, dan alur SPMB."
+  },
+  {
+    "url": "https://sabar.sch.id/unit/sd",
+    "file": "/tmp/scrape-v2/unit-sd.md",
+    "ok": true,
+    "words": 1289,
+    "description": "SD Alam Baturraden, unit sekolah dasar SABar School. Kenali Earth Class sampai Neptune Class, ritme hari, program petualangan, life skill, Qur'an, dan SPMB."
+  },
+  {
+    "url": "https://sabar.sch.id/unit/sekolah-menengah",
+    "file": "/tmp/scrape-v2/unit-sekolah-menengah.md",
+    "ok": true,
+    "words": 1169,
+    "description": "Sekolah Menengah SABar School di PKBM Alam Purwokerto: Paket B dan Paket C untuk remaja, dengan magang, live-in, mountaineering, dan Learn to Maestro."
+  },
+  {
+    "url": "https://sabar.sch.id/unit/sekolah-kemandirian",
+    "file": "/tmp/scrape-v2/unit-sekolah-kemandirian.md",
+    "ok": true,
+    "words": 1088,
+    "description": "Sekolah Kemandirian SABar School, unit anak berkebutuhan khusus di PKBM Alam Purwokerto. Kenali Sun Class, kluster, SaNGaT SABar, dan alur observasi."
+  },
+  {
+    "url": "https://sabar.sch.id/unit/sabar-learning-centre",
+    "file": "/tmp/scrape-v2/unit-sabar-learning-centre.md",
+    "ok": true,
+    "words": 1082,
+    "description": "SABar Learning Centre (SLC), unit inklusi SABar School di Kabupaten Cilacap dan bagian dari PKBM Alam Purwokerto. Kenali Coral Class, pendekatan, dan cara memul..."
+  },
+  {
+    "url": "https://sabar.sch.id/spmb/biaya",
+    "file": "/tmp/scrape-v2/spmb-biaya.md",
+    "ok": true,
+    "words": 660,
+    "description": "Biaya sekolah di SABar menyesuaikan kebutuhan tiap anak, sehingga tidak dituliskan baku. Untuk rinciannya, hubungi admin SPMB SABar dan jadwalkan kunjungan."
+  },
+  {
+    "url": "https://sabar.sch.id/spmb/faq",
+    "file": "/tmp/scrape-v2/spmb-faq.md",
+    "ok": true,
+    "words": 994,
+    "description": "Jawaban atas pertanyaan orang tua tentang SABar: akreditasi, ijazah, kurikulum, penilaian tanpa ranking, inklusi, SPMB, biaya, makan siang, bawaan, dan Market D..."
+  },
+  {
+    "url": "https://sabar.sch.id/spmb/murid-pindahan",
+    "file": "/tmp/scrape-v2/spmb-murid-pindahan.md",
+    "ok": true,
+    "words": 845,
+    "description": "SABar menerima murid pindahan di TK, SD, Sekolah Menengah, Sekolah Kemandirian, dan SLC. Alurnya sama: berbincang, observasi, lalu bicarakan kelas yang sesuai."
+  },
+  {
+    "url": "https://sabar.sch.id/orang-tua",
+    "file": "/tmp/scrape-v2/orang-tua.md",
+    "ok": true,
+    "words": 625,
+    "description": "Di SABar, orang tua ikut belajar lewat Sekolah Orang Tua (SOS), membahas Progress Report tiap triwulan, hadir di Parent Day, dan berkumpul di Tapake Ramane."
+  },
+  {
+    "url": "https://sabar.sch.id/orang-tua/parent-day",
+    "file": "/tmp/scrape-v2/orang-tua-parent-day.md",
+    "ok": true,
+    "words": 661,
+    "description": "Di Parent Day SABar, Ayah Bunda menjadi guru tamu dan membawa profesi atau keahliannya ke kelas. Anak belajar dari orang dewasa nyata; karya anak dipamerkan."
+  },
+  {
+    "url": "https://sabar.sch.id/orang-tua/family-day-dan-family-camp",
+    "file": "/tmp/scrape-v2/orang-tua-family-day-dan-family-camp.md",
+    "ok": true,
+    "words": 646,
+    "description": "Family Camp setahun sekali dan Family Day di SABar bukan sekadar wisata keluarga: ruang bonding, komunitas, dan wellbeing bagi orang tua, anak, dan fasilitator."
+  },
+  {
+    "url": "https://sabar.sch.id/orang-tua/progress-report",
+    "file": "/tmp/scrape-v2/orang-tua-progress-report.md",
+    "ok": true,
+    "words": 757,
+    "description": "Setiap triwulan SABar menyusun Progress Report naratif tiap anak dan membicarakannya bersama orang tua. Tanpa ranking, fokus pada perkembangan dan kebutuhan ana..."
+  },
+  {
+    "url": "https://sabar.sch.id/orang-tua/sekolah-orang-tua",
+    "file": "/tmp/scrape-v2/orang-tua-sekolah-orang-tua.md",
+    "ok": true,
+    "words": 642,
+    "description": "SOS adalah program parenting rutin SABar, kira-kira sebulan sekali. Orang tua belajar bersama narasumber tentang tumbuh kembang, bakat, aqil baligh, dan komunik..."
+  },
+  {
+    "url": "https://sabar.sch.id/orang-tua/tapake-ramane",
+    "file": "/tmp/scrape-v2/orang-tua-tapake-ramane.md",
+    "ok": true,
+    "words": 638,
+    "description": "Tapake Ramane adalah komunitas ayah SABar. Para ayah berkumpul di Baturraden untuk belajar tentang perannya dalam pengasuhan, lalu berlanjut di grup daring."
+  }
+]

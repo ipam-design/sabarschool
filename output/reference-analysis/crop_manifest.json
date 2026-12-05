@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0",
+  "source": "references/reference.png",
+  "image_size_px": [
+    752,
+    2474
+  ],
+  "dpr": 1,
+  "coordinate_convention": "bbox is [x1, y1, x2, y2], origin at top-left, x2/y2 exclusive",
+  "crops": [
+    {
+      "id": "full-page",
+      "type": "reference",
+      "file": "references/reference.png",
+      "bbox_px": [
+        0,
+        0,
+        752,
+        2474
+      ],
+      "semantic_label": "full screenshot"
+    },
+    {
+      "id": "section-01",
+      "type": "section",
+      "file": "output/crops/sections/section-01.png",
+      "bbox_px": [
+        0,
+        0,
+        752,
+        476
+      ],
+      "content_bbox_px": [
+        0,
+        0,
+        752,
+        464
+      ],
+      "bbox_css_px": [
+        0,
+        0,
+        752,
+        476
+      ],
+      "confidence": 0.35,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-02",
+      "type": "section",
+      "file": "output/crops/sections/section-02.png",
+      "bbox_px": [
+        0,
+        452,
+        752,
+        601
+      ],
+      "content_bbox_px": [
+        0,
+        464,
+        752,
+        589
+      ],
+      "bbox_css_px": [
+        0,
+        452,
+        752,
+        601
+      ],
+      "confidence": 0.85,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-03",
+      "type": "section",
+      "file": "output/crops/sections/section-03.png",
+      "bbox_px": [
+        0,
+        577,
+        752,
+        744
+      ],
+      "content_bbox_px": [
+        0,
+        589,
+        752,
+        732
+      ],
+      "bbox_css_px": [
+        0,
+        577,
+        752,
+        744
+      ],
+      "confidence": 0.85,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-04",
+      "type": "section",
+      "file": "output/crops/sections/section-04.png",
+      "bbox_px": [
+        0,
+        720,
+        752,
+        902
+      ],
+      "content_bbox_px": [
+        0,
+        732,
+        752,
+        890
+      ],
+      "bbox_css_px": [
+        0,
+        720,
+        752,
+        902
+      ],
+      "confidence": 0.83,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-05",
+      "type": "section",
+      "file": "output/crops/sections/section-05.png",
+      "bbox_px": [
+        0,
+        878,
+        752,
+        1268
+      ],
+      "content_bbox_px": [
+        0,
+        890,
+        752,
+        1256
+      ],
+      "bbox_css_px": [
+        0,
+        878,
+        752,
+        1268
+      ],
+      "confidence": 0.85,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-06",
+      "type": "section",
+      "file": "output/crops/sections/section-06.png",
+      "bbox_px": [
+        0,
+        1244,
+        752,
+        1461
+      ],
+      "content_bbox_px": [
+        0,
+        1256,
+        752,
+        1449
+      ],
+      "bbox_css_px": [
+        0,
+        1244,
+        752,
+        1461
+      ],
+      "confidence": 0.78,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-07",
+      "type": "section",
+      "file": "output/crops/sections/section-07.png",
+      "bbox_px": [
+        0,
+        1437,
+        752,
+        1779
+      ],
+      "content_bbox_px": [
+        0,
+        1449,
+        752,
+        1767
+      ],
+      "bbox_css_px": [
+        0,
+        1437,
+        752,
+        1779
+      ],
+      "confidence": 0.79,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-08",
+      "type": "section",
+      "file": "output/crops/sections/section-08.png",
+      "bbox_px": [
+        0,
+        1755,
+        752,
+        2029
+      ],
+      "content_bbox_px": [
+        0,
+        1767,
+        752,
+        2017
+      ],
+      "bbox_css_px": [
+        0,
+        1755,
+        752,
+        2029
+      ],
+      "confidence": 0.57,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-09",
+      "type": "section",
+      "file": "output/crops/sections/section-09.png",
+      "bbox_px": [
+        0,
+        2005,
+        752,
+        2202
+      ],
+      "content_bbox_px": [
+        0,
+        2017,
+        752,
+        2190
+      ],
+      "bbox_css_px": [
+        0,
+        2005,
+        752,
+        2202
+      ],
+      "confidence": 0.74,
+      "semantic_label": null,
+      "parent": "full-page"
+    },
+    {
+      "id": "section-10",
+      "type": "section",
+      "file": "output/crops/sections/section-10.png",
+      "bbox_px": [
+        0,
+        2178,
+        752,
+        2474
+      ],
+      "content_bbox_px": [
+        0,
+        2190,
+        752,
+        2474
+      ],
+      "bbox_css_px": [
+        0,
+        2178,
+        752,
+        2474
+      ],
+      "confidence": 0.85,
+      "semantic_label": null,
+      "parent": "full-page"
+    }
+  ],
+  "path_base": "project_root",
+  "crop_root": "output/crops"
+}

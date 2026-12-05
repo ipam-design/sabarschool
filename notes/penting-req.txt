@@ -1,0 +1,14 @@
+
+
+important architectural clarification
+There are three requirements I would pay particular attention to when Pi reaches implementation.
+Requirement	            My recommendation
+Owner-managed user ID	  Use an owner-controlled user approval/allowlist mechanism and a separate internal user ID
+Google registration	Google OAuth 2.0 / OpenID Connect
+Administrator MFA	      Email OTP with expiration, attempt limits and server-side verification
+Two user levels	        Laravel middleware and policies, enforced on the server
+MCP	                    Choose a Laravel-compatible MCP transport and verify hosting support
+
+In particular, Google authentication does not automatically mean that someone is authorized to become a registered website user. Authentication establishes identity; your owner-managed approval mechanism establishes eligibility.
+
+Also, MCP support needs more than PHP hosting: Pi should assess whether your hosting supports the required HTTP transport, persistent connections if needed, and any background processes required by the selected MCP implementation.

@@ -1,0 +1,7 @@
+ What failed / was blocked
+      - Several Bash calls failed with "claude-sonnet-5.5 is temporarily unavailable (timed out), so auto mode cannot determine the safety of Bash" — a harness/classifier issue, not a real command failure. Retried with simpler commands and they succeeded.
+      - npm view playwright version was rejected by the user (no output, permission denied). The user then re-sent the same instruction to create src/ and execute Phase 4, so npm-registry lookups should be avoided in favor of the locally cached Playwright.
+      - ls .../chromium-1228/chrome-linux/chrome failed (exit 2) because the actual path is chrome-linux64/chrome.
+      - A Python crop-offset verification script (aligning each section crop against the reference to derive exact y-offsets, for extracting photo assets from the reference) was attempted and blocked by the same classifier timeout; it has not run yet.
+
+      -  A crop-offset verification script (deriving exact y-offsets to extract photo assets from the reference) never ran — blocked by those same classifier timeouts. Section crop offsets are still unverified; note the crop manifest itself shows overlapping crop bboxes (e.g. section-01 0–476 vs section-02 starting 452), whereas the layout-spec content boxes tile cleanly to 2474.

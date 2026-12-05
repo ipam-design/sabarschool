@@ -1,0 +1,54 @@
+{
+  "desktop": {
+    "status": 200,
+    "title": "Kurikulum Kami — Edukids",
+    "h1": "OUR CURRICULUM",
+    "cards": 3,
+    "values": 5,
+    "brokenImages": [],
+    "documentWidth": 1100,
+    "viewportWidth": 1100,
+    "frameHeight": 1581,
+    "explanation": true,
+    "errors": []
+  },
+  "mobile": {
+    "status": 200,
+    "title": "Kurikulum Kami — Edukids",
+    "h1": "OUR CURRICULUM",
+    "cards": 3,
+    "values": 5,
+    "brokenImages": [],
+    "documentWidth": 430,
+    "viewportWidth": 430,
+    "frameHeight": 2894,
+    "explanation": true,
+    "errors": []
+  },
+  "homepage": {
+    "status": 200,
+    "title": "Edukids — Better Future for Your Kids",
+    "h1": "Better Future For Your Kids◦",
+    "cards": 0,
+    "values": 0,
+    "brokenImages": [],
+    "documentWidth": 752,
+    "viewportWidth": 752,
+    "frameHeight": 2397,
+    "explanation": false,
+    "errors": []
+  },
+  "news": {
+    "status": 200,
+    "title": "Kabar SABAR — Edukids",
+    "h1": "Blog / News",
+    "cards": 0,
+    "values": 0,
+    "brokenImages": [],
+    "documentWidth": 1100,
+    "viewportWidth": 1100,
+    "frameHeight": 1986,
+    "explanation": false,
+    "errors": []
+  }
+}

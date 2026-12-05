@@ -1,0 +1,7 @@
+# Implementation notes
+
+- `output/layout-spec.json` parses; all 26 section/component IDs are unique, and all component parent/evidence references resolve. All 13 approved color tokens are available in `css/theme.css`. No blocking specification contradiction was found.
+- The reference is 752 × 2474. The inset frame uses the documented candidate contour (38,38)-(718,2440), not a universal panel style. Section IDs follow the specified order. Crop bands guide flow; they are not asserted to be exact semantic component boundaries.
+- Exact font families, component bounds, spacing, radii and shadow recipes are unknown. Generic serif/sans categories and local CSS dimensions are implementation assumptions informed by the visual evidence, not recovered measurements. MC-02 and MC-03 remain unresolved; neither universal surface styling nor the contaminated font-size estimate is applied.
+- No original standalone photographs, covers or logos are supplied. `extract_assets.py` creates image-only crops from `references/reference.png`; its manually selected bounds are implementation estimates. Some crops retain baked-in backgrounds/decorations and cannot supply independent high-resolution cutouts. Text, layout, links, form and controls are live HTML/CSS, not a page-sized screenshot.
+- No backend, resource destinations, mobile layout or interaction states are specified. Navigation targets local relevant sections; book arrows cycle the four supplied covers; email submission displays an explicit local preview message and sends no data.

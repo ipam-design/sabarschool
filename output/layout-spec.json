@@ -1,0 +1,540 @@
+{
+  "schema_version": "1.1",
+  "source": {
+    "file": "reference.png",
+    "image_size_px": [
+      752,
+      2474
+    ],
+    "css_viewport_estimate_px": [
+      752,
+      2474
+    ],
+    "dpr": 1.0
+  },
+  "coordinate_system": {
+    "origin": "top_left",
+    "bbox_order": "[x1, y1, x2, y2]",
+    "pixel_endpoint": "x2/y2 exclusive",
+    "image_units": "source image pixels",
+    "css_units": "estimated CSS pixels = image pixels / DPR",
+    "dpr_is_user_supplied": true
+  },
+  "authority": {
+    "geometry": "Python measurements and crop manifest; component geometry only from component-specific measurements/crops",
+    "semantic_labels": "Phase 2 analysis (VLM inference)",
+    "evidence_references": "may reference section crops without implying component bounds",
+    "conflicts": "must be reported; measured geometry must not be silently overwritten"
+  },
+  "sections": [
+    {
+      "id": "section-01",
+      "name": "Navigation and introductory hero",
+      "crop_id": "section-01",
+      "order": 1,
+      "bbox_px": [
+        0,
+        0,
+        752,
+        464
+      ],
+      "bbox_css_px": [
+        0.0,
+        0.0,
+        752.0,
+        464.0
+      ],
+      "confidence": 0.98,
+      "parent": "full-page",
+      "evidence": "section geometry from Python measurements/crop manifest; semantic label from Phase 2 analysis"
+    },
+    {
+      "id": "section-02",
+      "name": "Programs overview strip",
+      "crop_id": "section-02",
+      "order": 2,
+      "bbox_px": [
+        0,
+        464,
+        752,
+        589
+      ],
+      "bbox_css_px": [
+        0.0,
+        464.0,
+        752.0,
+        589.0
+      ],
+      "confidence": 0.98,
+      "parent": "full-page",
+      "evidence": "section geometry from Python measurements/crop manifest; semantic label from Phase 2 analysis"
+    },
+    {
+      "id": "section-03",
+      "name": "Resources heading and controls; start of book row",
+      "crop_id": "section-03",
+      "order": 3,
+      "bbox_px": [
+        0,
+        589,
+        752,
+        732
+      ],
+      "bbox_css_px": [
+        0.0,
+        589.0,
+        752.0,
+        732.0
+      ],
+      "confidence": 0.97,
+      "parent": "full-page",
+      "evidence": "section geometry from Python measurements/crop manifest; semantic label from Phase 2 analysis"
+    },
+    {
+      "id": "section-04",
+      "name": "Resource book-cover gallery continuation",
+      "crop_id": "section-04",
+      "order": 4,
+      "bbox_px": [
+        0,
+        732,
+        752,
+        890
+      ],
+      "bbox_css_px": [
+        0.0,
+        732.0,
+        752.0,
+        890.0
+      ],
+      "confidence": 0.97,
+      "parent": "full-page",
+      "evidence": "section geometry from Python measurements/crop manifest; semantic label from Phase 2 analysis"
+    },
+    {
+      "id": "section-05",
+      "name": "In-person classroom benefits",
+      "crop_id": "section-05",
+      "order": 5,
+      "bbox_px": [
+        0,
+        890,
+        752,
+        1256
+      ],
+      "bbox_css_px": [
+        0.0,
+        890.0,
+        752.0,
+        1256.0
+      ],
+      "confidence": 0.96,
+      "parent": "full-page",
+      "evidence": "section geometry from Python measurements/crop manifest; semantic label from Phase 2 analysis"
+    },
+    {
+      "id": "section-06",
+      "name": "Online quiz learning promotion",
+      "crop_id": "section-06",
+      "order": 6,
+      "bbox_px": [
+        0,
+        1256,
+        752,
+        1449
+      ],
+      "bbox_css_px": [
+        0.0,
+        1256.0,
+        752.0,
+        1449.0
+      ],
+      "confidence": 0.97,
+      "parent": "full-page",
+      "evidence": "section geometry from Python measurements/crop manifest; semantic label from Phase 2 analysis"
+    },
+    {
+      "id": "section-07",
+      "name": "Monthly student spotlight",
+      "crop_id": "section-07",
+      "order": 7,
+      "bbox_px": [
+        0,
+        1449,
+        752,
+        1767
+      ],
+      "bbox_css_px": [
+        0.0,
+        1449.0,
+        752.0,
+        1767.0
+      ],
+      "confidence": 0.97,
+      "parent": "full-page",
+      "evidence": "section geometry from Python measurements/crop manifest; semantic label from Phase 2 analysis"
+    },
+    {
+      "id": "section-08",
+      "name": "Integration and company-story promotional cards",
+      "crop_id": "section-08",
+      "order": 8,
+      "bbox_px": [
+        0,
+        1767,
+        752,
+        2017
+      ],
+      "bbox_css_px": [
+        0.0,
+        1767.0,
+        752.0,
+        2017.0
+      ],
+      "confidence": 0.96,
+      "parent": "full-page",
+      "evidence": "section geometry from Python measurements/crop manifest; semantic label from Phase 2 analysis"
+    },
+    {
+      "id": "section-09",
+      "name": "Free e-book email signup",
+      "crop_id": "section-09",
+      "order": 9,
+      "bbox_px": [
+        0,
+        2017,
+        752,
+        2190
+      ],
+      "bbox_css_px": [
+        0.0,
+        2017.0,
+        752.0,
+        2190.0
+      ],
+      "confidence": 0.98,
+      "parent": "full-page",
+      "evidence": "section geometry from Python measurements/crop manifest; semantic label from Phase 2 analysis"
+    },
+    {
+      "id": "section-10",
+      "name": "Footer; signup tail at upper edge",
+      "crop_id": "section-10",
+      "order": 10,
+      "bbox_px": [
+        0,
+        2190,
+        752,
+        2474
+      ],
+      "bbox_css_px": [
+        0.0,
+        2190.0,
+        752.0,
+        2474.0
+      ],
+      "confidence": 0.98,
+      "parent": "full-page",
+      "evidence": "section geometry from Python measurements/crop manifest; semantic label from Phase 2 analysis"
+    }
+  ],
+  "components": [
+    {
+      "id": "site-brand-and-navigation-01",
+      "name": "Site brand and navigation",
+      "type": "navigation",
+      "evidence_crop_id": "section-01",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-01",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.99,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "get-started-action-02",
+      "name": "Get Started action",
+      "type": "call_to_action",
+      "evidence_crop_id": "section-01",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-01",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.98,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "hero-student-program-statistics-03",
+      "name": "Hero student/program statistics",
+      "type": "statistic_group",
+      "evidence_crop_id": "section-01",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-01",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.98,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "hero-child-portrait-pair-04",
+      "name": "Hero child portrait pair",
+      "type": "image_group",
+      "evidence_crop_id": "section-01",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-01",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.99,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "programs-overview-panel-05",
+      "name": "Programs overview panel",
+      "type": "promotional_panel",
+      "evidence_crop_id": "section-02",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-02",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.98,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "career-planning-emphasized-tile-06",
+      "name": "Career Planning emphasized tile",
+      "type": "program_tile",
+      "evidence_crop_id": "section-02",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-02",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.95,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "resource-directional-controls-07",
+      "name": "Resource directional controls",
+      "type": "directional_controls",
+      "evidence_crop_id": "section-03",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-03",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.94,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "four-resource-book-covers-08",
+      "name": "Four resource book covers",
+      "type": "image_card_group",
+      "evidence_crop_id": "section-04",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-04",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.99,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "classroom-benefits-list-09",
+      "name": "Classroom benefits list",
+      "type": "benefit_list",
+      "evidence_crop_id": "section-05",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-05",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.99,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "skateboard-child-illustration-composition-10",
+      "name": "Skateboard child illustration composition",
+      "type": "image_composition",
+      "evidence_crop_id": "section-05",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-05",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.99,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "online-quiz-promotion-banner-11",
+      "name": "Online quiz promotion banner",
+      "type": "promotional_panel",
+      "evidence_crop_id": "section-06",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-06",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.99,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "see-all-action-12",
+      "name": "See All action",
+      "type": "call_to_action",
+      "evidence_crop_id": "section-07",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-07",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.98,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "student-profile-trio-13",
+      "name": "Student profile trio",
+      "type": "profile_group",
+      "evidence_crop_id": "section-07",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-07",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.99,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "integration-and-company-story-card-pair-14",
+      "name": "Integration and company-story card pair",
+      "type": "promotional_card_group",
+      "evidence_crop_id": "section-08",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-08",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.98,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "free-e-book-email-signup-control-15",
+      "name": "Free e-book email signup control",
+      "type": "email_signup",
+      "evidence_crop_id": "section-09",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-09",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.98,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    },
+    {
+      "id": "footer-links-and-contact-groups-16",
+      "name": "Footer links and contact groups",
+      "type": "footer_navigation",
+      "evidence_crop_id": "section-10",
+      "evidence_crop_role": "evidence section, not a component crop",
+      "parent_section_id": "section-10",
+      "bbox_px": null,
+      "bbox_css_px": null,
+      "component_crop_bbox_px": null,
+      "confidence": 0.99,
+      "visible_states": [],
+      "geometry_status": "unknown_not_inferred",
+      "evidence": "semantic classification from Phase 2 analysis; evidence crop is not treated as component geometry"
+    }
+  ],
+  "unclassified_component_candidates": [],
+  "measurement_conflicts": [
+    {
+      "id": "MC-01",
+      "kind": "artifact_path_conflict",
+      "source": "measurements.json:crop_manifest_path",
+      "recorded_value": "output/crops/crop_manifest.json",
+      "other_evidence": "The supplied standalone manifest is output/reference-analysis/crop_manifest.json; its entries agree with the embedded manifest.",
+      "status": "resolved",
+      "handling": "Filesystem audit resolved the manifest reference; historical recorded_value retained.",
+      "corrected_value": "output/reference-analysis/crop_manifest.json"
+    },
+    {
+      "id": "MC-02",
+      "kind": "heuristic_geometry_vs_visual_interpretation",
+      "source": "measurements.json:surfaces[0]",
+      "recorded_value": {
+        "bbox_px": [
+          38,
+          38,
+          718,
+          2440
+        ],
+        "fill_color_median": "#F5F1FD",
+        "corner_cut_in_proxy_css_px": 0
+      },
+      "other_evidence": "The screenshot shows an overall page frame containing light content, a yellow signup band and a dark footer, not one uniformly filled component. Many interior panels visibly have rounded corners.",
+      "status": "unresolved",
+      "handling": "Preserve the contour and proxy as extracted candidate evidence; do not apply its fill or radius to every panel."
+    },
+    {
+      "id": "MC-03",
+      "kind": "text_candidate_contamination",
+      "source": "measurements.json:typography.text_line_candidates",
+      "recorded_value": {
+        "bbox_px": [
+          133,
+          487,
+          590,
+          532
+        ],
+        "ink_height_css_px": 45,
+        "estimated_font_size_css_px": 62.5,
+        "confidence": "higher"
+      },
+      "other_evidence": "These coordinates fall inside the illustrated Programs strip, spanning graphics and multiple entries rather than a single large text line.",
+      "status": "unresolved",
+      "handling": "Keep extracted bounds and estimate; do not turn this candidate or the heuristic scale into confirmed font sizes."
+    }
+  ],
+  "notes": [
+    "This file describes page/component layout, not reusable design tokens.",
+    "A component evidence_crop_id identifies visual evidence only unless its manifest entry is explicitly a component crop.",
+    "Null component geometry means no reliable component-specific measurement was available.",
+    "Section bounding boxes must never be substituted for component bounding boxes.",
+    "Visual styling and reusable design tokens belong in DESIGN.md."
+  ]
+}

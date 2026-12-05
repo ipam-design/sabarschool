@@ -1,0 +1,21 @@
+/*
+ * Design tokens derived from DESIGN.md (Phase 3 approved).
+ * Colors are Phase 2 measured palette representatives. No spacing, radius,
+ * shadow, or typography numeric tokens exist in the approved spec, so none
+ * are defined here.
+ */
+:root {
+  --color-primary: #6C3DD6;
+  --color-surface: #F4F1FC;
+  --color-surface-light: #F9F7FE;
+  --color-framing: #FEFDFF;
+  --color-surround: #231C31;
+  --color-panel: #1A0742;
+  --color-panel-mid: #28164C;
+  --color-panel-light: #352657;
+  --color-yellow: #FDD15B;
+  --color-coral: #FE7C53;
+  --color-ink: #090513;
+  --color-muted-candidate: #6C637E;
+  --color-cyan: #24B9F9;
+}

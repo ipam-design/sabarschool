@@ -1,0 +1,330 @@
+{
+  "color_role_mapping": [
+    {
+      "hex": "#F4F1FC",
+      "role": "dominant pale lavender content surface",
+      "confidence": 0.96,
+      "evidence": "Large pale main-content areas",
+      "source": "measurements.json:palette",
+      "value_status": "measured palette-cluster representative, not verified flat CSS fill",
+      "role_status": "inference from references/reference.png"
+    },
+    {
+      "hex": "#F9F7FE",
+      "role": "near-white/light lavender surface variation",
+      "confidence": 0.8,
+      "evidence": "Lower content surfaces appear lighter; exact cluster-to-region assignment uncertain",
+      "source": "measurements.json:palette",
+      "value_status": "measured palette-cluster representative, not verified flat CSS fill",
+      "role_status": "inference from references/reference.png"
+    },
+    {
+      "hex": "#FEFDFF",
+      "role": "light framing and badge surface candidate",
+      "confidence": 0.85,
+      "evidence": "Light cover frames, circular badges and form interior",
+      "source": "measurements.json:palette",
+      "value_status": "measured palette-cluster representative, not verified flat CSS fill",
+      "role_status": "inference from references/reference.png"
+    },
+    {
+      "hex": "#231C31",
+      "role": "outer screenshot surround",
+      "confidence": 0.99,
+      "evidence": "Dark perimeter surrounding inset page; background candidate and perimeter median agree",
+      "source": "measurements.json:palette",
+      "value_status": "measured palette-cluster representative, not verified flat CSS fill",
+      "role_status": "inference from references/reference.png"
+    },
+    {
+      "hex": "#1A0742",
+      "role": "deep purple panel/footer surface candidate",
+      "confidence": 0.93,
+      "evidence": "Dark program/quiz panels and footer",
+      "source": "measurements.json:palette",
+      "value_status": "measured palette-cluster representative, not verified flat CSS fill",
+      "role_status": "inference from references/reference.png"
+    },
+    {
+      "hex": "#28164C",
+      "role": "dark purple surface variation",
+      "confidence": 0.88,
+      "evidence": "Dark panels vary in tone",
+      "source": "measurements.json:palette",
+      "value_status": "measured palette-cluster representative, not verified flat CSS fill",
+      "role_status": "inference from references/reference.png"
+    },
+    {
+      "hex": "#352657",
+      "role": "lighter dark-purple surface variation",
+      "confidence": 0.83,
+      "evidence": "Tonal shifts in dark surfaces",
+      "source": "measurements.json:palette",
+      "value_status": "measured palette-cluster representative, not verified flat CSS fill",
+      "role_status": "inference from references/reference.png"
+    },
+    {
+      "hex": "#FDD15B",
+      "role": "yellow emphasis and signup surface candidate",
+      "confidence": 0.97,
+      "evidence": "Yellow hero portrait circle and e-book signup block",
+      "source": "measurements.json:palette",
+      "value_status": "measured palette-cluster representative, not verified flat CSS fill",
+      "role_status": "inference from references/reference.png"
+    },
+    {
+      "hex": "#FE7C53",
+      "role": "coral accent and image-panel surface candidate",
+      "confidence": 0.96,
+      "evidence": "Hero portrait circle, check markers, circular arrow accents and quiz photo panel",
+      "source": "measurements.json:palette",
+      "value_status": "measured palette-cluster representative, not verified flat CSS fill",
+      "role_status": "inference from references/reference.png"
+    },
+    {
+      "hex": "#6C3DD6",
+      "role": "purple action/emphasis candidate",
+      "confidence": 0.94,
+      "evidence": "Purple action pills and emphasized program tile",
+      "source": "measurements.json:palette",
+      "value_status": "measured palette-cluster representative, not verified flat CSS fill",
+      "role_status": "inference from references/reference.png"
+    },
+    {
+      "hex": "#090513",
+      "role": "near-black headline/ink candidate",
+      "confidence": 0.88,
+      "evidence": "Dark titles and main body copy",
+      "source": "measurements.json:palette",
+      "value_status": "measured palette-cluster representative, not verified flat CSS fill",
+      "role_status": "inference from references/reference.png"
+    },
+    {
+      "hex": "#6C637E",
+      "role": "muted text/line-art candidate",
+      "confidence": 0.66,
+      "evidence": "Subdued metadata and purple-gray decorative details; cluster assignment not localized",
+      "source": "measurements.json:palette",
+      "value_status": "measured palette-cluster representative, not verified flat CSS fill",
+      "role_status": "inference from references/reference.png"
+    },
+    {
+      "hex": "#24B9F9",
+      "role": "cyan image-backdrop/icon accent candidate",
+      "confidence": 0.88,
+      "evidence": "Blue circular field behind skateboard child and small icons",
+      "source": "measurements.json:palette",
+      "value_status": "measured palette-cluster representative, not verified flat CSS fill",
+      "role_status": "inference from references/reference.png"
+    }
+  ],
+  "additional_measured_color_evidence": {
+    "source": "measurements.json:surfaces[0]",
+    "fill_color_median": "#F5F1FD",
+    "perimeter_color_median": "#282136",
+    "note": "Whole candidate contour statistics, not uniform component fills."
+  },
+  "typography_analysis": {
+    "font_category": "mixed high-contrast serif display and sans-serif supporting text",
+    "font_family_guess": null,
+    "confidence": 0.98,
+    "evidence": "Serif terminals and thick/thin contrast in main titles differ clearly from simpler navigation/body glyphs.",
+    "hierarchy": [
+      {
+        "role": "Hero headline",
+        "appearance": "largest bold serif display, centered",
+        "crop_id": "section-01",
+        "exact_size_css_px": null,
+        "exact_weight": null,
+        "classification_status": "visual interpretation",
+        "confidence": 0.95,
+        "evidence": "Direct comparison of text roles on original screenshot."
+      },
+      {
+        "role": "Section headings",
+        "appearance": "bold serif, smaller than hero; centered for resources and left aligned in feature/spotlight areas",
+        "crop_id": "section-03",
+        "exact_size_css_px": null,
+        "exact_weight": null,
+        "classification_status": "visual interpretation",
+        "confidence": 0.95,
+        "evidence": "Direct comparison of text roles on original screenshot."
+      },
+      {
+        "role": "Feature/card headings",
+        "appearance": "bold multiline serif with compact line spacing",
+        "crop_id": "section-05",
+        "exact_size_css_px": null,
+        "exact_weight": null,
+        "classification_status": "visual interpretation",
+        "confidence": 0.95,
+        "evidence": "Direct comparison of text roles on original screenshot."
+      },
+      {
+        "role": "Navigation and body",
+        "appearance": "smaller sans-serif text with regular-to-medium visual weight",
+        "crop_id": "section-01",
+        "exact_size_css_px": null,
+        "exact_weight": null,
+        "classification_status": "visual interpretation",
+        "confidence": 0.95,
+        "evidence": "Direct comparison of text roles on original screenshot."
+      },
+      {
+        "role": "Metrics",
+        "appearance": "bold prominent sans-serif numbers with smaller explanatory text",
+        "crop_id": "section-01",
+        "exact_size_css_px": null,
+        "exact_weight": null,
+        "classification_status": "visual interpretation",
+        "confidence": 0.95,
+        "evidence": "Direct comparison of text roles on original screenshot."
+      },
+      {
+        "role": "Metadata and footer links",
+        "appearance": "small sans-serif text; lower hierarchy than nearby headings",
+        "crop_id": "section-10",
+        "exact_size_css_px": null,
+        "exact_weight": null,
+        "classification_status": "visual interpretation",
+        "confidence": 0.95,
+        "evidence": "Direct comparison of text roles on original screenshot."
+      }
+    ],
+    "observations": [
+      "No exact font family established; serif resemblance is insufficient for a named match.",
+      "Headlines are visually bold; numeric font weights are not recoverable.",
+      "Font estimates and palette values are preserved separately from role inferences."
+    ],
+    "extracted_heuristic_scale": {
+      "source": "measurements.json:typography.scale",
+      "status": "heuristic, not confirmed design tokens",
+      "suggested_sizes_css_px": [
+        {
+          "px": 20,
+          "observations": 11
+        },
+        {
+          "px": 12,
+          "observations": 8
+        },
+        {
+          "px": 16,
+          "observations": 7
+        },
+        {
+          "px": 24,
+          "observations": 7
+        },
+        {
+          "px": 18,
+          "observations": 4
+        },
+        {
+          "px": 26,
+          "observations": 4
+        },
+        {
+          "px": 36,
+          "observations": 4
+        },
+        {
+          "px": 48,
+          "observations": 3
+        },
+        {
+          "px": 38,
+          "observations": 3
+        },
+        {
+          "px": 30,
+          "observations": 3
+        },
+        {
+          "px": 34,
+          "observations": 3
+        },
+        {
+          "px": 42,
+          "observations": 3
+        }
+      ],
+      "caveat": "Ink bounds estimate font size only approximately; glyph typeface, weight and antialiasing affect the result. No size assigned to a semantic role."
+    }
+  },
+  "spacing_tokens": [],
+  "border_tokens": [],
+  "radius_tokens": [],
+  "shadow_tokens": [],
+  "other_visual_tokens": [
+    {
+      "property": "corner_treatment",
+      "value": "pill actions, softly rounded rectangular panels, circular image backdrops and icon badges",
+      "confidence": 0.99,
+      "evidence": "Original screenshot; section-01, section-02, section-06, section-07, section-08.",
+      "status": "qualitative visual observation; no numeric radii"
+    },
+    {
+      "property": "shadow_treatment",
+      "value": "soft localized elevation under some controls, cover cards and floating icon badges",
+      "confidence": 0.85,
+      "evidence": "Original screenshot; section-01, section-04, section-06, section-07.",
+      "status": "inference; no blur, spread, offset or shadow color established"
+    },
+    {
+      "property": "alignment_and_spacing",
+      "value": "shared inset content edges, generous vertical separation, regular repeated rows and compact within-card spacing",
+      "confidence": 0.96,
+      "evidence": "Original screenshot; Programs strip, book row, student profiles and paired promotional cards.",
+      "status": "visual interpretation; no measured spacing scale"
+    }
+  ],
+  "measurement_conflicts": [
+    {
+      "id": "MC-01",
+      "kind": "artifact_path_conflict",
+      "source": "measurements.json:crop_manifest_path",
+      "recorded_value": "output/crops/crop_manifest.json",
+      "other_evidence": "The supplied standalone manifest is output/reference-analysis/crop_manifest.json; its entries agree with the embedded manifest.",
+      "status": "unresolved",
+      "handling": "Use the explicitly requested standalone manifest; retain the recorded path unchanged."
+    },
+    {
+      "id": "MC-02",
+      "kind": "heuristic_geometry_vs_visual_interpretation",
+      "source": "measurements.json:surfaces[0]",
+      "recorded_value": {
+        "bbox_px": [
+          38,
+          38,
+          718,
+          2440
+        ],
+        "fill_color_median": "#F5F1FD",
+        "corner_cut_in_proxy_css_px": 0
+      },
+      "other_evidence": "The screenshot shows an overall page frame containing light content, a yellow signup band and a dark footer, not one uniformly filled component. Many interior panels visibly have rounded corners.",
+      "status": "unresolved",
+      "handling": "Preserve the contour and proxy as extracted candidate evidence; do not apply its fill or radius to every panel."
+    },
+    {
+      "id": "MC-03",
+      "kind": "text_candidate_contamination",
+      "source": "measurements.json:typography.text_line_candidates",
+      "recorded_value": {
+        "bbox_px": [
+          133,
+          487,
+          590,
+          532
+        ],
+        "ink_height_css_px": 45,
+        "estimated_font_size_css_px": 62.5,
+        "confidence": "higher"
+      },
+      "other_evidence": "These coordinates fall inside the illustrated Programs strip, spanning graphics and multiple entries rather than a single large text line.",
+      "status": "unresolved",
+      "handling": "Keep extracted bounds and estimate; do not turn this candidate or the heuristic scale into confirmed font sizes."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "authoritative_files_hash_verified": 44,
+  "changed_authoritative_files": [],
+  "sections": 10,
+  "semantic_components": 16,
+  "unique_component_ids": 16,
+  "measured_components": 0,
+  "unknown_geometry_components": 16,
+  "evidence_only_crop_references": 16,
+  "distinct_component_evidence_crop_ids": 10,
+  "duplicate_ids": 0,
+  "section_geometry_inheritance_errors": 0,
+  "component_crops": 0,
+  "unclassified_candidates": 0,
+  "section_01_regression_components": [
+    "site-brand-and-navigation-01",
+    "get-started-action-02",
+    "hero-student-program-statistics-03",
+    "hero-child-portrait-pair-04"
+  ],
+  "conflicts": {
+    "MC-01": "resolved",
+    "MC-02": "unresolved",
+    "MC-03": "unresolved"
+  },
+  "pixel_identical_section_crops": 10,
+  "design_lint": {
+    "findings": [
+      {
+        "severity": "warning",
+        "path": "colors.muted-candidate",
+        "message": "'muted-candidate' is defined but never referenced by any component.",
+        "rule": "orphaned-tokens"
+      },
+      {
+        "severity": "info",
+        "message": "Design system defines 13 colors, 10 components.",
+        "rule": "token-summary"
+      },
+      {
+        "severity": "info",
+        "path": "omitted.typography",
+        "message": "typography intentionally omitted \u2014 no typography tokens will be validated",
+        "rule": "declared-omission"
+      },
+      {
+        "severity": "info",
+        "path": "omitted.spacing",
+        "message": "spacing intentionally omitted \u2014 no spacing tokens will be validated",
+        "rule": "declared-omission"
+      },
+      {
+        "severity": "info",
+        "path": "omitted.rounded",
+        "message": "rounded intentionally omitted \u2014 no rounded tokens will be validated",
+        "rule": "declared-omission"
+      }
+    ],
+    "summary": {
+      "errors": 0,
+      "warnings": 1,
+      "infos": 4
+    }
+  }
+}

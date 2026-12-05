@@ -1,0 +1,206 @@
+{
+  "source_sha256": "4caddad9f5543359c0c0751491cb82fd1ed085c2616a6da8d3b56dfc511b032f",
+  "files": [
+    {
+      "path": "output/crops/crop_overview.png",
+      "bytes": 1059925,
+      "sha256": "a3b518acb795105c4a5f69889640ea7a91d80f15c0eac736f3cf7a38bad76e85",
+      "manifest_ids": [],
+      "format": "PNG",
+      "dimensions": [
+        752,
+        2474
+      ],
+      "opens": true
+    },
+    {
+      "path": "output/crops/sections/section-01.png",
+      "bytes": 177446,
+      "sha256": "58ef590f311ad035ac7e1578843a29e8b9d2b34ee9986290734fdedac459568c",
+      "manifest_ids": [
+        "section-01"
+      ],
+      "format": "PNG",
+      "dimensions": [
+        752,
+        476
+      ],
+      "opens": true,
+      "dimensions_match": true,
+      "source_pixels_equal": true
+    },
+    {
+      "path": "output/crops/sections/section-02.png",
+      "bytes": 60856,
+      "sha256": "7b7b199b3cd1ffd2143d26557fe02010ab55153d0d72bdb5ff40f5af115c6db6",
+      "manifest_ids": [
+        "section-02"
+      ],
+      "format": "PNG",
+      "dimensions": [
+        752,
+        149
+      ],
+      "opens": true,
+      "dimensions_match": true,
+      "source_pixels_equal": true
+    },
+    {
+      "path": "output/crops/sections/section-03.png",
+      "bytes": 42835,
+      "sha256": "ed0ba278d96a5231e6caade00a70407e1f281e2d6856806531387dec194cea5c",
+      "manifest_ids": [
+        "section-03"
+      ],
+      "format": "PNG",
+      "dimensions": [
+        752,
+        167
+      ],
+      "opens": true,
+      "dimensions_match": true,
+      "source_pixels_equal": true
+    },
+    {
+      "path": "output/crops/sections/section-04.png",
+      "bytes": 180174,
+      "sha256": "0313facebc36c06e72e0f4988f42fb5620d6af39039953cf9399c1de01fede9b",
+      "manifest_ids": [
+        "section-04"
+      ],
+      "format": "PNG",
+      "dimensions": [
+        752,
+        182
+      ],
+      "opens": true,
+      "dimensions_match": true,
+      "source_pixels_equal": true
+    },
+    {
+      "path": "output/crops/sections/section-05.png",
+      "bytes": 129552,
+      "sha256": "a62f74446e165a8b0d03f1246e9addfc4404a611e1246304524a90f99ba91042",
+      "manifest_ids": [
+        "section-05"
+      ],
+      "format": "PNG",
+      "dimensions": [
+        752,
+        390
+      ],
+      "opens": true,
+      "dimensions_match": true,
+      "source_pixels_equal": true
+    },
+    {
+      "path": "output/crops/sections/section-06.png",
+      "bytes": 119480,
+      "sha256": "34966ded56152c074245257b9c1049340969ea572e760fdd22a8b4f407436e37",
+      "manifest_ids": [
+        "section-06"
+      ],
+      "format": "PNG",
+      "dimensions": [
+        752,
+        217
+      ],
+      "opens": true,
+      "dimensions_match": true,
+      "source_pixels_equal": true
+    },
+    {
+      "path": "output/crops/sections/section-07.png",
+      "bytes": 96217,
+      "sha256": "4b6f3ea48f2836f17376b72e8bfee1dfdc7637e455e28eaebefadb611c5b0729",
+      "manifest_ids": [
+        "section-07"
+      ],
+      "format": "PNG",
+      "dimensions": [
+        752,
+        342
+      ],
+      "opens": true,
+      "dimensions_match": true,
+      "source_pixels_equal": true
+    },
+    {
+      "path": "output/crops/sections/section-08.png",
+      "bytes": 70173,
+      "sha256": "f1e2e18081cfbeeec2c475a5b66dd480d25abc74b14c3a6c31447822e71b283d",
+      "manifest_ids": [
+        "section-08"
+      ],
+      "format": "PNG",
+      "dimensions": [
+        752,
+        274
+      ],
+      "opens": true,
+      "dimensions_match": true,
+      "source_pixels_equal": true
+    },
+    {
+      "path": "output/crops/sections/section-09.png",
+      "bytes": 128884,
+      "sha256": "483f8c7ffbe44578e705c38f804519207ff4b2624ed0f5d29f54cd17590e99c8",
+      "manifest_ids": [
+        "section-09"
+      ],
+      "format": "PNG",
+      "dimensions": [
+        752,
+        197
+      ],
+      "opens": true,
+      "dimensions_match": true,
+      "source_pixels_equal": true
+    },
+    {
+      "path": "output/crops/sections/section-10.png",
+      "bytes": 128845,
+      "sha256": "efc9941f715e152ad63aea683337841718b9e3c9a6c0fb03b6b7952833eb520f",
+      "manifest_ids": [
+        "section-10"
+      ],
+      "format": "PNG",
+      "dimensions": [
+        752,
+        296
+      ],
+      "opens": true,
+      "dimensions_match": true,
+      "source_pixels_equal": true
+    }
+  ],
+  "before_hashes": {
+    "references/reference.png": "4caddad9f5543359c0c0751491cb82fd1ed085c2616a6da8d3b56dfc511b032f",
+    "output/crops/crop_overview.png": "a3b518acb795105c4a5f69889640ea7a91d80f15c0eac736f3cf7a38bad76e85",
+    "output/crops/sections/section-01.png": "58ef590f311ad035ac7e1578843a29e8b9d2b34ee9986290734fdedac459568c",
+    "output/crops/sections/section-02.png": "7b7b199b3cd1ffd2143d26557fe02010ab55153d0d72bdb5ff40f5af115c6db6",
+    "output/crops/sections/section-03.png": "ed0ba278d96a5231e6caade00a70407e1f281e2d6856806531387dec194cea5c",
+    "output/crops/sections/section-04.png": "0313facebc36c06e72e0f4988f42fb5620d6af39039953cf9399c1de01fede9b",
+    "output/crops/sections/section-05.png": "a62f74446e165a8b0d03f1246e9addfc4404a611e1246304524a90f99ba91042",
+    "output/crops/sections/section-06.png": "34966ded56152c074245257b9c1049340969ea572e760fdd22a8b4f407436e37",
+    "output/crops/sections/section-07.png": "4b6f3ea48f2836f17376b72e8bfee1dfdc7637e455e28eaebefadb611c5b0729",
+    "output/crops/sections/section-08.png": "f1e2e18081cfbeeec2c475a5b66dd480d25abc74b14c3a6c31447822e71b283d",
+    "output/crops/sections/section-09.png": "483f8c7ffbe44578e705c38f804519207ff4b2624ed0f5d29f54cd17590e99c8",
+    "output/crops/sections/section-10.png": "efc9941f715e152ad63aea683337841718b9e3c9a6c0fb03b6b7952833eb520f",
+    "output/reference-analysis/measurements.json": "a87573c735705dc8d107d3b4afcfce40c0f8847ad5ff88557fca4f54116515df",
+    "output/reference-analysis/crop_manifest.json": "d9ecc0eac34db2515bf75d28d9d44ac227c47661a2a34fabc5793c4ad42c9e07",
+    "output/reference-analysis/phase-2/component-analysis.json": "212346b6fd48baa8c6d09ff9bc147b9629e200640b2a888b0d5c96c82de480d7",
+    "output/reference-analysis/phase-2/design-tokens.json": "a25d9caf7b406863a993505d349a55df535b71f8f3a47ad2d63c60ceccb897e8",
+    "output/reference-analysis/phase-2/uncertainties.md": "5740075c0343fbfca48ed3c540a5add59cd436145176f2c7e41d9190944b7604",
+    "output/reference-analysis/phase-2/visual-analysis.md": "83c854d26a0ae83080469bb45969030a02f938905d562e0351a31acb44cf8095",
+    "design_extract.py": "6533bfa616a9ae177a8321a3c5ad56a7591ce4a7544ce767d24e781b017350ab",
+    "assemble_specs.py": "2861306f44786dfb02860e71cdc12f28b100a68a1e493d661e4d55ce0596a8ad",
+    "run_extract.sh": "be713c211e71af8f1a98d38378933734c7dd984bc862734145eded38ac6512ae",
+    "README.md": "e47c31a39ac9079d217723e8d0f8ff280995360f372798de420781bab5f14ad9",
+    "prompts/phase-2-vision-crops.md": "17210ffe0dc32e4ce9a7662d00766b7db0fa19c65949b21e8480443a0dd8cec6",
+    "prompts/phase-2_newer.md": "2ec46f6353c0f09b1efd6f795b1753c50cbd9d8ced06d1885fc34db66d2face4",
+    "prompts/phase-2-vision-analysis-merged.md": "c64ec0d57a71085459001d926e1aa3983f9307f2d884d1da5655d64b2a38938a"
+  },
+  "component_files": 0,
+  "manifest_component_entries": 0
+}

@@ -1,0 +1,40 @@
+{
+  "page_structure": [
+    {
+      "crop_id": "section-01",
+      "semantic_label": "header",
+      "order": 1,
+      "confidence": 0.9
+    }
+  ],
+  "component_classification": [
+    {
+      "crop_id": "surface-01",
+      "component_name": "primary action",
+      "semantic_type": "button",
+      "parent_section_id": "section-02",
+      "confidence": 0.85,
+      "visible_states": ["default"]
+    }
+  ],
+  "color_role_mapping": [
+    {
+      "hex": "#FFFFFF",
+      "role": "surface",
+      "confidence": 0.95,
+      "evidence": "flat interior region"
+    }
+  ],
+  "typography_analysis": {
+    "font_category": "grotesk",
+    "font_family_guess": "Inter",
+    "confidence": 0.5,
+    "hierarchy": [],
+    "observations": []
+  },
+  "component_styling": [],
+  "repeated_patterns": [],
+  "inferred_properties": [],
+  "measurement_conflicts": [],
+  "design_rationale": []
+}

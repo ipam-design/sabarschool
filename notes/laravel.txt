@@ -1,0 +1,33 @@
+
+ From the project root, run:
+
+ ```bash
+   cd /home/ipam/codes/sabar/website
+   php artisan serve
+ ```
+
+ Then open this URL in your browser:
+
+ ```text
+   http://127.0.0.1:8000
+ ```
+
+ You should see the Edukids homepage.
+
+ To use a specific host and port:
+
+ ```bash
+   php artisan serve --host=127.0.0.1 --port=8000
+ ```
+
+ Stop the server with:
+
+ ```text
+   Ctrl+C
+ ```
+
+ If port 8000 is already occupied, use another port:
+
+ ```bash
+   php artisan serve --port=8001
+ ```

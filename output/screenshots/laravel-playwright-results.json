@@ -1,0 +1,24 @@
+{
+  "url": "http://127.0.0.1:8000/",
+  "desktop": {
+    "checks": {
+      "title": "Edukids — Better Future for Your Kids",
+      "main": true,
+      "header": true,
+      "footer": true,
+      "sections": 10,
+      "broken": [],
+      "height": 2397
+    },
+    "status": "Preview only — no email has been sent.",
+    "bookRotation": {
+      "before": "http://127.0.0.1:8000/assets/book-cat.png",
+      "after": "http://127.0.0.1:8000/assets/book-wings.png"
+    },
+    "errors": []
+  },
+  "mobile": {
+    "width": 680,
+    "height": 2397
+  }
+}

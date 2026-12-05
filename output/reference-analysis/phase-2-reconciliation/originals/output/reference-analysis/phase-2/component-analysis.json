@@ -1,0 +1,931 @@
+{
+  "analysis_status": "partial_missing_all_section_crops",
+  "evidence_policy": "Visual observations from original screenshot only. Section crop IDs identify manifest evidence regions; no component crop IDs exist. Null component source_bbox means exact bounds unknown.",
+  "input_validation": {
+    "primary_image": {
+      "path": "references/reference.png",
+      "opened": true,
+      "format": "PNG",
+      "size_px": [
+        752,
+        2474
+      ]
+    },
+    "measurements_json_valid": true,
+    "manifest_json_valid": true,
+    "path_resolution": "User-specified project structure: sections/ and components/ relative to output/reference-analysis/crops/; reference entry mapped explicitly to references/reference.png. Manifest itself declares no base.",
+    "section_crops_inspected": 0,
+    "component_crops_inspected": 0,
+    "component_crops_listed": 0,
+    "missing_crops": [
+      {
+        "crop_id": "section-01",
+        "manifest_file": "sections/section-01.png",
+        "resolved_path": "output/reference-analysis/crops/sections/section-01.png",
+        "status": "missing"
+      },
+      {
+        "crop_id": "section-02",
+        "manifest_file": "sections/section-02.png",
+        "resolved_path": "output/reference-analysis/crops/sections/section-02.png",
+        "status": "missing"
+      },
+      {
+        "crop_id": "section-03",
+        "manifest_file": "sections/section-03.png",
+        "resolved_path": "output/reference-analysis/crops/sections/section-03.png",
+        "status": "missing"
+      },
+      {
+        "crop_id": "section-04",
+        "manifest_file": "sections/section-04.png",
+        "resolved_path": "output/reference-analysis/crops/sections/section-04.png",
+        "status": "missing"
+      },
+      {
+        "crop_id": "section-05",
+        "manifest_file": "sections/section-05.png",
+        "resolved_path": "output/reference-analysis/crops/sections/section-05.png",
+        "status": "missing"
+      },
+      {
+        "crop_id": "section-06",
+        "manifest_file": "sections/section-06.png",
+        "resolved_path": "output/reference-analysis/crops/sections/section-06.png",
+        "status": "missing"
+      },
+      {
+        "crop_id": "section-07",
+        "manifest_file": "sections/section-07.png",
+        "resolved_path": "output/reference-analysis/crops/sections/section-07.png",
+        "status": "missing"
+      },
+      {
+        "crop_id": "section-08",
+        "manifest_file": "sections/section-08.png",
+        "resolved_path": "output/reference-analysis/crops/sections/section-08.png",
+        "status": "missing"
+      },
+      {
+        "crop_id": "section-09",
+        "manifest_file": "sections/section-09.png",
+        "resolved_path": "output/reference-analysis/crops/sections/section-09.png",
+        "status": "missing"
+      },
+      {
+        "crop_id": "section-10",
+        "manifest_file": "sections/section-10.png",
+        "resolved_path": "output/reference-analysis/crops/sections/section-10.png",
+        "status": "missing"
+      }
+    ]
+  },
+  "coordinate_system": {
+    "origin": "top_left",
+    "bbox_order": "[x1,y1,x2,y2]",
+    "pixel_endpoint": "x2/y2 exclusive",
+    "units": "source image pixels",
+    "dpr": 1,
+    "dpr_is_user_supplied": true,
+    "css_viewport_estimate_px": [
+      752,
+      2474
+    ]
+  },
+  "page_structure": [
+    {
+      "crop_id": "section-01",
+      "semantic_label": "Navigation and introductory hero",
+      "order": 1,
+      "confidence": 0.98,
+      "source_bbox": [
+        0,
+        0,
+        752,
+        476
+      ],
+      "content_bbox": [
+        0,
+        0,
+        752,
+        464
+      ],
+      "extraction_confidence": 0.35,
+      "crop_status": "missing",
+      "evidence_source": "references/reference.png; corresponding manifest coordinate band reviewed on original only",
+      "evidence": [
+        "Brand/navigation row, large centered headline, Get Started action, two child portraits and 7.5k+/50+ metrics. Lower edge approaches the Programs band."
+      ],
+      "classification_basis": "inference from original screenshot, not inspection of missing crop"
+    },
+    {
+      "crop_id": "section-02",
+      "semantic_label": "Programs overview strip",
+      "order": 2,
+      "confidence": 0.98,
+      "source_bbox": [
+        0,
+        452,
+        752,
+        601
+      ],
+      "content_bbox": [
+        0,
+        464,
+        752,
+        589
+      ],
+      "extraction_confidence": 0.85,
+      "crop_status": "missing",
+      "evidence_source": "references/reference.png; corresponding manifest coordinate band reviewed on original only",
+      "evidence": [
+        "Dark rounded band with Programs introduction and Creative Thinking, Career Planning and Public Speaking entries. Career Planning has a brighter purple tile."
+      ],
+      "classification_basis": "inference from original screenshot, not inspection of missing crop"
+    },
+    {
+      "crop_id": "section-03",
+      "semantic_label": "Resources heading and controls; start of book row",
+      "order": 3,
+      "confidence": 0.97,
+      "source_bbox": [
+        0,
+        577,
+        752,
+        744
+      ],
+      "content_bbox": [
+        0,
+        589,
+        752,
+        732
+      ],
+      "extraction_confidence": 0.85,
+      "crop_status": "missing",
+      "evidence_source": "references/reference.png; corresponding manifest coordinate band reviewed on original only",
+      "evidence": [
+        "Our Resources title, centered supporting line, paired orange arrow controls and top of book-cover row."
+      ],
+      "classification_basis": "inference from original screenshot, not inspection of missing crop"
+    },
+    {
+      "crop_id": "section-04",
+      "semantic_label": "Resource book-cover gallery continuation",
+      "order": 4,
+      "confidence": 0.97,
+      "source_bbox": [
+        0,
+        720,
+        752,
+        902
+      ],
+      "content_bbox": [
+        0,
+        732,
+        752,
+        890
+      ],
+      "extraction_confidence": 0.83,
+      "crop_status": "missing",
+      "evidence_source": "references/reference.png; corresponding manifest coordinate band reviewed on original only",
+      "evidence": [
+        "Four framed book covers extend across the content area; this is continuation of the preceding resource area, not a separate semantic section."
+      ],
+      "classification_basis": "inference from original screenshot, not inspection of missing crop"
+    },
+    {
+      "crop_id": "section-05",
+      "semantic_label": "In-person classroom benefits",
+      "order": 5,
+      "confidence": 0.96,
+      "source_bbox": [
+        0,
+        878,
+        752,
+        1268
+      ],
+      "content_bbox": [
+        0,
+        890,
+        752,
+        1256
+      ],
+      "extraction_confidence": 0.85,
+      "crop_status": "missing",
+      "evidence_source": "references/reference.png; corresponding manifest coordinate band reviewed on original only",
+      "evidence": [
+        "Book-row tail near the top; text-and-checklist at left, child holding skateboard over a blue circular field at right."
+      ],
+      "classification_basis": "inference from original screenshot, not inspection of missing crop"
+    },
+    {
+      "crop_id": "section-06",
+      "semantic_label": "Online quiz learning promotion",
+      "order": 6,
+      "confidence": 0.97,
+      "source_bbox": [
+        0,
+        1244,
+        752,
+        1461
+      ],
+      "content_bbox": [
+        0,
+        1256,
+        752,
+        1449
+      ],
+      "extraction_confidence": 0.78,
+      "crop_status": "missing",
+      "evidence_source": "references/reference.png; corresponding manifest coordinate band reviewed on original only",
+      "evidence": [
+        "Split rounded banner with mother-and-child photo on coral at left and light heading on dark purple at right; white circular badges overlap its edges."
+      ],
+      "classification_basis": "inference from original screenshot, not inspection of missing crop"
+    },
+    {
+      "crop_id": "section-07",
+      "semantic_label": "Monthly student spotlight",
+      "order": 7,
+      "confidence": 0.97,
+      "source_bbox": [
+        0,
+        1437,
+        752,
+        1779
+      ],
+      "content_bbox": [
+        0,
+        1449,
+        752,
+        1767
+      ],
+      "extraction_confidence": 0.79,
+      "crop_status": "missing",
+      "evidence_source": "references/reference.png; corresponding manifest coordinate band reviewed on original only",
+      "evidence": [
+        "Our October’s Superstar heading, horizontal rule, See All action and three child profiles with names and compact age/country details."
+      ],
+      "classification_basis": "inference from original screenshot, not inspection of missing crop"
+    },
+    {
+      "crop_id": "section-08",
+      "semantic_label": "Integration and company-story promotional cards",
+      "order": 8,
+      "confidence": 0.96,
+      "source_bbox": [
+        0,
+        1755,
+        752,
+        2029
+      ],
+      "content_bbox": [
+        0,
+        1767,
+        752,
+        2017
+      ],
+      "extraction_confidence": 0.57,
+      "crop_status": "missing",
+      "evidence_source": "references/reference.png; corresponding manifest coordinate band reviewed on original only",
+      "evidence": [
+        "Two pale cards, each with serif heading and purple text link; circular platform/logo badges populate the lower portion. Lower boundary approaches the signup image."
+      ],
+      "classification_basis": "inference from original screenshot, not inspection of missing crop"
+    },
+    {
+      "crop_id": "section-09",
+      "semantic_label": "Free e-book email signup",
+      "order": 9,
+      "confidence": 0.98,
+      "source_bbox": [
+        0,
+        2005,
+        752,
+        2202
+      ],
+      "content_bbox": [
+        0,
+        2017,
+        752,
+        2190
+      ],
+      "extraction_confidence": 0.74,
+      "crop_status": "missing",
+      "evidence_source": "references/reference.png; corresponding manifest coordinate band reviewed on original only",
+      "evidence": [
+        "Yellow text/form block beside a classroom photograph; Your E-mail field and purple arrow action are visible."
+      ],
+      "classification_basis": "inference from original screenshot, not inspection of missing crop"
+    },
+    {
+      "crop_id": "section-10",
+      "semantic_label": "Footer; signup tail at upper edge",
+      "order": 10,
+      "confidence": 0.98,
+      "source_bbox": [
+        0,
+        2178,
+        752,
+        2474
+      ],
+      "content_bbox": [
+        0,
+        2190,
+        752,
+        2474
+      ],
+      "extraction_confidence": 0.85,
+      "crop_status": "missing",
+      "evidence_source": "references/reference.png; corresponding manifest coordinate band reviewed on original only",
+      "evidence": [
+        "Dark purple multi-column footer with brand/contact information, navigation groups, bottom divider, credit/copyright line and social icons."
+      ],
+      "classification_basis": "inference from original screenshot, not inspection of missing crop"
+    }
+  ],
+  "component_classification": [
+    {
+      "crop_id": "section-01",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Site brand and navigation",
+      "semantic_type": "navigation",
+      "parent_section_id": "section-01",
+      "confidence": 0.99,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        0,
+        752,
+        476
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Logo at left, small horizontal links, dropdown chevron near Programs and Youtube play badge at right."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-01",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Get Started action",
+      "semantic_type": "call_to_action",
+      "parent_section_id": "section-01",
+      "confidence": 0.98,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        0,
+        752,
+        476
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Purple pill-shaped control with light text and orange circular arrow."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-01",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Hero student/program statistics",
+      "semantic_type": "statistic_group",
+      "parent_section_id": "section-01",
+      "confidence": 0.98,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        0,
+        752,
+        476
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Two bold numeric values with small explanatory text and circular icon badges."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-01",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Hero child portrait pair",
+      "semantic_type": "image_group",
+      "parent_section_id": "section-01",
+      "confidence": 0.99,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        0,
+        752,
+        476
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Cutout portraits overlap coral and yellow circular backgrounds."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-02",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Programs overview panel",
+      "semantic_type": "promotional_panel",
+      "parent_section_id": "section-02",
+      "confidence": 0.98,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        452,
+        752,
+        601
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Dark rounded strip contains introduction and three icon-led program entries."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-02",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Career Planning emphasized tile",
+      "semantic_type": "program_tile",
+      "parent_section_id": "section-02",
+      "confidence": 0.95,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        452,
+        752,
+        601
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Brighter purple rounded tile with bag illustration, label, Learn more text and nearby pointer graphic."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-03",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Resource directional controls",
+      "semantic_type": "directional_controls",
+      "parent_section_id": "section-03",
+      "confidence": 0.94,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        577,
+        752,
+        744
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Two orange circular chevron controls beside resource heading; carousel behavior is not established."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-04",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Four resource book covers",
+      "semantic_type": "image_card_group",
+      "parent_section_id": "section-04",
+      "confidence": 0.99,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        720,
+        752,
+        902
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Repeated upright book-cover images inside pale rounded frames; no independently measured component boxes."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-05",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Classroom benefits list",
+      "semantic_type": "benefit_list",
+      "parent_section_id": "section-05",
+      "confidence": 0.99,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        878,
+        752,
+        1268
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Three short text rows with coral circular check markers."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-05",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Skateboard child illustration composition",
+      "semantic_type": "image_composition",
+      "parent_section_id": "section-05",
+      "confidence": 0.99,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        878,
+        752,
+        1268
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Photographic child cutout layered over blue circle with floating icon badges."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-06",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Online quiz promotion banner",
+      "semantic_type": "promotional_panel",
+      "parent_section_id": "section-06",
+      "confidence": 0.99,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        1244,
+        752,
+        1461
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Photo left and dark text surface right share a rounded outer contour."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-07",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "See All action",
+      "semantic_type": "call_to_action",
+      "parent_section_id": "section-07",
+      "confidence": 0.98,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        1437,
+        752,
+        1779
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Compact purple pill with orange arrow circle, aligned beside spotlight heading."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-07",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Student profile trio",
+      "semantic_type": "profile_group",
+      "parent_section_id": "section-07",
+      "confidence": 0.99,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        1437,
+        752,
+        1779
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Three portraits on colored circular fields paired with compact name and metadata text."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-08",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Integration and company-story card pair",
+      "semantic_type": "promotional_card_group",
+      "parent_section_id": "section-08",
+      "confidence": 0.98,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        1755,
+        752,
+        2029
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Two pale rounded cards with headline, small link and scattered circular logos."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-09",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Free e-book email signup control",
+      "semantic_type": "email_signup",
+      "parent_section_id": "section-09",
+      "confidence": 0.98,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        2005,
+        752,
+        2202
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Visible Your E-mail field with inset purple arrow control below e-book invitation."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    },
+    {
+      "crop_id": "section-10",
+      "crop_id_role": "evidence section, not a component crop",
+      "component_name": "Footer links and contact groups",
+      "semantic_type": "footer_navigation",
+      "parent_section_id": "section-10",
+      "confidence": 0.99,
+      "visible_states": [],
+      "source_bbox": null,
+      "evidence_region_bbox": [
+        0,
+        2178,
+        752,
+        2474
+      ],
+      "evidence_source": "references/reference.png",
+      "evidence": [
+        "Brand/contact column followed by grouped link columns and a lower social/legal row."
+      ],
+      "uncertainty": "No component crop or exact component bounds; captured appearance only, no interaction state established."
+    }
+  ],
+  "component_styling": [
+    {
+      "crop_ids": [
+        "section-01",
+        "section-07",
+        "section-09"
+      ],
+      "observations": [
+        "Pill-like action contours; light text contrasts against saturated purple."
+      ],
+      "inferences": [
+        {
+          "property": "shadow",
+          "value": "soft apparent elevation under some action controls",
+          "confidence": 0.85,
+          "evidence": "Blurred darker halos visible below hero and See All controls."
+        }
+      ],
+      "measured_values": []
+    },
+    {
+      "crop_ids": [
+        "section-02",
+        "section-06",
+        "section-08"
+      ],
+      "observations": [
+        "Rounded outer panel contours; dark purple panels contrast with pale page background.",
+        "Programs and quiz panels show tonal variation across their dark fills."
+      ],
+      "inferences": [
+        {
+          "property": "surface_treatment",
+          "value": "possible gradients in dark panels",
+          "confidence": 0.8,
+          "evidence": "Visible purple tones shift across the wide Programs and quiz surfaces; exact stops unknown."
+        }
+      ],
+      "measured_values": []
+    },
+    {
+      "crop_ids": [
+        "section-03",
+        "section-04"
+      ],
+      "observations": [
+        "Four cover frames align on a common row; pale borders/padding surround colorful cover artwork.",
+        "One cover has a stronger soft dark halo and a pointer graphic below it."
+      ],
+      "inferences": [
+        {
+          "property": "emphasis",
+          "value": "one cover appears elevated; hover cannot be established",
+          "confidence": 0.86,
+          "evidence": "Stronger shadow below the third cover compared with neighbors."
+        }
+      ],
+      "measured_values": []
+    },
+    {
+      "crop_ids": [
+        "section-01",
+        "section-05",
+        "section-07"
+      ],
+      "observations": [
+        "Photographic cutouts overlap simple circles and nearby line-art decorations."
+      ],
+      "inferences": [],
+      "measured_values": []
+    },
+    {
+      "crop_ids": [
+        "section-01",
+        "section-07",
+        "section-10"
+      ],
+      "observations": [
+        "Thin separators divide navigation, spotlight heading/action region and footer legal row."
+      ],
+      "inferences": [],
+      "measured_values": []
+    }
+  ],
+  "repeated_patterns": [
+    {
+      "name": "Purple pill actions",
+      "crop_ids": [
+        "section-01",
+        "section-07",
+        "section-09"
+      ],
+      "confidence": 0.97,
+      "evidence": "Rounded purple control, light label or chevron; hero and spotlight versions include a contrasting orange arrow disk. Signup has a related inset purple arrow, not the same full treatment.",
+      "claim_scope": "visual family only; shared implementation unknown"
+    },
+    {
+      "name": "Circular icon badges",
+      "crop_ids": [
+        "section-01",
+        "section-05",
+        "section-06",
+        "section-08"
+      ],
+      "confidence": 0.98,
+      "evidence": "Light circular medallions with colorful icons/logos, sometimes overlapping a panel or image edge.",
+      "claim_scope": "visual family only; shared implementation unknown"
+    },
+    {
+      "name": "Child cutouts and colored circular backdrops",
+      "crop_ids": [
+        "section-01",
+        "section-05",
+        "section-07"
+      ],
+      "confidence": 0.99,
+      "evidence": "Portrait silhouettes extend beyond circular color fields.",
+      "claim_scope": "visual family only; shared implementation unknown"
+    },
+    {
+      "name": "Framed resource covers",
+      "crop_ids": [
+        "section-03",
+        "section-04"
+      ],
+      "confidence": 0.99,
+      "evidence": "Four consistently aligned portrait-format covers with pale frames; the two crop IDs refer to one continuous gallery.",
+      "claim_scope": "visual family only; shared implementation unknown"
+    },
+    {
+      "name": "Editorial serif headlines and sans-serif supporting text",
+      "crop_ids": [
+        "section-01",
+        "section-03",
+        "section-05",
+        "section-06",
+        "section-07",
+        "section-08",
+        "section-09"
+      ],
+      "confidence": 0.99,
+      "evidence": "Bold high-contrast serif titles recur above smaller sans-serif text.",
+      "claim_scope": "visual family only; shared implementation unknown"
+    },
+    {
+      "name": "Paired pale promotional cards",
+      "crop_ids": [
+        "section-08"
+      ],
+      "confidence": 0.99,
+      "evidence": "Two adjacent cards repeat heading, text link and floating-logo composition.",
+      "claim_scope": "visual family only; shared implementation unknown"
+    },
+    {
+      "name": "Space-themed line art",
+      "crop_ids": [
+        "section-01",
+        "section-03",
+        "section-05",
+        "section-06",
+        "section-10"
+      ],
+      "confidence": 0.98,
+      "evidence": "Small outlined planets, rockets and celestial shapes recur around content edges.",
+      "claim_scope": "visual family only; shared implementation unknown"
+    }
+  ],
+  "inferred_properties": [
+    {
+      "property": "page_purpose",
+      "value": "Children’s education marketing and resource landing page",
+      "confidence": 0.99,
+      "evidence": "Educational headline, program links, resource books, student profiles and free e-book form."
+    },
+    {
+      "property": "section_boundary_semantics",
+      "value": "Automatic bands split some real content regions",
+      "confidence": 0.99,
+      "evidence": "Resources heading and covers span section-03/section-04; section-05 begins with gallery tail. Footer band begins with signup tail."
+    }
+  ],
+  "measurement_conflicts": [
+    {
+      "id": "MC-01",
+      "kind": "artifact_path_conflict",
+      "source": "measurements.json:crop_manifest_path",
+      "recorded_value": "output/crops/crop_manifest.json",
+      "other_evidence": "The supplied standalone manifest is output/reference-analysis/crop_manifest.json; its entries agree with the embedded manifest.",
+      "status": "unresolved",
+      "handling": "Use the explicitly requested standalone manifest; retain the recorded path unchanged."
+    },
+    {
+      "id": "MC-02",
+      "kind": "heuristic_geometry_vs_visual_interpretation",
+      "source": "measurements.json:surfaces[0]",
+      "recorded_value": {
+        "bbox_px": [
+          38,
+          38,
+          718,
+          2440
+        ],
+        "fill_color_median": "#F5F1FD",
+        "corner_cut_in_proxy_css_px": 0
+      },
+      "other_evidence": "The screenshot shows an overall page frame containing light content, a yellow signup band and a dark footer, not one uniformly filled component. Many interior panels visibly have rounded corners.",
+      "status": "unresolved",
+      "handling": "Preserve the contour and proxy as extracted candidate evidence; do not apply its fill or radius to every panel."
+    },
+    {
+      "id": "MC-03",
+      "kind": "text_candidate_contamination",
+      "source": "measurements.json:typography.text_line_candidates",
+      "recorded_value": {
+        "bbox_px": [
+          133,
+          487,
+          590,
+          532
+        ],
+        "ink_height_css_px": 45,
+        "estimated_font_size_css_px": 62.5,
+        "confidence": "higher"
+      },
+      "other_evidence": "These coordinates fall inside the illustrated Programs strip, spanning graphics and multiple entries rather than a single large text line.",
+      "status": "unresolved",
+      "handling": "Keep extracted bounds and estimate; do not turn this candidate or the heuristic scale into confirmed font sizes."
+    }
+  ],
+  "design_rationale": [
+    {
+      "interpretation": "Warm child photography and playful space drawings likely communicate approachable learning.",
+      "confidence": 0.9,
+      "evidence": "Portraits, coral/yellow circles, planets and rockets across hero and benefits areas."
+    },
+    {
+      "interpretation": "Dark and saturated panels likely provide rhythm and call attention to programs, quizzes and final navigation.",
+      "confidence": 0.9,
+      "evidence": "Dark Programs strip, quiz banner and footer interrupt the otherwise pale page."
+    },
+    {
+      "interpretation": "Metrics and named student profiles likely provide social proof.",
+      "confidence": 0.92,
+      "evidence": "7.5k+/50+ hero statistics and named student spotlight entries."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "structural_pass": true,
+  "evidence_record_pass": true,
+  "section_images": 10,
+  "component_images": 0,
+  "json_files_checked": 4,
+  "source_sha256": "4caddad9f5543359c0c0751491cb82fd1ed085c2616a6da8d3b56dfc511b032f",
+  "errors": []
+}

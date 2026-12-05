@@ -1,0 +1,27 @@
+
+now we will create new page design (again). first we begin by Phase A — FigCraft Design
+First
+Goal: Approve the visual design before coding.
+first, read and run the instruction @prompts/figcraft-design.md and for phase 2 we provide
+@prompts/phase-2-propose-design.md
+
+ i strongly agree with the design. now, we will proceed to Phase B — Content & Asset
+Replacement
+
+Goal: Supply the actual content and images.
+- I will provide the specific article images (if needed).
+- Replace the corresponding placeholders.
+- Supply actual article content when available (the paragraph in recent update).
+- Preserve the approved layout and design.
+Deliverable: Design with actual supplied content/assets
+
+now go to Phase C — Laravel Implementation
+After approval
+
+Goal: Build and verify the actual website page.
+- Implement approved design using Blade.
+- Integrate images and content.
+- Register route.
+- Validate using Playwright.
+- Compare browser rendering with approved design.
+Deliverable: Working Laravel page

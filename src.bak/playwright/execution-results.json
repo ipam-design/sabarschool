@@ -1,0 +1,31 @@
+{
+  "viewport": {
+    "width": 752,
+    "height": 2474
+  },
+  "url": "http://127.0.0.1:5174/index.html",
+  "checks": {
+    "mainPresent": true,
+    "mainHeight": 2397,
+    "mainWidth": 680,
+    "textLength": 1680,
+    "sectionCount": 10,
+    "sections": [
+      "section-01",
+      "section-02",
+      "section-03",
+      "section-04",
+      "section-05",
+      "section-06",
+      "section-07",
+      "section-08",
+      "section-09",
+      "section-10"
+    ],
+    "h1": "Better Future For Your Kids◦",
+    "bodyBg": "rgb(35, 28, 49)",
+    "brokenImages": [],
+    "fontsStatus": "loaded"
+  },
+  "errors": []
+}

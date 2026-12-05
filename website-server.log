@@ -1,0 +1,53 @@
+
+ INFO Server running on [http://127.0.0.1:8000]. 
+
+ Press Ctrl+C to stop the server
+
+ 2026-11-28 14:45:13 / .. ~ 0.08ms
+ 2026-11-28 14:45:45 / .. ~ 0.11ms
+ 2026-11-28 14:45:45 /css/theme.css .. ~ 0.09ms
+ 2026-11-28 14:45:45 /css/app.css .. ~ 0.27ms
+ 2026-11-28 14:45:45 /assets/hero-girl.png .. ~ 0.46ms
+ 2026-11-28 14:45:45 /assets/hero-boy.png .. ~ 0.61ms
+ 2026-11-28 14:45:45 /assets/book-cat.png .. ~ 0.76ms
+ 2026-11-28 14:45:45 /assets/book-wings.png .. ~ 0.91ms
+ 2026-11-28 14:45:45 /assets/book-dog.png .. ~ 0.86ms
+ 2026-11-28 14:45:45 /app.js .. ~ 0.21ms
+ 2026-11-28 14:45:45 /assets/planet.png .. ~ 0.25ms
+ 2026-11-28 14:45:45 /assets/book-wild.png .. ~ 0.39ms
+ 2026-11-28 14:45:45 /assets/skateboard.png .. ~ 0.51ms
+ 2026-11-28 14:45:45 /assets/quiz-family.png .. ~ 0.63ms
+ 2026-11-28 14:45:45 /assets/student-jaydn.png .. ~ 0.06ms
+ 2026-11-28 14:45:45 /assets/student-lisa.png .. ~ 0.16ms
+ 2026-11-28 14:45:45 /assets/student-sophia.png .. ~ 0.26ms
+ 2026-11-28 14:45:45 /assets/platform-badges.png .. ~ 0.34ms
+ 2026-11-28 14:45:45 /assets/company-badges.png .. ~ 0.42ms
+ 2026-11-28 14:45:45 /assets/classroom.png .. ~ 0.29ms
+ 2026-11-28 14:45:46 / .. ~ 500.37ms
+ 2026-11-28 14:45:46 /css/theme.css .. ~ 0.13ms
+ 2026-11-28 14:45:46 /css/app.css .. ~ 0.28ms
+ 2026-11-28 14:45:46 /assets/hero-girl.png .. ~ 0.44ms
+ 2026-11-28 14:45:46 /assets/hero-boy.png .. ~ 0.58ms
+ 2026-11-28 14:45:46 /assets/book-cat.png .. ~ 0.76ms
+ 2026-11-28 14:45:46 /assets/book-wings.png .. ~ 0.93ms
+ 2026-11-28 14:45:46 /assets/book-dog.png .. ~ 0.39ms
+ 2026-11-28 14:45:46 /app.js .. ~ 0.24ms
+ 2026-11-28 14:45:46 /assets/planet.png .. ~ 0.44ms
+ 2026-11-28 14:45:46 /assets/book-wild.png .. ~ 0.44ms
+ 2026-11-28 14:45:46 /assets/skateboard.png .. ~ 0.58ms
+ 2026-11-28 14:45:46 /assets/quiz-family.png .. ~ 0.73ms
+ 2026-11-28 14:45:46 /assets/student-jaydn.png .. ~ 0.34ms
+ 2026-11-28 14:45:46 /assets/student-lisa.png .. ~ 0.27ms
+ 2026-11-28 14:45:46 /assets/student-sophia.png .. ~ 0.22ms
+ 2026-11-28 14:45:46 /assets/platform-badges.png .. ~ 0.12ms
+ 2026-11-28 14:45:46 /assets/company-badges.png .. ~ 0.11ms
+ 2026-11-28 14:45:46 /assets/classroom.png .. ~ 0.18ms
+ 2026-11-28 14:47:08 / .. ~ 0.12ms
+ 2026-11-28 14:47:23 / .. ~ 0.10ms
+
+ INFO Environment modified. Restarting server.. 
+
+ INFO Server running on [http://127.0.0.1:8000]. 
+
+ Press Ctrl+C to stop the server
+

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "file": "src/playwright/rendered-fullpage.png",
+    "width": 752,
+    "height": 2474
+  },
+  "rendered": {
+    "file": "output/screenshots/laravel-homepage.png",
+    "original_width": 752,
+    "original_height": 2474,
+    "resized_to_reference": false
+  },
+  "comparison": {
+    "compared_pixels": 1860448,
+    "mask_applied": false,
+    "mae_0_255": 0.0,
+    "rmse_0_255": 0.0,
+    "psnr_db": null,
+    "ssim": 1.0,
+    "changed_pixel_ratio": 0.0,
+    "changed_pixel_threshold_per_channel": 24,
+    "edge_precision": 1.0,
+    "edge_recall": 1.0,
+    "edge_f1": 1.0,
+    "edge_tolerance_px": 2
+  },
+  "interpretation": [
+    "Lower MAE/RMSE and changed-pixel ratio are better.",
+    "Higher SSIM and edge F1 are better.",
+    "These are diagnostic metrics, not a universal perceptual quality score.",
+    "Text anti-aliasing, font rendering, dynamic content, and tiny capture shifts can affect pixel metrics.",
+    "A perfect pixel match has infinite PSNR; psnr_db is null in JSON for that case."
+  ]
+}

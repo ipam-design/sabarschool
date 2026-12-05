@@ -1,0 +1,35 @@
+{
+  "page": "news",
+  "status": "phase-b-content-manifest",
+  "notes": [
+    "Image files are supplied under website/public/assets/news/.",
+    "Dates are normalized to ISO 8601 (YYYY-MM-DD).",
+    "The approved wireframe contains nine article-card slots, but ten article images were supplied. article-10 is retained as an additional article for later use or Recent Posts until the final listing count is confirmed.",
+    "Excerpts are editorial placeholders based only on the supplied titles and should be reviewed before publication."
+  ],
+  "featured": {
+    "image": "assets/news/featured.jpg",
+    "title": "Pitching project",
+    "excerpt": "Students present their project ideas, explain their process, and build confidence through hands-on learning.",
+    "category": "Education",
+    "date": "2026-10-12",
+    "slug": "creative-learning-confidence",
+    "alt": "Students presenting a pitching project"
+  },
+  "articles": [
+    {"image":"assets/news/article-01.jpg","title":"Science project","excerpt":"Students explore scientific ideas through experiments, observation, and collaborative project work.","date":"2026-10-12","slug":"pameran-science-2026","alt":"Students working on a science project"},
+    {"image":"assets/news/article-02.jpg","title":"Kegiatan bersama fasilitator","excerpt":"A collaborative session with facilitators gives students space to learn, ask questions, and grow together.","date":"2026-10-03","slug":"bersama-fasil","alt":"Students taking part in an activity with facilitators"},
+    {"image":"assets/news/article-03.jpg","title":"Pengelolaan sampah","excerpt":"Students learn practical ways to sort, reduce, and manage waste while caring for their shared environment.","date":"2026-10-07","slug":"memelihara-lingkungan","alt":"Students learning about waste management"},
+    {"image":"assets/news/article-04.jpg","title":"Market day october","excerpt":"October Market Day turns learning into a lively experience as students practice planning, creating, and serving.","date":"2026-10-25","slug":"market-day-sm","alt":"Students participating in October Market Day"},
+    {"image":"assets/news/article-05.jpg","title":"Kegiatan ramadhan bersama panti asuhan","excerpt":"A meaningful Ramadan activity brings students together to share kindness, strengthen empathy, and connect with an orphanage community.","date":"2026-04-10","slug":"ramadhan-ceria","alt":"Students taking part in a Ramadan activity with an orphanage community"},
+    {"image":"assets/news/article-06.jpg","title":"Sekolah Orang Tua SABAR 2026","excerpt":"SABAR Parent School 2026 creates a space for parents to exchange insights and support children’s learning journeys.","date":"2026-10-24","slug":"sos-2026","alt":"Parents attending SABAR Parent School 2026"},
+    {"image":"assets/news/article-07.jpg","title":"Festival literasi","excerpt":"The literacy festival celebrates reading, storytelling, and the joy of discovering new ideas together.","date":"2026-09-25","slug":"festival-literasi-2026","alt":"Students participating in a literacy festival"},
+    {"image":"assets/news/article-08.jpg","title":"Bakti sosial bersama panti asuhan","excerpt":"Through a community service activity, students practice compassion and contribute to the lives of others.","date":"2026-08-07","slug":"baksos-2026","alt":"Students participating in a community service activity with an orphanage"},
+    {"image":"assets/news/article-09.jpg","title":"Science project 2026","excerpt":"The 2026 science project invites students to investigate, experiment, and share what they discover.","date":"2026-09-15","slug":"science-project-2026","alt":"Students presenting their 2026 science project"},
+    {"image":"assets/news/article-10.jpg","title":"Rutinitas Welcoming Pagi","excerpt":"A welcoming morning routine helps students begin the day with connection, readiness, and positive energy.","date":"2026-09-18","slug":"welcoming-2026","alt":"Students taking part in the morning welcoming routine"}
+  ],
+  "sidebar": [
+    {"image":"assets/news/sidebar-upper.jpg","purpose":"Pengumuman SPMB","alt":"Telah dibuka SPMB 2027","link":"/spmb"},
+    {"image":"assets/news/sidebar-lower.jpg","purpose":"Pengumuman Free trial","alt":"Segera daftar free trial untuk kelas TK dan PAUD","link":"/trial-class"}
+  ]
+}

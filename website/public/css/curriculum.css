@@ -1,0 +1,91 @@
+/* Curriculum-specific layout; existing homepage styles remain unchanged. */
+.curriculum-page { width: min(1100px, calc(100% - 32px)); margin: 38px auto 34px; overflow: hidden; }
+.curriculum-page .site-header { height: 70px; margin: 0 44px; }
+.curriculum-page .site-header nav { font-size: 10px; }
+.curriculum-page .brand { font-size: 18px; }
+.curriculum-page footer { height: 200px; padding: 40px 44px 0; }
+.curriculum-page .footer-bottom { left: 44px; right: 44px; }
+.curriculum-content { padding: 40px 44px; font: 14px/1.5 Arial, sans-serif; }
+.curriculum-intro { display: grid; grid-template-columns: 340px minmax(0, 1fr); align-items: center; gap: 45px; background: var(--color-surface-light); padding: 23px; min-height: 247px; border-radius: 16px; }
+.curriculum-intro-image { border: 1px solid var(--color-primary); border-radius: 12px; padding: 15px; background: var(--color-framing); }
+.curriculum-intro-image img { display: block; width: 100%; height: 168px; object-fit: cover; border-radius: 10px; }
+.curriculum-eyebrow { font-size: 12px; font-weight: 700; color: var(--color-primary); margin-bottom: 22px; }
+.curriculum-intro h1 { font: 700 36px/1.15 Georgia, 'Times New Roman', serif; margin-bottom: 22px; }
+.curriculum-intro-copy > p:last-child { font: 20px/1.25 Georgia, 'Times New Roman', serif; }
+.curriculum-divisions { margin-top: 60px; text-align: center; }
+.curriculum-section-title { font: 700 29px/1.2 Georgia, 'Times New Roman', serif; text-align: center; }
+.curriculum-section-title::before { content: ''; display: block; background: var(--color-coral); border-radius: 50%; width: 14px; height: 14px; margin: 0 auto 11px; }
+.curriculum-section-subtitle { color: var(--color-muted-candidate); font-size: 12px; margin-top: 12px; }
+.curriculum-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 25px; }
+.curriculum-card { height: 294px; min-width: 0; padding: 24px 14px 26px; border-radius: 14px; background: var(--color-framing); display: flex; flex-direction: column; align-items: center; box-shadow: 0 6px 14px #28164c16; }
+.curriculum-card img { display: block; width: 78px; height: 78px; border-radius: 50%; object-fit: cover; }
+.curriculum-card h3 { font: 700 17px/1.2 Georgia, 'Times New Roman', serif; margin-top: 27px; min-height: 42px; display: flex; align-items: center; justify-content: center; }
+.curriculum-card > p { color: var(--color-muted-candidate); font-size: 11px; margin-top: 5px; }
+.curriculum-action { margin-top: auto; background: var(--color-primary); color: var(--color-framing); border-radius: 22px; padding: 10px 17px; font-size: 10px; min-width: 124px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.curriculum-values { margin-top: 36px; }
+.curriculum-values-panel { margin-top: 28px; height: 221px; background: var(--color-panel); color: var(--color-framing); border-radius: 18px; padding: 20px 40px 32px; }
+.curriculum-values-panel h3 { text-align: center; font: 700 21px/1.3 Georgia, 'Times New Roman', serif; }
+.curriculum-values-list { list-style: none; display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); padding: 0; margin: 24px 0 0; position: relative; gap: 0; }
+.curriculum-values-list::before { content: ''; height: 3px; background: var(--color-coral); position: absolute; top: 53px; left: 6%; right: 6%; }
+.curriculum-values-list li { display: flex; justify-content: center; position: relative; }
+.curriculum-value-circle { position: relative; display: flex; align-items: center; justify-content: center; width: 106px; height: 106px; border-radius: 50%; border: 2px solid var(--color-primary); background: var(--color-panel-mid); }
+.curriculum-value-icon { position: absolute; left: -18px; width: 45px; height: 45px; border-radius: 50%; border: 3px solid var(--color-framing); display: grid; place-items: center; color: var(--color-panel); font-size: 23px; }
+.curriculum-value-icon.coral { background: var(--color-coral); }
+.curriculum-value-icon.yellow { background: var(--color-yellow); }
+.curriculum-value-name { display: flex; flex-direction: column; text-align: center; line-height: 1.2; font-size: 13px; max-width: 92px; overflow-wrap: anywhere; padding-left: 7px; }
+.curriculum-value-name b { font-weight: 400; }
+.curriculum-explanation { margin-top: 26px; background: var(--color-surface-light); border-radius: 16px; padding: 20px 28px 25px; min-height: 144px; }
+.curriculum-explanation h2 { font: 700 22px/1.3 Georgia, 'Times New Roman', serif; }
+.curriculum-explanation p { font-size: 15px; line-height: 1.5; margin-top: 18px; }
+@media (max-width: 850px) {
+  .curriculum-page .site-header { margin: 0 24px; }
+  .curriculum-page .site-header nav { gap: 8px; }
+  .curriculum-content { padding: 35px 24px; }
+  .curriculum-intro { grid-template-columns: 40% minmax(0,1fr); gap: 25px; }
+  .curriculum-cards { gap: 12px; }
+  .curriculum-card h3 { font-size: 14px; }
+  .curriculum-values-panel { padding-left: 16px; padding-right: 16px; }
+  .curriculum-page footer { padding-left: 24px; padding-right: 24px; }
+  .curriculum-page .footer-bottom { left: 24px; right: 24px; }
+}
+@media (max-width: 620px) {
+  .curriculum-page { width: 100%; margin: 0; }
+  .curriculum-page .site-header { margin: 0 24px; height: 62px; }
+  .curriculum-page .site-header nav, .curriculum-page .youtube { display: none; }
+  .curriculum-page .site-header::after { content: '☰'; font-size: 18px; color: var(--color-primary); }
+  .curriculum-content { padding: 29px 24px 38px; }
+  .curriculum-intro { display: block; padding: 21px 16px 28px; }
+  .curriculum-intro-image { padding: 12px; }
+  .curriculum-intro-image img { height: 164px; }
+  .curriculum-intro-copy { margin-top: 20px; }
+  .curriculum-eyebrow { font-size: 11px; margin-bottom: 10px; }
+  .curriculum-intro h1 { font-size: 29px; margin-bottom: 14px; }
+  .curriculum-intro-copy > p:last-child { font-size: 16px; }
+  .curriculum-desktop-break { display: none; }
+  .curriculum-divisions { margin-top: 42px; }
+  .curriculum-section-title { font-size: 23px; }
+  .curriculum-cards { display: flex; flex-direction: column; gap: 22px; margin-top: 23px; }
+  .curriculum-card { height: 260px; padding: 21px 18px 17px; }
+  .curriculum-card h3 { font-size: 18px; margin-top: 22px; min-height: 29px; }
+  .curriculum-card > p { margin-top: 6px; }
+  .curriculum-action { padding: 11px 17px; font-size: 11px; min-width: 138px; }
+  .curriculum-values { margin-top: 34px; }
+  .curriculum-values .curriculum-section-title { max-width: 320px; margin: auto; }
+  .curriculum-values-panel { margin-top: 28px; height: auto; min-height: 610px; padding: 22px 23px 28px; }
+  .curriculum-values-panel h3 { font-size: 19px; }
+  .curriculum-values-list { display: flex; flex-direction: column; gap: 30px; margin: 27px 0 0 23px; }
+  .curriculum-values-list::before { top: 35px; bottom: 35px; left: 35px; right: auto; width: 3px; height: auto; }
+  .curriculum-values-list li { justify-content: flex-start; align-items: center; height: 72px; }
+  .curriculum-value-circle { width: 72px; height: 72px; flex-shrink: 0; }
+  .curriculum-value-icon { width: 39px; height: 39px; left: -16px; font-size: 18px; border-width: 2px; }
+  .curriculum-value-name { position: absolute; left: 99px; width: 190px; max-width: none; padding: 0; text-align: left; flex-direction: row; gap: 5px; white-space: nowrap; font: 700 18px/1.2 Georgia, 'Times New Roman', serif; }
+  .curriculum-value-name b { font-weight: 700; }
+  .curriculum-explanation { margin-top: 26px; padding: 18px 20px 22px; min-height: 182px; }
+  .curriculum-explanation h2 { font-size: 20px; }
+  .curriculum-explanation p { font-size: 12px; line-height: 1.5; margin-top: 14px; }
+  .curriculum-page footer { height: auto; min-height: 300px; padding: 40px 24px 70px; }
+  .curriculum-page .footer-grid { flex-wrap: wrap; gap: 25px; }
+  .curriculum-page .footer-brand { width: 100%; }
+  .curriculum-page .footer-grid nav { width: 40%; }
+  .curriculum-page .footer-bottom { left: 24px; right: 24px; }
+}

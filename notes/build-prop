@@ -1,0 +1,8 @@
+Recommendations (PROPOSED)
+
+- Build a separate Laravel 8.5 app. Keep src/ as the static baseline and port its markup into Blade without changing it.
+- Use Socialite (Google) with an owner-controlled allowlist. Google proves identity; the allowlist decides eligibility. Keep the internal user ID separate from the Google sub.
+- Admin access requires Google sign-in plus a hashed, expiring, attempt-limited email OTP. Enforce it with middleware and policies on the server.
+- Use Instagram's official embed with a stored permalink. This is the simplest option and needs no auth. Use the Graph API only if the site must list posts automatically.
+- Treat MCP as undecided until the production host's transport support is confirmed.
+
