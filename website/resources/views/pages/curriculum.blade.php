@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Kurikulum Kami — Edukids')
+@section('title', 'Kurikulum Kami — Sekolah Alam Baturraden (SABar)')
 @section('page-class', 'curriculum-page')
 
 @push('styles')
@@ -11,42 +11,42 @@
   <div class="curriculum-content">
     <section class="curriculum-intro" aria-labelledby="curriculum-title">
       <div class="curriculum-intro-image">
-        <img src="{{ asset('assets/curriculum/curriculum-intro-temporary.jpg') }}" alt="Temporary illustration of children in a classroom; school image to be supplied" width="960" height="640">
+        <img src="{{ asset('assets/curriculum/curriculum-intro-temporary.jpg') }}" alt="Suasana belajar bersama alam di Sekolah Alam Baturraden" width="960" height="640">
       </div>
       <div class="curriculum-intro-copy">
         <p class="curriculum-eyebrow">KURIKULUM KAMI</p>
-        <h1 id="curriculum-title">OUR CURRICULUM</h1>
-        <p>A Holistic and Rigorous Education<br class="curriculum-desktop-break"> for the 21st Century</p>
+        <h1 id="curriculum-title">Belajar Bersama Alam</h1>
+        <p>Pendidikan holistik yang memadukan akhlak, logika ilmiah, kepemimpinan, dan jiwa wirausaha sesuai tahap tumbuh kembang anak.</p>
       </div>
     </section>
 
     <section class="curriculum-divisions" aria-labelledby="divisions-title">
-      <h2 id="divisions-title" class="curriculum-section-title">EDUCATIONAL DIVISIONS</h2>
-      <p class="curriculum-section-subtitle">Three pathways to explore · descriptions to be confirmed</p>
+      <h2 id="divisions-title" class="curriculum-section-title">JENJANG PENDIDIKAN</h2>
+      <p class="curriculum-section-subtitle">Tiga jenjang utama yang saling terhubung dalam satu pendekatan belajar</p>
       <div class="curriculum-cards">
         <article class="curriculum-card">
-          <img src="{{ asset('assets/curriculum/curriculum-kindergarten-temporary.jpg') }}" alt="Temporary kindergarten activity photograph" width="960" height="640" loading="lazy">
-          <h3>TK (TAMAN KANAK-KANAK)</h3>
-          <p>Early childhood · description to be supplied</p>
-          <span class="curriculum-action" aria-disabled="true" title="Destination to be supplied">Learn More <span aria-hidden="true">›</span></span>
+          <img src="{{ asset('assets/curriculum/curriculum-kindergarten-temporary.jpg') }}" alt="Kegiatan belajar anak usia dini di TK Alam Baturraden" width="960" height="640" loading="lazy">
+          <h3>TK ALAM BATURRADEN</h3>
+          <p>Play Group &amp; TK berbasis pengalaman nyata, taman sensori, serta pengenalan adab dan fitrah anak.</p>
+          <a class="curriculum-action" href="/unit/tk">Pelajari Unit TK <span aria-hidden="true">›</span></a>
         </article>
         <article class="curriculum-card">
-          <img src="{{ asset('assets/curriculum/curriculum-elementary-temporary.jpg') }}" alt="Temporary elementary classroom photograph" width="960" height="640" loading="lazy">
-          <h3>SEKOLAH DASAR</h3>
-          <p>Elementary learning · description to be supplied</p>
-          <span class="curriculum-action" aria-disabled="true" title="Destination to be supplied">Learn More <span aria-hidden="true">›</span></span>
+          <img src="{{ asset('assets/curriculum/curriculum-elementary-temporary.jpg') }}" alt="Kegiatan belajar siswa di SD Alam Baturraden" width="960" height="640" loading="lazy">
+          <h3>SD ALAM BATURRADEN</h3>
+          <p>Sekolah dasar formal (NPSN 69888674) dengan proyek tematik, literasi Al-Qur'an, dan empat pilar kurikulum.</p>
+          <a class="curriculum-action" href="/unit/sd">Pelajari Unit SD <span aria-hidden="true">›</span></a>
         </article>
         <article class="curriculum-card">
-          <img src="{{ asset('assets/curriculum/curriculum-kemandirian-temporary.jpg') }}" alt="Temporary photograph of children collaborating on a project" width="960" height="640" loading="lazy">
-          <h3>SM (SEKOLAH KEMANDIRIAN)</h3>
-          <p>Skills and collaboration · description to be supplied</p>
-          <span class="curriculum-action" aria-disabled="true" title="Destination to be supplied">Learn More <span aria-hidden="true">›</span></span>
+          <img src="{{ asset('assets/curriculum/curriculum-kemandirian-temporary.jpg') }}" alt="Kegiatan proyek dan kemandirian siswa Sekolah Menengah SABar" width="960" height="640" loading="lazy">
+          <h3>SM &amp; KEMANDIRIAN</h3>
+          <p>Pendidikan setara SMP/SMA di bawah PKBM Alam Purwokerto yang menekankan proyek nyata dan kemandirian.</p>
+          <a class="curriculum-action" href="/unit/sm">Pelajari Unit SM <span aria-hidden="true">›</span></a>
         </article>
       </div>
     </section>
 
     <section class="curriculum-values" aria-labelledby="values-title">
-      <h2 id="values-title" class="curriculum-section-title">OUR CORE VALUE: S.A.B.A.R</h2>
+      <h2 id="values-title" class="curriculum-section-title">NILAI UTAMA: S.A.B.A.R</h2>
       <div class="curriculum-values-panel">
         <h3>NILAI UTAMA: SABAR</h3>
         <ol class="curriculum-values-list">
@@ -60,8 +60,9 @@
     </section>
 
     <section class="curriculum-explanation" aria-labelledby="explanation-title">
-      <h2 id="explanation-title">The meaning behind S.A.B.A.R</h2>
-      <p>Soulful, Achieve, Beyond, Akhlaq, and Responsibility are the five values shown above. Together, they form S.A.B.A.R and provide a shared language for our curriculum.</p>
+      <h2 id="explanation-title">Makna di Balik S.A.B.A.R</h2>
+      <p><strong>Soulful, Achieve, Beyond, Akhlaq,</strong> dan <strong>Responsibility</strong> adalah lima nilai yang menjiwai seluruh kegiatan belajar di Sekolah Alam Baturraden. Setiap proyek, interaksi di saung, dan evaluasi perkembangan anak bertumpu pada kelima nilai tersebut.</p>
+      <p><a class="curriculum-inline-link" href="/kurikulum/empat-pilar">Baca penjelasan lengkap Empat Pilar Kurikulum SABar ›</a></p>
     </section>
   </div>
 @endsection

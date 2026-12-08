@@ -18,17 +18,18 @@
   background: var(--color-coral);
 }
 .requirements-page .requirements-content {
-  min-height: 682px;
-  padding: 45px 64px 57px;
+  min-height: 0;
+  padding: 48px 56px 64px;
 }
 .requirements-intro {
   font: 700 20px/1.45 Arial, sans-serif;
-  margin: 0 0 50px;
+  margin: 0 0 36px;
 }
 .requirements-columns {
   display: grid;
-  grid-template-columns: 264px 264px;
-  gap: 26px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+  align-items: start;
 }
 .requirements-list {
   list-style: none;
@@ -37,68 +38,53 @@
 }
 .requirements-list li {
   position: relative;
-  padding-left: 16px;
-  min-height: 76px;
-  font: 15px/1.43 Arial, sans-serif;
+  padding-left: 20px;
+  min-height: 60px;
+  margin-bottom: 14px;
+  font: 15px/1.55 Arial, sans-serif;
   overflow-wrap: break-word;
 }
 .requirements-list li::before {
   content: '';
   position: absolute;
   left: 0;
-  top: 8px;
-  width: 6px;
-  height: 6px;
+  top: 9px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
   background: var(--color-coral);
 }
 .requirements-image {
   display: block;
-  width: 264px;
-  height: 152px;
-  margin-top: 14px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  max-height: 240px;
+  margin-top: 16px;
   object-fit: cover;
   border: 1px solid var(--color-primary);
-  border-radius: 8px;
+  border-radius: 12px;
   background: var(--color-surface-light);
 }
-.requirements-page footer {
-  height: 145px;
-  padding: 25px 56px 0;
+.requirements-actions {
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 1px solid var(--color-border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }
-.requirements-page .footer-brand .brand { font-size: 20px; }
-.requirements-page .footer-brand p { margin-top: 8px; }
-.requirements-page .footer-brand address { display: none; }
-.requirements-page .footer-grid nav { gap: 5px; }
-.requirements-page .footer-grid nav a:nth-of-type(n+4) { display: none; }
-.requirements-page .footer-bottom {
-  left: 56px;
-  right: 56px;
-  bottom: 10px;
-  padding-top: 9px;
-}
-.requirements-page .footer-bottom span:last-child { display: none; }
 
 @media (max-width: 700px) {
-  .page-frame.requirements-page {
-    width: min(358px, calc(100% - 32px));
-    margin: 24px auto;
-  }
-  .requirements-page .site-header {
-    margin: 0 20px;
-    min-height: 59px;
-    height: auto;
-  }
-  .requirements-page .site-header nav { display: none; }
   .requirements-page .requirements-heading {
-    height: 143px;
+    height: 135px;
     padding-top: 27px;
   }
   .requirements-heading h1 {
     font-size: 27px;
     line-height: 36px;
   }
-  .requirements-heading-rule { width: 26px; margin-top: 19px; }
+  .requirements-heading-rule { width: 26px; margin-top: 16px; }
   .requirements-page .requirements-content {
     min-height: 0;
     padding: 30px 24px 45px;
@@ -106,42 +92,22 @@
   .requirements-intro {
     font-size: 16px;
     line-height: 24px;
-    margin-bottom: 42px;
+    margin-bottom: 36px;
   }
   .requirements-desktop-break { display: none; }
   .requirements-columns {
     display: block;
   }
   .requirements-list li {
-    min-height: 73px;
+    min-height: 64px;
     font-size: 14px;
     line-height: 21px;
     padding-left: 17px;
   }
-  .requirements-right .requirements-list li:first-child { min-height: 78px; }
+  .requirements-right .requirements-list li:first-child { min-height: 70px; }
   .requirements-image {
     width: 100%;
-    height: 154px;
+    height: 160px;
     margin-top: 16px;
-  }
-  .requirements-page footer {
-    height: auto;
-    min-height: 123px;
-    padding: 18px 24px 0;
-  }
-  .requirements-page .footer-grid { display: flex; flex-wrap: wrap; gap: 12px; }
-  .requirements-page .footer-brand { width: 100%; }
-  .requirements-page .footer-brand .brand { font-size: 18px; }
-  .requirements-page .footer-brand p,
-  .requirements-page .footer-brand address,
-  .requirements-page .footer-grid nav a,
-  .requirements-page .footer-bottom span:nth-child(n+2) { display: none; }
-  .requirements-page .footer-grid nav { display: block; font-size: 9px; }
-  .requirements-page .footer-grid nav h3 { margin: 0; font-size: 9px; }
-  .requirements-page .footer-bottom {
-    position: static;
-    margin-top: 18px;
-    padding-top: 10px;
-    font-size: 8px;
   }
 }

@@ -1,10 +1,46 @@
-  <footer id="footer" data-spec-id="section-10">
-    <div class="footer-grid" data-spec-id="footer-links-and-contact-groups-16">
-      <div class="footer-brand"><a class="brand" href="#top">Edukids<span>.</span></a><p>Let the child be the director<br>in his own play.</p><address><a href="mailto:supports@edukids.com">✉ supports@edukids.com</a><a href="tel:2705550117">♧ (270) 555-0117</a></address></div>
-      <nav aria-label="Learners"><h3>Learners</h3><a href="#programs">Educators</a><a href="#students">Community</a><a href="#programs">Professionals</a><a href="#students">Faculty</a></nav>
-      <nav aria-label="My Account"><h3>My Account</h3><a href="#students">Awards</a><a href="#students">Profile</a><a href="#signup">Update Pro</a><a href="#signup">Renew Subscription</a><a href="#resources">Get Gift</a></nav>
-      <nav aria-label="Company"><h3>Company</h3><a href="#story">About Us</a><a href="#story">Our History</a><a href="#story">Press</a><a href="#story">Culture & Trade</a><a href="#story">Blog</a></nav>
-      <nav aria-label="Need Help"><h3>Need Help?</h3><a href="#signup">FAQ’s</a><a href="mailto:supports@edukids.com">Contact Us</a><a href="#signup">Help</a><a href="#signup">Payment Service</a></nav>
+<footer id="footer" data-spec-id="section-10">
+  <div class="footer-grid" data-spec-id="footer-links-and-contact-groups-16">
+    <div class="footer-brand">
+      <a class="brand" href="{{ route('home') }}">
+        <img class="brand-logo" src="{{ asset('assets/sabar-logo.jpg') }}" alt="" width="36" height="36">
+        <span class="brand-text">SABar<span>.</span></span>
+      </a>
+      <p>Sekolah Alam Baturraden — tumbuh bersama alam, berakhlak, dan mandiri.</p>
+      <address>
+        <a href="mailto:supports@edukids.com">✉ supports@edukids.com</a>
+        <a href="tel:2705550117">☏ (270) 555-0117</a>
+      </address>
     </div>
-    <div class="footer-bottom"><span>Designed by Farzan</span><span>All rights reserve to Rylic Studio 2025 Ltd.</span><span aria-label="Social media">▣　♥　f　▣　☁</span></div>
-  </footer>
+    <nav aria-label="Program">
+      <h3>Program</h3>
+      <a href="{{ route('curriculum') }}">Kurikulum</a>
+      <a href="{{ route('requirements') }}">Persyaratan</a>
+      <a href="{{ route('articles.index', ['type' => 'cara-belajar']) }}">Cara Belajar</a>
+      <a href="{{ route('articles.index', ['type' => 'Program']) }}">Program Unggulan</a>
+    </nav>
+    <nav aria-label="Informasi">
+      <h3>Informasi</h3>
+      <a href="{{ route('articles.index', ['type' => 'mengenal']) }}">Mengenal SABar</a>
+      <a href="{{ route('articles.index', ['type' => 'Unit & Jenjang']) }}">Unit &amp; Jenjang</a>
+      <a href="{{ route('articles.index', ['type' => 'Wali murid & PPDB']) }}">Wali Murid &amp; PPDB</a>
+      <a href="{{ route('spmb.kunjungan') }}">Jadwalkan Kunjungan</a>
+    </nav>
+    <nav aria-label="Publikasi">
+      <h3>Publikasi</h3>
+      <a href="{{ route('articles.index') }}">Semua Artikel</a>
+      <a href="{{ route('news.index') }}">Blog / Kabar SABar</a>
+      <a href="{{ route('articles.index', ['type' => 'Kurikulum']) }}">Panduan Kurikulum</a>
+    </nav>
+    <nav aria-label="Bantuan">
+      <h3>Butuh Bantuan?</h3>
+      <a href="/spmb/faq">FAQ</a>
+      <a href="{{ route('contact') }}">Hubungi Kami</a>
+      <a href="/spmb/biaya">Informasi Biaya</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>Sekolah Alam Baturraden</span>
+    <span>All rights reserved &copy; {{ date('Y') }}</span>
+    <span aria-label="Social media">▣ &nbsp; ♥ &nbsp; f &nbsp; ▣ &nbsp; ☁</span>
+  </div>
+</footer>

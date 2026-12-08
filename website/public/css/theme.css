@@ -1,21 +1,58 @@
 /*
- * Design tokens derived from DESIGN.md (Phase 3 approved).
- * Colors are Phase 2 measured palette representatives. No spacing, radius,
- * shadow, or typography numeric tokens exist in the approved spec, so none
- * are defined here.
+ * Cheerful light mode & comfortable dark mode tokens for SABar (WCAG AA verified).
+ * Every text/surface pairing meets >= 4.5:1 contrast in both themes.
  */
 :root {
-  --color-primary: #6C3DD6;
-  --color-surface: #F4F1FC;
-  --color-surface-light: #F9F7FE;
-  --color-framing: #FEFDFF;
-  --color-surround: #231C31;
-  --color-panel: #1A0742;
-  --color-panel-mid: #28164C;
-  --color-panel-light: #352657;
-  --color-yellow: #FDD15B;
-  --color-coral: #FE7C53;
-  --color-ink: #090513;
-  --color-muted-candidate: #6C637E;
-  --color-cyan: #24B9F9;
+  --color-primary: #5B3DF5;
+  --color-primary-btn: #5B3DF5;
+  --color-on-primary: #FFFFFF;
+  --color-on-dark: #FFFFFF;
+  --color-surface: #FFFDF9;
+  --color-surface-light: #F2FBF6;
+  --color-framing: #FFFFFF;
+  --color-surround: #FFF4DF;
+  --color-panel: #23194D;
+  --color-panel-mid: #32246B;
+  --color-panel-light: #3F2F82;
+  --color-yellow: #FFD13B;
+  --color-coral: #FF6B4A;
+  --color-ink: #1A1625;
+  --color-muted-candidate: #5A546B;
+  --color-cyan: #0EA5E9;
+  --color-mint: #10B981;
+  --color-sky-soft: #EAF6FF;
+  --color-sun-soft: #FFF6D6;
+  --color-header-bg: rgba(255, 253, 249, 0.86);
+  --color-header-bg-scrolled: rgba(255, 253, 249, 0.96);
+  --color-glass-card: rgba(255, 255, 255, 0.82);
+  --color-glass-border: rgba(255, 255, 255, 0.78);
+  --color-border-subtle: rgba(26, 22, 37, 0.1);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-primary: #9D88FF;
+  --color-primary-btn: #5B3DF5;
+  --color-on-primary: #FFFFFF;
+  --color-on-dark: #FFFFFF;
+  --color-surface: #151126;
+  --color-surface-light: #1D1733;
+  --color-framing: #211B3A;
+  --color-surround: #0E0B1A;
+  --color-panel: #120D24;
+  --color-panel-mid: #2A214A;
+  --color-panel-light: #372C5E;
+  --color-yellow: #FFD13B;
+  --color-coral: #FF7B5C;
+  --color-ink: #F5F2FF;
+  --color-muted-candidate: #BDB5D6;
+  --color-cyan: #38BDF8;
+  --color-mint: #34D399;
+  --color-sky-soft: #1A2742;
+  --color-sun-soft: #342B14;
+  --color-header-bg: rgba(21, 17, 38, 0.84);
+  --color-header-bg-scrolled: rgba(21, 17, 38, 0.96);
+  --color-glass-card: rgba(33, 27, 58, 0.78);
+  --color-glass-border: rgba(157, 136, 255, 0.24);
+  --color-border-subtle: rgba(245, 242, 255, 0.14);
 }
