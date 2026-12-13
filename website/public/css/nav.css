@@ -1,0 +1,402 @@
+/* =========================================================================
+   Hybrid header navigation — mega menus on desktop, off-canvas drawer on mobile
+   Replaces the flat .site-nav list. Panels are anchored under the sticky header
+   and never push page content (absolute positioning, max-height + scroll).
+   ========================================================================= */
+
+.site-header { z-index: 40; }
+.site-nav { position: relative; }
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-item { position: relative; }
+.nav-item--group { position: relative; }
+
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 10px 8px;
+  border: 0;
+  background: none;
+  border-radius: 10px;
+  color: var(--color-ink);
+  font: inherit;
+  font-weight: 600;
+  font-size: 13.5px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color .2s ease, background-color .2s ease;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 6px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--color-primary);
+  transform: scaleX(0);
+  transition: transform .22s cubic-bezier(.22, 1, .36, 1);
+}
+.nav-link:hover,
+.nav-link.is-active,
+.nav-item--group.is-open > .nav-link,
+.nav-item--group.is-active > .nav-link { color: var(--color-primary); }
+.nav-link:hover::after,
+.nav-link.is-active::after,
+.nav-item--group.is-open > .nav-link::after,
+.nav-item--group.is-active > .nav-link::after { transform: scaleX(1); }
+
+.nav-chevron {
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform .22s ease;
+  opacity: .7;
+}
+.nav-item--group.is-open .nav-chevron { transform: rotate(225deg) translateY(-1px); }
+
+/* ---- Panels ------------------------------------------------------------- */
+.nav-panel {
+  position: absolute;
+  /* Anchor below the sticky header itself, not the trigger, so the panel can
+     never be painted underneath flowing hero content. */
+  top: calc(var(--nav-header-offset, 78px));
+  left: 50%;
+  transform: translateX(calc(-50% + var(--nav-panel-shift, 0px)));
+  /* never spill outside the viewport on narrow-but-desktop widths */
+  max-width: calc(100vw - 32px);
+  z-index: 60;
+  width: min(1120px, calc(100vw - 48px));
+  max-height: calc(100dvh - 120px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  /* solid, opaque surface: panels sit above hero artwork */
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 20px;
+  background-color: var(--color-framing);
+  background-image: none;
+  box-shadow: 0 28px 64px #09051324;
+  padding: 22px;
+  font-size: 14px;
+  color: var(--color-ink);
+  animation: nav-panel-fade .16s ease;
+}
+.nav-panel[hidden] { display: none; }
+
+@keyframes nav-panel-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-panel { animation: none; }
+}
+
+/* Compact patterns: keep them near their trigger and narrow */
+.nav-panel--dropdown,
+.nav-panel--dropdown-2col {
+  width: min(560px, calc(100vw - 48px));
+}
+.nav-panel--mega-tabbed { width: min(900px, calc(100vw - 48px)); }
+
+/* Show the explicit close affordance when hover is unavailable (touch laptops,
+   tablets in landscape) where mouse-out never fires */
+@media (hover: none), (pointer: coarse) {
+  .nav-panel-close { display: grid; place-items: center; }
+}
+
+.nav-panel-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border-subtle);
+  background: var(--color-framing);
+  color: var(--color-ink);
+  font-size: 20px;
+  line-height: 1;
+  display: none;
+}
+.nav-panel-close:hover { border-color: var(--color-primary); color: var(--color-primary); }
+
+.nav-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+.nav-hub {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--color-primary-btn);
+  color: var(--color-on-primary);
+  font-size: 13px;
+  font-weight: 700;
+}
+.nav-hub:hover { background: #5c31c2; }
+.nav-panel-direct {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--color-muted-candidate);
+}
+.nav-panel-direct:hover { color: var(--color-primary); }
+
+.nav-columns {
+  display: grid;
+  grid-template-columns: repeat(var(--nav-cols, 3), minmax(0, 1fr));
+  gap: 24px;
+}
+.nav-columns--compact { gap: 12px 28px; }
+.nav-column-title {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--color-muted-candidate);
+}
+.nav-links { margin: 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+.nav-sublink {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--color-ink);
+}
+.nav-sublink small { font-size: 11.5px; color: var(--color-muted-candidate); }
+.nav-sublink:hover { background: var(--color-surface-light); color: var(--color-primary); }
+.nav-sublink.is-active { color: var(--color-primary); font-weight: 700; background: var(--color-surface-light); }
+
+.nav-feature {
+  display: block;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--color-border-subtle);
+  background: var(--color-surface-light);
+}
+.nav-feature-label {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--color-coral);
+}
+.nav-feature-title { display: block; margin-top: 2px; font-size: 14px; font-weight: 700; }
+.nav-feature:hover { border-color: var(--color-primary); }
+
+/* ---- Tabbed mega menu (Program) ---------------------------------------- */
+.nav-panel--mega-tabbed .nav-panel-inner {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  column-gap: 24px;
+}
+.nav-panel--mega-tabbed .nav-panel-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border-subtle);
+  background: var(--color-framing);
+  color: var(--color-ink);
+  font-size: 20px;
+  line-height: 1;
+  display: none;
+}
+.nav-panel-close:hover { border-color: var(--color-primary); color: var(--color-primary); }
+
+.nav-panel-head { grid-column: 1 / -1; }
+.nav-tabbar { display: flex; flex-direction: column; gap: 4px; border-right: 1px solid var(--color-border-subtle); padding-right: 16px; }
+.nav-tab {
+  text-align: left;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--color-ink);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.nav-tab:hover { background: var(--color-surface-light); }
+.nav-tab.is-selected { background: var(--color-primary-btn); color: var(--color-on-primary); }
+.nav-tab.has-active:not(.is-selected) { color: var(--color-primary); }
+.nav-tabpanel[hidden] { display: none; }
+.nav-tabpanel .nav-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; }
+
+/* ---- Mobile drawer ------------------------------------------------------ */
+.nav-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: #09051366;
+  backdrop-filter: blur(2px);
+  animation: nav-fade .2s ease;
+}
+.nav-scrim[hidden] { display: none; }
+@keyframes nav-fade { from { opacity: 0; } to { opacity: 1; } }
+
+.nav-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 90;
+  width: min(420px, 92vw);
+  display: flex;
+  flex-direction: column;
+  background: var(--color-framing);
+  border-left: 1px solid var(--color-border-subtle);
+  box-shadow: -24px 0 60px #09051333;
+  transform: translateX(100%);
+  visibility: hidden;
+  transition: transform .32s cubic-bezier(.22, 1, .36, 1), visibility .32s;
+  overflow: hidden;
+}
+.nav-drawer.is-open { transform: translateX(0); visibility: visible; }
+@media (prefers-reduced-motion: reduce) {
+  .nav-drawer { transition: none; }
+}
+
+.nav-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--color-border-subtle);
+  flex-shrink: 0;
+}
+.nav-drawer-title { font-weight: 800; letter-spacing: .04em; text-transform: uppercase; font-size: 12px; color: var(--color-muted-candidate); }
+.nav-drawer-close {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border-subtle);
+  background: var(--color-framing);
+  font-size: 22px;
+  line-height: 1;
+  color: var(--color-ink);
+}
+.nav-drawer-body { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 10px 12px 28px; }
+
+.drawer-list, .drawer-links, .drawer-subgroup ul { margin: 0; padding: 0; list-style: none; }
+.drawer-link,
+.drawer-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  color: var(--color-ink);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+.drawer-link.is-active,
+.drawer-trigger.is-active,
+.drawer-trigger[aria-expanded="true"] { color: var(--color-primary); background: var(--color-surface-light); }
+.drawer-group.is-open .nav-chevron { transform: rotate(225deg) translateY(-1px); }
+.drawer-panel { padding: 4px 0 10px; }
+.drawer-panel[hidden] { display: none; }
+.drawer-hub {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 6px 6px 10px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--color-primary-btn);
+  color: var(--color-on-primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+.drawer-subgroup { border-top: 1px solid var(--color-border-subtle); }
+.drawer-subgroup summary {
+  padding: 12px 14px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--color-muted-candidate);
+  cursor: pointer;
+  list-style: none;
+}
+.drawer-subgroup summary::-webkit-details-marker { display: none; }
+.drawer-subgroup[open] > summary { color: var(--color-primary); }
+.drawer-subgroup ul { padding-bottom: 8px; }
+.drawer-subgroup a,
+.drawer-links a {
+  display: block;
+  padding: 10px 14px 10px 24px;
+  border-radius: 10px;
+  font-size: 14.5px;
+}
+.drawer-links a small { display: block; font-size: 12px; color: var(--color-muted-candidate); }
+.drawer-subgroup a:hover,
+.drawer-links a:hover { background: var(--color-surface-light); }
+.drawer-subgroup a[aria-current="page"],
+.drawer-links a[aria-current="page"] { color: var(--color-primary); font-weight: 700; }
+.drawer-section-link {
+  display: block;
+  margin: 10px 6px 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px dashed var(--color-border-subtle);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+/* Drawer + panels are mobile/desktop exclusive */
+@media (min-width: 961px) {
+  .nav-drawer, .nav-scrim { display: none !important; }
+}
+@media (max-width: 1279px) and (min-width: 961px) {
+  .nav-link { font-size: 12.5px; padding: 10px 6px; }
+  .nav-chevron { width: 7px; height: 7px; }
+}
+
+@media (max-width: 960px) {
+  .nav-panel { display: none !important; }
+  .nav-list { display: none; }
+  .nav-toggle { display: inline-flex; }
+}
