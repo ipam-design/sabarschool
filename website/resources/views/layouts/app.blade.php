@@ -15,6 +15,7 @@
   </script>
   <link rel="stylesheet" href="{{ asset('css/theme.css') }}">
   <link rel="stylesheet" href="{{ asset('css/app.css') }}">
+  <link rel="stylesheet" href="{{ asset('css/nav.css') }}">
   @stack('styles')
   <script src="{{ asset('app.js') }}" defer></script>
 </head>
@@ -22,6 +23,7 @@
 <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
 <main class="page-frame @yield('page-class')">
   <x-site-header />
+  <x-site-nav-drawer />
   <div id="main-content" tabindex="-1">
     @hasSection('hero')
       <section class="hero" data-spec-id="section-01">
