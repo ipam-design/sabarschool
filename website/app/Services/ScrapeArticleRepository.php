@@ -139,6 +139,10 @@ class ScrapeArticleRepository
         $wordCount = str_word_count(strip_tags($body));
         $readingMinutes = max(1, (int) ceil($wordCount / 200));
 
+        $body = $this->normalizeMarkdownImages($body);
+        $image = $this->normalizeImageUrl((string) ($meta['image'] ?? ''));
+        $imageAlt = trim((string) ($meta['image_alt'] ?? $headline));
+
         return [
             'slug' => pathinfo($filePath, PATHINFO_FILENAME),
             'path' => $path,
@@ -149,10 +153,49 @@ class ScrapeArticleRepository
             'status' => (string) ($meta['status'] ?? ''),
             'rewritten' => (string) ($meta['rewritten'] ?? ''),
             'source_url' => $sourceUrl,
+            'image' => $image !== '' ? $image : null,
+            'image_alt' => $imageAlt,
             'excerpt' => $this->extractExcerpt($body),
             'reading_minutes' => $readingMinutes,
             'html' => $this->markdown->convert($body)->getContent(),
         ];
+    }
+
+    private function normalizeMarkdownImages(string $markdown): string
+    {
+        return preg_replace_callback(
+            '/!\[([^\]]*)\]\(([^)\s]+)\)/',
+            fn (array $m) => '![' . $m[1] . '](' . $this->normalizeImageUrl($m[2]) . ')',
+            $markdown
+        ) ?? $markdown;
+    }
+
+    private function normalizeImageUrl(string $url): string
+    {
+        $url = trim($url);
+        if ($url === '') {
+            return '';
+        }
+
+        $driveId = null;
+        if (preg_match('~^https?://drive\.google\.com/file/d/([A-Za-z0-9_-]+)~', $url, $m)) {
+            $driveId = $m[1];
+        } elseif (preg_match('~^https?://drive\.google\.com/(?:open|uc|thumbnail)\?(?:[^#]*&)?id=([A-Za-z0-9_-]+)~', $url, $m)) {
+            $driveId = $m[1];
+        } elseif (preg_match('~^https?://lh3\.googleusercontent\.com/d/([A-Za-z0-9_-]+)~', $url, $m)) {
+            $driveId = $m[1];
+        }
+
+        if ($driveId !== null) {
+            $localRelative = 'assets/drive/' . $driveId . '.jpg';
+            if (is_file(public_path($localRelative))) {
+                return '/' . $localRelative;
+            }
+
+            return 'https://lh3.googleusercontent.com/d/' . $driveId . '=w1200';
+        }
+
+        return $url;
     }
 
     private function extractExcerpt(string $markdownBody): string
@@ -161,7 +204,7 @@ class ScrapeArticleRepository
 
         foreach ($lines as $block) {
             $trimmed = trim($block);
-            if ($trimmed === '' || str_starts_with($trimmed, '#') || str_starts_with($trimmed, '|') || str_starts_with($trimmed, '>')) {
+            if ($trimmed === '' || str_starts_with($trimmed, '#') || str_starts_with($trimmed, '|') || str_starts_with($trimmed, '>') || str_starts_with($trimmed, '![')) {
                 continue;
             }
             // Skip standalone CTA link blocks like "[Jadwalkan Kunjungan](/spmb/kunjungan)"

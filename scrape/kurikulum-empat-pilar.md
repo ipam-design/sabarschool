@@ -5,6 +5,8 @@ type: "Kurikulum"
 status: "needs_human_rewrite"
 rewritten: "2026-12-03"
 rewriter: "muse-spark-1.3"
+image: "https://lh3.googleusercontent.com/d/1WQSdsEfuJGKLJ7ZXNU_it53NLSYQxadl=w1200"
+image_alt: "Pagelaran Karya dan penerapan Empat Pilar Kurikulum SABar"
 ---
 # Empat Pilar: Akhlak, Logika, Leadership, dan Bisnis
 
@@ -15,6 +17,8 @@ Bila Ayah Bunda ingin tahu apa sesungguhnya yang hendak SABar tumbuhkan pada ana
 [Jadwalkan Kunjungan](/spmb/kunjungan)
 
 ## Empat tiang yang berdiri bersama
+
+![Dokumentasi Pagelaran Karya sebagai wujud penerapan Empat Pilar SABar](https://lh3.googleusercontent.com/d/1-aDXnSUMdQojosTmN0PN2kfMUfkCqKJT=w1200)
 
 Saung bisa tegak karena tiang-tiangnya menopang atap. Kalau satu tiang dicabut, bentuknya langsung miring. Perumpamaan itulah yang dipakai sekolah alam untuk memaparkan kerangka belajarnya: akhlak, logika, leadership, dan bisnis adalah empat penopang yang bekerja serentak menopang tumbuh kembang anak.
 

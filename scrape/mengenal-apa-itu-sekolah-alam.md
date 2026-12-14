@@ -5,6 +5,8 @@ type: "mengenal"
 status: "needs_human_rewrite"
 rewritten: "2026-12-03"
 rewriter: "muse-spark-1.3"
+image: "https://lh3.googleusercontent.com/d/1aVbKIOH-q1QYcz40sW0-mqbZkpIP4DQl=w1200"
+image_alt: "Suasana belajar bersama alam di Sekolah Alam Baturraden"
 ---
 # Konsep Sekolah Alam: Empat Peran Alam dalam Proses Belajar
 
@@ -15,6 +17,8 @@ Yang benar-benar membedakan adalah besarnya keterlibatan alam dalam proses belaj
 [Baca: Mengapa Sekolah Alam?](/mengenal/mengapa-sekolah-alam) · [Lihat Cara Belajar](/cara-belajar)
 
 ## Ruang: kelas yang sejak awal berada di alam
+
+![Kegiatan siswa belajar langsung di lingkungan Sekolah Alam Baturraden](https://lh3.googleusercontent.com/d/13z45rb2mU9uODhhSnO4p8AaEmWQc2hlv=w1200)
 
 Kampus TK dan SD Alam Baturraden berdiri di kaki Gunung Slamet. Anak belajar di saung-saung terbuka, dikelilingi kebun, taman sensori, masjid, dan dapur. Karena itu tidak ada momen "keluar kelas" — sejak awal mereka memang sudah berada di dalam alam.
 

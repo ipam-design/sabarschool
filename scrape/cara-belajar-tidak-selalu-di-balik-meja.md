@@ -5,6 +5,8 @@ type: "cara-belajar"
 status: "needs_human_rewrite"
 rewritten: "2026-12-03"
 rewriter: "muse-spark-1.3"
+image: "https://lh3.googleusercontent.com/d/19kOKvmDONLK6o0ePYOTD7xyonCthW-Cv=w1200"
+image_alt: "Kegiatan belajar di alam terbuka dan outbound siswa SABar"
 ---
 # Belajar Bisa Terjadi di Mana Saja
 
@@ -15,6 +17,8 @@ Saung beratap, petak tanam, pinggir sungai, hingga lorong pasar bisa berubah men
 [Lihat Alur Sehari](/cara-belajar/sehari-bersama-sobat-sabar)
 
 ## Ketika Kelas Tidak Punya Dinding
+
+![Siswa mengikuti kegiatan belajar di ruang terbuka dan outbound SABar](https://lh3.googleusercontent.com/d/1repEfl8L90Fg6RTj2j59Ri_BfcjZi7q4=w1200)
 
 Bayangkan pagi di Baturraden. Udara dingin masih terasa, sisa kabut menitipkan embun pada rumput. Rombongan anak melangkah ke arah saung, sepatu bot tergantung di tangan. Sesampainya di sana mereka membentuk lingkaran, berdoa bersama, kemudian saling bertukar kabar hari itu. Selepas itu, sebagian menuju raised bed untuk memeriksa benih yang ditanam pekan lalu, sebagian lain menyiapkan alat untuk percobaan di halaman. Bel tidak pernah berbunyi, dan tidak ada deretan meja yang semuanya menghadap papan tulis.
 

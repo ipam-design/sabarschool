@@ -30,6 +30,12 @@
           <h1>{{ $article['headline'] }}</h1>
         </header>
 
+        @if (! empty($article['image']))
+          <figure class="wp-featured-image">
+            <img src="{{ $article['image'] }}" alt="{{ $article['image_alt'] }}" loading="eager">
+          </figure>
+        @endif
+
         <div class="wp-prose">
           {!! $article['html'] !!}
         </div>
