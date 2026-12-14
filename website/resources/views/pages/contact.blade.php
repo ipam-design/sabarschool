@@ -61,7 +61,7 @@
             <dd><a href="/spmb/biaya">Rincian Biaya Pendidikan</a> · <a href="/spmb/faq">FAQ Pendaftaran</a></dd>
           </div>
         </dl>
-        <img class="contact-illustration" src="{{ asset('assets/contact/contact-cartoon-temporary.png') }}" width="850" height="402" alt="Ilustrasi sementara bertema komunikasi: ponsel, percakapan, dan simbol panggilan">
+        <img class="contact-illustration" src="{{ asset('assets/drive/1I-omZtnX3sXyVqMNyS3VzlsEY1K1qDeu.jpg') }}" width="2400" height="1344" alt="Suasana kegiatan belajar di Sekolah Alam Baturraden">
       </div>
     </div>
   </section>

@@ -11,7 +11,7 @@
   <div class="curriculum-content">
     <section class="curriculum-intro" aria-labelledby="curriculum-title">
       <div class="curriculum-intro-image">
-        <img src="{{ asset('assets/curriculum/curriculum-intro-temporary.jpg') }}" alt="Suasana belajar bersama alam di Sekolah Alam Baturraden" width="960" height="640">
+        <img src="{{ asset('assets/drive/1WQSdsEfuJGKLJ7ZXNU_it53NLSYQxadl.jpg') }}" alt="Suasana belajar bersama alam di Sekolah Alam Baturraden" width="2400" height="1344">
       </div>
       <div class="curriculum-intro-copy">
         <p class="curriculum-eyebrow">KURIKULUM KAMI</p>
@@ -25,19 +25,19 @@
       <p class="curriculum-section-subtitle">Tiga jenjang utama yang saling terhubung dalam satu pendekatan belajar</p>
       <div class="curriculum-cards">
         <article class="curriculum-card">
-          <img src="{{ asset('assets/curriculum/curriculum-kindergarten-temporary.jpg') }}" alt="Kegiatan belajar anak usia dini di TK Alam Baturraden" width="960" height="640" loading="lazy">
+          <img src="{{ asset('assets/drive/1M8YKaswz2msbn7Onl_5RkJ6jYF1vzUFl.jpg') }}" alt="Kegiatan belajar anak usia dini di TK Alam Baturraden" width="2400" height="1344" loading="lazy">
           <h3>TK ALAM BATURRADEN</h3>
           <p>Play Group &amp; TK berbasis pengalaman nyata, taman sensori, serta pengenalan adab dan fitrah anak.</p>
           <a class="curriculum-action" href="/unit/tk">Pelajari Unit TK <span aria-hidden="true">›</span></a>
         </article>
         <article class="curriculum-card">
-          <img src="{{ asset('assets/curriculum/curriculum-elementary-temporary.jpg') }}" alt="Kegiatan belajar siswa di SD Alam Baturraden" width="960" height="640" loading="lazy">
+          <img src="{{ asset('assets/drive/1RQcAnv6LqPkZdJVqZTtJMHyb63pGE5_O.jpg') }}" alt="Kegiatan belajar siswa di SD Alam Baturraden" width="2400" height="1344" loading="lazy">
           <h3>SD ALAM BATURRADEN</h3>
           <p>Sekolah dasar formal (NPSN 69888674) dengan proyek tematik, literasi Al-Qur'an, dan empat pilar kurikulum.</p>
           <a class="curriculum-action" href="/unit/sd">Pelajari Unit SD <span aria-hidden="true">›</span></a>
         </article>
         <article class="curriculum-card">
-          <img src="{{ asset('assets/curriculum/curriculum-kemandirian-temporary.jpg') }}" alt="Kegiatan proyek dan kemandirian siswa Sekolah Menengah SABar" width="960" height="640" loading="lazy">
+          <img src="{{ asset('assets/drive/1aVbKIOH-q1QYcz40sW0-mqbZkpIP4DQl.jpg') }}" alt="Kegiatan proyek dan kemandirian siswa Sekolah Menengah SABar" width="2400" height="1344" loading="lazy">
           <h3>SM &amp; KEMANDIRIAN</h3>
           <p>Pendidikan setara SMP/SMA di bawah PKBM Alam Purwokerto yang menekankan proyek nyata dan kemandirian.</p>
           <a class="curriculum-action" href="/unit/sm">Pelajari Unit SM <span aria-hidden="true">›</span></a>

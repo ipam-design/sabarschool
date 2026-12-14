@@ -13,7 +13,7 @@ class ContactPageTest extends TestCase
             ->assertSee('HUBUNGI KAMI')
             ->assertSee('KIRIM PESAN')
             ->assertSee('INFORMASI KONTAK')
-            ->assertSee('assets/contact/contact-cartoon-temporary.png')
+            ->assertSee('assets/drive/1I-omZtnX3sXyVqMNyS3VzlsEY1K1qDeu.jpg')
             ->assertSee('pengiriman pesan belum tersedia')
             ->assertSee('disabled');
     }
