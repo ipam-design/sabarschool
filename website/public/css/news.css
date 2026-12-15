@@ -1,5 +1,5 @@
 /* News content layout; header & footer are unified in app.css. */
-.news-content { padding: 40px 56px 68px; font: 14px/1.55 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; }
+.news-content { padding: 36px 44px 64px; font: 14px/1.55 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; }
 .news-content h1, .news-content h2, .news-content h3 { font-family: Georgia, 'Times New Roman', serif; }
 .news-heading { border-bottom: 2px solid var(--color-primary); padding-bottom: 16px; margin-bottom: 36px; }
 .news-heading h1 { font-size: clamp(28px, 3.2vw, 40px); line-height: 1.15; }
