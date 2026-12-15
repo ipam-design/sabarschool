@@ -17,6 +17,28 @@
       <span>Formulir Pendaftaran</span>
     </nav>
 
+    <div class="ppdb-stepper" aria-label="Tahapan pendaftaran PPDB">
+      <p class="ppdb-stepper-label">Langkah 2 dari 4</p>
+      <div class="ppdb-stepper-track">
+        <div class="ppdb-step-item is-done">
+          <span class="ppdb-step-bar"></span>
+          <span>Pilih jenjang</span>
+        </div>
+        <div class="ppdb-step-item is-current">
+          <span class="ppdb-step-bar"></span>
+          <span>Isi formulir</span>
+        </div>
+        <div class="ppdb-step-item">
+          <span class="ppdb-step-bar"></span>
+          <span>Kirim data</span>
+        </div>
+        <div class="ppdb-step-item">
+          <span class="ppdb-step-bar"></span>
+          <span>Pantau status</span>
+        </div>
+      </div>
+    </div>
+
     <div class="ppdb-section-header">
       <div>
         <h1>Formulir Pendaftaran Online PPDB</h1>

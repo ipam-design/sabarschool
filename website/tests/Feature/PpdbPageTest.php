@@ -57,6 +57,10 @@ class PpdbPageTest extends TestCase
         $this->get('/ppdb/status?code=' . $registration->registration_code)
             ->assertOk()
             ->assertSee('Alya Putri')
+            ->assertSee('Langkah 4 dari 4')
+            ->assertSee('Sedang diperiksa sekolah')
+            ->assertSee('Ubah data atau dokumen')
+            ->assertSee('Tanya sekolah')
             ->assertSee($registration->registration_code);
     }
 
