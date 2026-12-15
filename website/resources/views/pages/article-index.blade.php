@@ -45,11 +45,9 @@
     <div class="wp-archive-grid">
       @forelse ($articles as $article)
         <article class="wp-card">
-          @if (! empty($article['image']))
-            <a class="wp-card-thumb" href="{{ $article['url'] }}">
-              <img src="{{ $article['image'] }}" alt="{{ $article['image_alt'] }}" loading="lazy">
-            </a>
-          @endif
+          <a class="wp-card-thumb" href="{{ $article['url'] }}">
+            <img src="{{ $article['thumbnail'] }}" alt="{{ $article['image_alt'] }}" loading="lazy">
+          </a>
           <div class="wp-card-meta">
             <a class="wp-badge" href="{{ route('articles.index', ['type' => $article['type']]) }}">{{ $article['type'] }}</a>
             <span>{{ $article['reading_minutes'] }} mnt baca</span>

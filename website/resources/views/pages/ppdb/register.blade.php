@@ -24,92 +24,113 @@
       </div>
     </div>
 
-    <div class="ppdb-form-card">
-      <form action="{{ route('ppdb.store') }}" method="post">
-        @csrf
-        <div class="ppdb-form-grid">
-          <div class="ppdb-field is-full">
-            <label for="jenjang">Jenjang Pendidikan yang Dituju *</label>
-            <select id="jenjang" name="jenjang" required>
-              @foreach ($units as $key => $unit)
-                <option value="{{ $key }}" @selected(old('jenjang', $selectedJenjang) === $key)>
-                  {{ $unit['title'] }} ({{ $unit['subtitle'] }})
-                </option>
-              @endforeach
-            </select>
-            @error('jenjang') <span class="ppdb-error">{{ $message }}</span> @enderror
+    <div class="ppdb-register-layout">
+      <div class="ppdb-form-card">
+        <form action="{{ route('ppdb.store') }}" method="post">
+          @csrf
+          <div class="ppdb-form-grid">
+            <div class="ppdb-field is-full">
+              <label for="jenjang">Jenjang Pendidikan yang Dituju *</label>
+              <select id="jenjang" name="jenjang" required>
+                @foreach ($units as $key => $unit)
+                  <option value="{{ $key }}" @selected(old('jenjang', $selectedJenjang) === $key)>
+                    {{ $unit['title'] }} ({{ $unit['subtitle'] }})
+                  </option>
+                @endforeach
+              </select>
+              @error('jenjang') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
+
+            <div class="ppdb-field">
+              <label for="student_name">Nama Lengkap Calon Siswa *</label>
+              <input id="student_name" name="student_name" type="text" value="{{ old('student_name') }}" placeholder="Sesuai Akta Kelahiran" required>
+              @error('student_name') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
+
+            <div class="ppdb-field">
+              <label for="birth_date">Tanggal Lahir *</label>
+              <input id="birth_date" name="birth_date" type="date" value="{{ old('birth_date') }}" required>
+              @error('birth_date') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
+
+            <div class="ppdb-field">
+              <label for="gender">Jenis Kelamin *</label>
+              <select id="gender" name="gender" required>
+                <option value="">-- Pilih --</option>
+                <option value="L" @selected(old('gender') === 'L')>Laki-laki</option>
+                <option value="P" @selected(old('gender') === 'P')>Perempuan</option>
+              </select>
+              @error('gender') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
+
+            <div class="ppdb-field">
+              <label for="previous_school">Asal Sekolah / PAUD (Opsional)</label>
+              <input id="previous_school" name="previous_school" type="text" value="{{ old('previous_school') }}" placeholder="Nama TK / SD sebelumnya jika ada">
+              @error('previous_school') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
+
+            <div class="ppdb-field">
+              <label for="parent_name">Nama Orang Tua / Wali *</label>
+              <input id="parent_name" name="parent_name" type="text" value="{{ old('parent_name') }}" placeholder="Nama lengkap Ayah / Bunda / Wali" required>
+              @error('parent_name') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
+
+            <div class="ppdb-field">
+              <label for="parent_phone">Nomor WhatsApp / Telepon Aktif *</label>
+              <input id="parent_phone" name="parent_phone" type="tel" value="{{ old('parent_phone') }}" placeholder="08xxxxxxxxxx" required>
+              @error('parent_phone') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
+
+            <div class="ppdb-field">
+              <label for="parent_email">Email Orang Tua (Opsional)</label>
+              <input id="parent_email" name="parent_email" type="email" value="{{ old('parent_email') }}" placeholder="email@contoh.com">
+              @error('parent_email') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
+
+            <div class="ppdb-field">
+              <label for="visit_date">Rencana Tanggal Kunjungan / Observasi (Opsional)</label>
+              <input id="visit_date" name="visit_date" type="date" value="{{ old('visit_date') }}">
+              @error('visit_date') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
+
+            <div class="ppdb-field is-full">
+              <label for="address">Alamat Domisili Lengkap *</label>
+              <textarea id="address" name="address" placeholder="Jalan, RT/RW, Desa/Kelurahan, Kecamatan, Kabupaten" required>{{ old('address') }}</textarea>
+              @error('address') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
+
+            <div class="ppdb-field is-full">
+              <label for="notes">Catatan Tambahan / Kebutuhan Khusus Anak (Opsional)</label>
+              <textarea id="notes" name="notes" placeholder="Informasi minat anak, riwayat kesehatan, atau pertanyaan untuk tim fasilitator">{{ old('notes') }}</textarea>
+              @error('notes') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
           </div>
 
-          <div class="ppdb-field">
-            <label for="student_name">Nama Lengkap Calon Siswa *</label>
-            <input id="student_name" name="student_name" type="text" value="{{ old('student_name') }}" placeholder="Sesuai Akta Kelahiran" required>
-            @error('student_name') <span class="ppdb-error">{{ $message }}</span> @enderror
+          <div class="ppdb-unit-actions" style="margin-top: 24px;">
+            <button class="pill" type="submit">Kirim Pendaftaran PPDB <span>›</span></button>
+            <a class="pill-secondary" href="{{ route('ppdb.index') }}">Kembali ke Portal PPDB</a>
           </div>
+        </form>
+      </div>
 
-          <div class="ppdb-field">
-            <label for="birth_date">Tanggal Lahir *</label>
-            <input id="birth_date" name="birth_date" type="date" value="{{ old('birth_date') }}" required>
-            @error('birth_date') <span class="ppdb-error">{{ $message }}</span> @enderror
-          </div>
-
-          <div class="ppdb-field">
-            <label for="gender">Jenis Kelamin *</label>
-            <select id="gender" name="gender" required>
-              <option value="">-- Pilih --</option>
-              <option value="L" @selected(old('gender') === 'L')>Laki-laki</option>
-              <option value="P" @selected(old('gender') === 'P')>Perempuan</option>
-            </select>
-            @error('gender') <span class="ppdb-error">{{ $message }}</span> @enderror
-          </div>
-
-          <div class="ppdb-field">
-            <label for="previous_school">Asal Sekolah / PAUD (Opsional)</label>
-            <input id="previous_school" name="previous_school" type="text" value="{{ old('previous_school') }}" placeholder="Nama TK / SD sebelumnya jika ada">
-            @error('previous_school') <span class="ppdb-error">{{ $message }}</span> @enderror
-          </div>
-
-          <div class="ppdb-field">
-            <label for="parent_name">Nama Orang Tua / Wali *</label>
-            <input id="parent_name" name="parent_name" type="text" value="{{ old('parent_name') }}" placeholder="Nama lengkap Ayah / Bunda / Wali" required>
-            @error('parent_name') <span class="ppdb-error">{{ $message }}</span> @enderror
-          </div>
-
-          <div class="ppdb-field">
-            <label for="parent_phone">Nomor WhatsApp / Telepon Aktif *</label>
-            <input id="parent_phone" name="parent_phone" type="tel" value="{{ old('parent_phone') }}" placeholder="08xxxxxxxxxx" required>
-            @error('parent_phone') <span class="ppdb-error">{{ $message }}</span> @enderror
-          </div>
-
-          <div class="ppdb-field">
-            <label for="parent_email">Email Orang Tua (Opsional)</label>
-            <input id="parent_email" name="parent_email" type="email" value="{{ old('parent_email') }}" placeholder="email@contoh.com">
-            @error('parent_email') <span class="ppdb-error">{{ $message }}</span> @enderror
-          </div>
-
-          <div class="ppdb-field">
-            <label for="visit_date">Rencana Tanggal Kunjungan / Observasi (Opsional)</label>
-            <input id="visit_date" name="visit_date" type="date" value="{{ old('visit_date') }}">
-            @error('visit_date') <span class="ppdb-error">{{ $message }}</span> @enderror
-          </div>
-
-          <div class="ppdb-field is-full">
-            <label for="address">Alamat Domisili Lengkap *</label>
-            <textarea id="address" name="address" placeholder="Jalan, RT/RW, Desa/Kelurahan, Kecamatan, Kabupaten" required>{{ old('address') }}</textarea>
-            @error('address') <span class="ppdb-error">{{ $message }}</span> @enderror
-          </div>
-
-          <div class="ppdb-field is-full">
-            <label for="notes">Catatan Tambahan / Kebutuhan Khusus Anak (Opsional)</label>
-            <textarea id="notes" name="notes" placeholder="Informasi minat anak, riwayat kesehatan, atau pertanyaan untuk tim fasilitator">{{ old('notes') }}</textarea>
-            @error('notes') <span class="ppdb-error">{{ $message }}</span> @enderror
+      <aside class="ppdb-register-aside" aria-label="Panduan pendaftaran PPDB">
+        <div class="ppdb-aside-card">
+          <img class="ppdb-aside-photo" src="{{ asset('assets/drive/19kOKvmDONLK6o0ePYOTD7xyonCthW-Cv.jpg') }}" alt="Kegiatan belajar dan observasi siswa SABar" width="2400" height="1344" loading="lazy">
+          <h2>Dokumen yang Disiapkan</h2>
+          <ul class="ppdb-aside-list">
+            <li>Fotokopi Akta Kelahiran (3 lembar)</li>
+            <li>Fotokopi Kartu Keluarga (3 lembar)</li>
+            <li>Pasfoto terbaru 3x4 (4 lembar)</li>
+            <li>Fotokopi KTP Orang Tua / Wali</li>
+          </ul>
+          <p class="ppdb-aside-note">Dokumen fisik diserahkan saat jadwal kunjungan &amp; observasi di kampus.</p>
+          <div class="ppdb-aside-links">
+            <a href="/spmb/biaya">Rincian Biaya Pendidikan ›</a>
+            <a href="/spmb/faq">Tanya Jawab PPDB ›</a>
+            <a href="{{ route('ppdb.status') }}">Sudah daftar? Cek Status ›</a>
           </div>
         </div>
-
-        <div class="ppdb-unit-actions" style="margin-top: 24px;">
-          <button class="pill" type="submit">Kirim Pendaftaran PPDB <span>›</span></button>
-          <a class="pill-secondary" href="{{ route('ppdb.index') }}">Kembali ke Portal PPDB</a>
-        </div>
-      </form>
+      </aside>
     </div>
   </div>
 @endsection

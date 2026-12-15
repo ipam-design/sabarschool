@@ -253,6 +253,9 @@ return [
                 [
                     'title' => 'SPMB',
                     'links' => [
+                        ['label' => 'Portal PPDB 2026/2027', 'route' => ['ppdb.index']],
+                        ['label' => 'Daftar Online PPDB', 'route' => ['ppdb.create']],
+                        ['label' => 'Cek Status PPDB', 'route' => ['ppdb.status']],
                         ['label' => 'Biaya Sekolah', 'path' => '/spmb/biaya'],
                         ['label' => 'Tanya Jawab', 'path' => '/spmb/faq'],
                         ['label' => 'Murid Pindahan', 'path' => '/spmb/murid-pindahan'],

@@ -14,11 +14,14 @@
         <span class="ppdb-status-pill"><span class="ppdb-status-dot" aria-hidden="true"></span> PMB 2026/2027 · Dibuka (1 Nov 2026 – 28 Feb 2027)</span>
         <h1 id="ppdb-title">Penerimaan Murid Baru (PPDB) SABar</h1>
         <p>Portal pendaftaran terpadu untuk Play Group &amp; TK Alam, SD Alam Baturraden, Sekolah Menengah &amp; Kemandirian (PKBM), serta Layanan Pendidikan Inklusi (SaNGaT).</p>
+        <div class="ppdb-hero-actions">
+          <a class="pill" href="{{ route('ppdb.create', $selectedJenjang !== '' ? ['jenjang' => $selectedJenjang] : []) }}">Daftar Online Sekarang <span>›</span></a>
+          <a class="pill-secondary" href="/spmb/biaya">Informasi Biaya</a>
+          <a class="pill-secondary" href="{{ route('ppdb.status') }}">Cek Status</a>
+        </div>
       </div>
-      <div class="ppdb-hero-actions">
-        <a class="pill" href="{{ route('ppdb.create', $selectedJenjang !== '' ? ['jenjang' => $selectedJenjang] : []) }}">Daftar Online Sekarang <span>›</span></a>
-        <a class="pill-secondary" href="/spmb/biaya">Informasi Biaya</a>
-        <a class="pill-secondary" href="{{ route('ppdb.status') }}">Cek Status</a>
+      <div class="ppdb-hero-media">
+        <img src="{{ asset('assets/drive/1WQSdsEfuJGKLJ7ZXNU_it53NLSYQxadl.jpg') }}" alt="Kegiatan belajar dan pagelaran karya siswa Sekolah Alam Baturraden" width="2400" height="1344">
       </div>
     </section>
 
@@ -34,6 +37,9 @@
       <div class="ppdb-units-grid">
         @foreach ($units as $key => $unit)
           <article @class(['ppdb-unit-card', 'is-selected' => $selectedJenjang === $key])>
+            <div class="ppdb-unit-thumb">
+              <img src="{{ asset($unit['image']) }}" alt="{{ $unit['title'] }}" width="2400" height="1344" loading="lazy">
+            </div>
             <div class="ppdb-unit-top">
               <span class="ppdb-unit-badge">{{ $unit['badge'] }}</span>
               <div>

@@ -17,6 +17,7 @@ class PpdbController extends Controller
             'subtitle' => 'Usia 3,5 – 6 tahun · Mercury & Venus Class',
             'summary' => 'Pengenalan adab, taman sensori, motorik, dan fitrah belajar lewat bermain bersama alam.',
             'docs' => 'Akta Kelahiran (3 lbr), KK (3 lbr), Pasfoto 3x4 (4 lbr), KTP Orang Tua',
+            'image' => 'assets/drive/1M8YKaswz2msbn7Onl_5RkJ6jYF1vzUFl.jpg',
             'detail_url' => '/unit/tk',
         ],
         'sd' => [
@@ -25,6 +26,7 @@ class PpdbController extends Controller
             'subtitle' => 'Kelas 1 – 6 · Formal (NPSN 69888674)',
             'summary' => 'Pembelajaran berbasis proyek, literasi Al-Qur\'an, dan Empat Pilar Kurikulum SABar.',
             'docs' => 'Usia min. 6 thn (Juli), Akta (3 lbr), KK (3 lbr), Pasfoto 3x4 (4 lbr), KTP Ortu',
+            'image' => 'assets/drive/1RQcAnv6LqPkZdJVqZTtJMHyb63pGE5_O.jpg',
             'detail_url' => '/unit/sd',
         ],
         'sm' => [
@@ -33,6 +35,7 @@ class PpdbController extends Controller
             'subtitle' => 'Setara SMP / SMA · PKBM Alam Purwokerto',
             'summary' => 'Penguatan kepemimpinan, proyek kewirausahaan, magang, dan kemandirian remaja.',
             'docs' => 'Ijazah/Rapor terakhir, Akta (3 lbr), KK (3 lbr), Pasfoto 3x4 (4 lbr), KTP Ortu',
+            'image' => 'assets/drive/1aVbKIOH-q1QYcz40sW0-mqbZkpIP4DQl.jpg',
             'detail_url' => '/unit/sm',
         ],
         'inklusi' => [
@@ -41,6 +44,7 @@ class PpdbController extends Controller
             'subtitle' => 'Pendampingan Khusus · Observasi Terpadu',
             'summary' => 'Pendampingan individual bersama fasilitator dan tim inklusi sesuai kebutuhan anak.',
             'docs' => 'Dokumen administrasi umum & hasil asesmen pendukung (jika ada)',
+            'image' => 'assets/drive/1I-omZtnX3sXyVqMNyS3VzlsEY1K1qDeu.jpg',
             'detail_url' => '/inklusi',
         ],
     ];
