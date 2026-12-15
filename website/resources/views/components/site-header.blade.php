@@ -140,7 +140,13 @@
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
       </span>
     </button>
-    <a class="header-cta" href="{{ url('/spmb/kunjungan') }}">Kunjungan</a>
+    @if (request()->routeIs('ppdb.*'))
+      <a class="header-cta" href="{{ route('ppdb.status') }}">Akun saya</a>
+      <a class="header-cta-primary" href="{{ route('ppdb.index') }}">Portal PPDB</a>
+    @else
+      <a class="header-cta" href="{{ route('ppdb.status') }}">Masuk</a>
+      <a class="header-cta-primary" href="{{ route('ppdb.create') }}">Daftar Sekarang</a>
+    @endif
     <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Buka menu navigasi" data-drawer-open>
       <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
       <span class="nav-toggle-label">Menu</span>

@@ -16,6 +16,7 @@ class PpdbPageTest extends TestCase
             ->assertOk()
             ->assertSee('PMB 2026/2027')
             ->assertSee('Daftar PMB 2026/2027')
+            ->assertSee('Daftar Sekarang')
             ->assertSee('/ppdb?jenjang=tk')
             ->assertSee('/ppdb?jenjang=sd')
             ->assertSee('/ppdb?jenjang=sm');
