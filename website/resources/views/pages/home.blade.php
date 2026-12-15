@@ -1,39 +1,67 @@
 @extends('layouts.app')
 
 @section('hero')
-  <div class="hero-grid">
-    <div class="hero-heading" id="top">
-      <p class="hero-eyebrow">Sekolah Alam Baturraden (SABar)</p>
-      <h1>Tumbuh Bersama Alam, Berakhlak &amp; Mandiri<sup>◦</sup></h1>
-      <p class="tagline">Biarkan anak menjadi sutradara sekaligus pelaku dalam proses belajarnya</p>
+  <div class="hero-grid hero-pmb-grid">
+    <div class="hero-heading hero-pmb-copy" id="top">
+      <p class="hero-eyebrow">Sekolah Alam Baturraden</p>
+      <h1>Sekolah Alam<br>Baturraden<sup>◦</sup></h1>
+      <p class="hero-subhead">TK, SD dan Sekolah Kemandirian</p>
+      <p class="hero-copy">SABAR School adalah sekolah berwawasan islami yang menginspirasi sistem pendidikan berkualitas melalui pengalaman langsung bersama alam.</p>
       <div class="hero-cta-group">
-        <a class="pill" href="{{ route('articles.index') }}" data-spec-id="get-started-action-02">Jelajahi Artikel <span>›</span></a>
-        <a class="pill-secondary" href="{{ route('spmb.kunjungan') }}">Jadwalkan Kunjungan</a>
+        <a class="pill" href="{{ route('ppdb.create') }}" data-spec-id="get-started-action-02">Daftar PMB 2026/2027 <span>›</span></a>
+        <a class="pill-secondary" href="#programs">Lihat Program</a>
       </div>
+      <p class="hero-live-status">
+        <span class="hero-live-dot" aria-hidden="true"></span>
+        Pendaftaran 2026/2027 sedang dibuka
+      </p>
     </div>
 
-    <div class="hero-portraits" data-spec-id="hero-child-portrait-pair-04">
-      <img class="hero-girl hero-photo-card" src="{{ asset('assets/news/article-10.jpg') }}" alt="Rutinitas welcoming pagi siswa Sekolah Alam Baturraden" width="220" height="240">
-      <img class="hero-boy hero-photo-card" src="{{ asset('assets/news/article-09.jpg') }}" alt="Siswa mempresentasikan proyek sains di Sekolah Alam Baturraden" width="220" height="240">
-    </div>
-
-    <div class="hero-summary">
-      <p class="hero-copy">Bukan sekadar teori di balik meja, siswa mengalami langsung eksperimen, berkebun, proyek kewirausahaan, dan pembelajaran berbasis alam.</p>
-      <div class="statistics" data-spec-id="hero-student-program-statistics-03">
-        <div class="stat students">
-          <span class="stat-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-          </span>
-          <div><strong>4 Pilar</strong><p>Akhlak, Logika,<br>Kepemimpinan &amp; Bisnis</p></div>
+    <aside class="pmb-card" aria-label="Ringkasan PMB 2026/2027" data-spec-id="hero-student-program-statistics-03">
+      <div class="pmb-card-head">
+        <div>
+          <h2>PMB 2026/2027</h2>
+          <p>Sekolah Islam · TK, SD &amp; Kemandirian · Bahasa Indonesia &amp; English</p>
         </div>
-        <div class="stat programs">
-          <span class="stat-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-          </span>
-          <div><strong>81+</strong><p>Artikel panduan &amp;<br>cerita praktik belajar</p></div>
-        </div>
+        <span class="pmb-badge-open">Dibuka</span>
       </div>
-    </div>
+
+      <p class="pmb-date-row">
+        <span aria-hidden="true">📅</span>
+        <span>1 Nov 2026 – 28 Feb 2027</span>
+      </p>
+
+      <div class="pmb-unit-list">
+        <a class="pmb-unit-row" href="{{ route('ppdb.index', ['jenjang' => 'tk']) }}">
+          <span class="pmb-unit-code">TK</span>
+          <span class="pmb-unit-info">
+            <strong>Play Group &amp; TK Alam</strong>
+            <small>Usia 3,5 – 6 thn · Mercury &amp; Venus Class</small>
+          </span>
+          <span class="pmb-unit-arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="pmb-unit-row" href="{{ route('ppdb.index', ['jenjang' => 'sd']) }}">
+          <span class="pmb-unit-code">SD</span>
+          <span class="pmb-unit-info">
+            <strong>Sekolah Dasar</strong>
+            <small>Kelas 1 sampai 6 · 4 Pilar Kurikulum</small>
+          </span>
+          <span class="pmb-unit-arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="pmb-unit-row" href="{{ route('ppdb.index', ['jenjang' => 'sm']) }}">
+          <span class="pmb-unit-code">SM</span>
+          <span class="pmb-unit-info">
+            <strong>Sekolah Menengah &amp; Kemandirian</strong>
+            <small>Setara SMP/SMA · PKBM Alam Purwokerto</small>
+          </span>
+          <span class="pmb-unit-arrow" aria-hidden="true">›</span>
+        </a>
+      </div>
+
+      <a class="pmb-card-footer-link" href="{{ route('ppdb.index') }}">
+        Lihat alur dan persyaratan <span>→</span>
+      </a>
+    </aside>
   </div>
 @endsection
 

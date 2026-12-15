@@ -1,0 +1,116 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Models\PpdbRegistration;
+use Illuminate\Contracts\View\View;
+use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
+use Illuminate\Support\Str;
+
+class PpdbController extends Controller
+{
+    private const JENJANG_OPTIONS = [
+        'tk' => [
+            'badge' => 'TK',
+            'title' => 'Play Group & TK Alam',
+            'subtitle' => 'Usia 3,5 – 6 tahun · Mercury & Venus Class',
+            'summary' => 'Pengenalan adab, taman sensori, motorik, dan fitrah belajar lewat bermain bersama alam.',
+            'docs' => 'Akta Kelahiran (3 lbr), KK (3 lbr), Pasfoto 3x4 (4 lbr), KTP Orang Tua',
+            'detail_url' => '/unit/tk',
+        ],
+        'sd' => [
+            'badge' => 'SD',
+            'title' => 'Sekolah Dasar Alam',
+            'subtitle' => 'Kelas 1 – 6 · Formal (NPSN 69888674)',
+            'summary' => 'Pembelajaran berbasis proyek, literasi Al-Qur\'an, dan Empat Pilar Kurikulum SABar.',
+            'docs' => 'Usia min. 6 thn (Juli), Akta (3 lbr), KK (3 lbr), Pasfoto 3x4 (4 lbr), KTP Ortu',
+            'detail_url' => '/unit/sd',
+        ],
+        'sm' => [
+            'badge' => 'SM',
+            'title' => 'Sekolah Menengah & Kemandirian',
+            'subtitle' => 'Setara SMP / SMA · PKBM Alam Purwokerto',
+            'summary' => 'Penguatan kepemimpinan, proyek kewirausahaan, magang, dan kemandirian remaja.',
+            'docs' => 'Ijazah/Rapor terakhir, Akta (3 lbr), KK (3 lbr), Pasfoto 3x4 (4 lbr), KTP Ortu',
+            'detail_url' => '/unit/sm',
+        ],
+        'inklusi' => [
+            'badge' => 'SaNGaT',
+            'title' => 'Layanan Pendidikan Inklusi',
+            'subtitle' => 'Pendampingan Khusus · Observasi Terpadu',
+            'summary' => 'Pendampingan individual bersama fasilitator dan tim inklusi sesuai kebutuhan anak.',
+            'docs' => 'Dokumen administrasi umum & hasil asesmen pendukung (jika ada)',
+            'detail_url' => '/inklusi',
+        ],
+    ];
+
+    public function index(Request $request): View
+    {
+        $selectedJenjang = strtolower((string) $request->query('jenjang', ''));
+        $units = self::JENJANG_OPTIONS;
+
+        return view('pages.ppdb.index', compact('units', 'selectedJenjang'));
+    }
+
+    public function create(Request $request): View
+    {
+        $selectedJenjang = strtolower((string) $request->query('jenjang', 'sd'));
+        if (! array_key_exists($selectedJenjang, self::JENJANG_OPTIONS)) {
+            $selectedJenjang = 'sd';
+        }
+
+        $units = self::JENJANG_OPTIONS;
+
+        return view('pages.ppdb.register', compact('units', 'selectedJenjang'));
+    }
+
+    public function store(Request $request): RedirectResponse
+    {
+        $validated = $request->validate([
+            'jenjang' => ['required', 'in:tk,sd,sm,inklusi'],
+            'student_name' => ['required', 'string', 'max:120'],
+            'birth_date' => ['required', 'date', 'before:today'],
+            'gender' => ['required', 'in:L,P'],
+            'previous_school' => ['nullable', 'string', 'max:120'],
+            'parent_name' => ['required', 'string', 'max:120'],
+            'parent_phone' => ['required', 'string', 'max:30'],
+            'parent_email' => ['nullable', 'email', 'max:120'],
+            'address' => ['required', 'string', 'max:500'],
+            'visit_date' => ['nullable', 'date', 'after_or_equal:today'],
+            'notes' => ['nullable', 'string', 'max:500'],
+        ], [
+            'jenjang.required' => 'Silakan pilih jenjang yang dituju.',
+            'student_name.required' => 'Nama lengkap calon siswa wajib diisi.',
+            'birth_date.required' => 'Tanggal lahir calon siswa wajib diisi.',
+            'gender.required' => 'Pilih jenis kelamin calon siswa.',
+            'parent_name.required' => 'Nama orang tua / wali wajib diisi.',
+            'parent_phone.required' => 'Nomor WhatsApp / telepon aktif wajib diisi.',
+            'address.required' => 'Alamat domisili wajib diisi.',
+        ]);
+
+        do {
+            $code = 'PPDB-2026-' . strtoupper(Str::random(5));
+        } while (PpdbRegistration::query()->where('registration_code', $code)->exists());
+
+        $registration = PpdbRegistration::create([
+            ...$validated,
+            'registration_code' => $code,
+            'status' => 'submitted',
+        ]);
+
+        return redirect()
+            ->route('ppdb.status', ['code' => $registration->registration_code])
+            ->with('ppdb_success', 'Pendaftaran berhasil dikirim! Simpan kode registrasi Anda untuk memantau jadwal observasi.');
+    }
+
+    public function status(Request $request): View
+    {
+        $code = strtoupper(trim((string) $request->query('code', '')));
+        $registration = $code !== ''
+            ? PpdbRegistration::query()->where('registration_code', $code)->first()
+            : null;
+
+        return view('pages.ppdb.status', compact('code', 'registration'));
+    }
+}

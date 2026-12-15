@@ -1,0 +1,101 @@
+@extends('layouts.app')
+
+@section('title', 'PPDB / PMB 2026/2027 — Sekolah Alam Baturraden')
+@section('page-class', 'ppdb-page')
+
+@push('styles')
+  <link rel="stylesheet" href="{{ asset('css/ppdb.css') }}">
+@endpush
+
+@section('content')
+  <div class="ppdb-shell">
+    <section class="ppdb-hero-card" aria-labelledby="ppdb-title">
+      <div class="ppdb-hero-copy">
+        <span class="ppdb-status-pill"><span class="ppdb-status-dot" aria-hidden="true"></span> PMB 2026/2027 · Dibuka (1 Nov 2026 – 28 Feb 2027)</span>
+        <h1 id="ppdb-title">Penerimaan Murid Baru (PPDB) SABar</h1>
+        <p>Portal pendaftaran terpadu untuk Play Group &amp; TK Alam, SD Alam Baturraden, Sekolah Menengah &amp; Kemandirian (PKBM), serta Layanan Pendidikan Inklusi (SaNGaT).</p>
+      </div>
+      <div class="ppdb-hero-actions">
+        <a class="pill" href="{{ route('ppdb.create', $selectedJenjang !== '' ? ['jenjang' => $selectedJenjang] : []) }}">Daftar Online Sekarang <span>›</span></a>
+        <a class="pill-secondary" href="/spmb/biaya">Informasi Biaya</a>
+        <a class="pill-secondary" href="{{ route('ppdb.status') }}">Cek Status</a>
+      </div>
+    </section>
+
+    <section class="ppdb-section" aria-labelledby="ppdb-units-title">
+      <div class="ppdb-section-header">
+        <div>
+          <h2 id="ppdb-units-title">Pilih Jenjang Pendidikan</h2>
+          <p>Setiap jenjang memiliki pendampingan observasi dan jalur pendaftaran yang sesuai tahap usia anak.</p>
+        </div>
+        <a class="curriculum-inline-link" href="/spmb/faq">Lihat Tanya Jawab PPDB ›</a>
+      </div>
+
+      <div class="ppdb-units-grid">
+        @foreach ($units as $key => $unit)
+          <article @class(['ppdb-unit-card', 'is-selected' => $selectedJenjang === $key])>
+            <div class="ppdb-unit-top">
+              <span class="ppdb-unit-badge">{{ $unit['badge'] }}</span>
+              <div>
+                <h3>{{ $unit['title'] }}</h3>
+                <p class="ppdb-unit-sub">{{ $unit['subtitle'] }}</p>
+              </div>
+            </div>
+            <p class="ppdb-unit-summary">{{ $unit['summary'] }}</p>
+            <p class="ppdb-unit-docs"><strong>Berkas utama:</strong> {{ $unit['docs'] }}</p>
+            <div class="ppdb-unit-actions">
+              <a class="pill" href="{{ route('ppdb.create', ['jenjang' => $key]) }}">Daftar {{ $unit['badge'] }} <span>›</span></a>
+              <a class="pill-secondary" href="{{ $unit['detail_url'] }}">Profil Unit</a>
+            </div>
+          </article>
+        @endforeach
+      </div>
+    </section>
+
+    <section class="ppdb-section" aria-labelledby="ppdb-flow-title">
+      <div class="ppdb-section-header">
+        <div>
+          <h2 id="ppdb-flow-title">Alur Pendaftaran PPDB</h2>
+          <p>Empat langkah mudah dari pengisian formulir hingga daftar ulang.</p>
+        </div>
+        <a class="curriculum-inline-link" href="{{ route('requirements') }}">Detail Persyaratan ›</a>
+      </div>
+
+      <div class="ppdb-steps-grid">
+        <article class="ppdb-step-card">
+          <span class="ppdb-step-num">1</span>
+          <h3>Isi Formulir Online</h3>
+          <p>Lengkapi data calon siswa, pilih jenjang, dan tentukan preferensi jadwal kunjungan sekolah.</p>
+        </article>
+        <article class="ppdb-step-card">
+          <span class="ppdb-step-num">2</span>
+          <h3>Simpan Kode Registrasi</h3>
+          <p>Sistem menerbitkan kode registrasi unik (`PPDB-2026-...`) untuk memantau status pendaftaran.</p>
+        </article>
+        <article class="ppdb-step-card">
+          <span class="ppdb-step-num">3</span>
+          <h3>Observasi &amp; Wawancara</h3>
+          <p>Calon siswa mengikuti observasi kesiapan belajar dan orang tua berdiskusi bersama tim SABar.</p>
+        </article>
+        <article class="ppdb-step-card">
+          <span class="ppdb-step-num">4</span>
+          <h3>Daftar Ulang &amp; Berkas</h3>
+          <p>Serahkan dokumen persyaratan (Akta, KK, Pasfoto, KTP) dan selesaikan administrasi pendaftaran.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ppdb-section" aria-labelledby="ppdb-check-title">
+      <div class="ppdb-status-box">
+        <div>
+          <h2 id="ppdb-check-title">Sudah Mendaftar? Cek Status Anda</h2>
+          <p>Masukkan kode registrasi yang Anda terima saat mengisi formulir PPDB online.</p>
+        </div>
+        <form class="ppdb-status-form" action="{{ route('ppdb.status') }}" method="get">
+          <input type="text" name="code" placeholder="Contoh: PPDB-2026-AB12C" aria-label="Kode registrasi PPDB" required>
+          <button class="pill" type="submit">Cek Status <span>›</span></button>
+        </form>
+      </div>
+    </section>
+  </div>
+@endsection
