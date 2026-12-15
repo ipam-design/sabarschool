@@ -3,7 +3,7 @@
 .contact-heading { padding: 36px 24px; background: var(--color-surface-light); text-align: center; }
 .contact-heading h1 { font: 700 clamp(28px, 3vw, 36px)/1.25 Georgia, 'Times New Roman', serif; letter-spacing: -0.01em; }
 .contact-heading p { margin-top: 8px; color: var(--color-primary); font: 700 12px/1.4 Arial, sans-serif; letter-spacing: 0.06em; }
-.contact-content { padding: 40px 44px 56px; }
+.contact-content { max-width: 1248px; margin: 0 auto; padding: 40px 24px 56px; }
 .contact-columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; }
 .contact-section-heading { padding-bottom: 12px; border-bottom: 2px solid var(--color-primary); }
 .contact-section-heading h2 { font: 700 21px/1.25 Georgia, 'Times New Roman', serif; }

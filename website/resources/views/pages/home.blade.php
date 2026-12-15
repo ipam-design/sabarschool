@@ -3,8 +3,7 @@
 @section('hero')
   <div class="hero-grid hero-pmb-grid">
     <div class="hero-heading hero-pmb-copy" id="top">
-      <p class="hero-eyebrow">Sekolah Alam Baturraden</p>
-      <h1>Sekolah Alam<br>Baturraden<sup>◦</sup></h1>
+      <h1>Sekolah Alam<br>Baturraden</h1>
       <p class="hero-subhead">TK, SD dan Sekolah Kemandirian</p>
       <p class="hero-copy">SABAR School adalah sekolah berwawasan islami yang menginspirasi sistem pendidikan berkualitas melalui pengalaman langsung bersama alam.</p>
       <div class="hero-cta-group">

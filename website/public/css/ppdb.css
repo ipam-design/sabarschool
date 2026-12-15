@@ -1,6 +1,8 @@
 /* PPDB / PMB Sub-App styles aligned with theme.css & Light/Dark mode */
 .ppdb-shell {
-  padding: 36px 44px 64px;
+  max-width: 1248px;
+  margin: 0 auto;
+  padding: 36px 24px 64px;
 }
 
 .ppdb-hero-card {
