@@ -22,8 +22,12 @@
     @endif
 
     <div class="ppdb-stepper" aria-label="Tahapan pendaftaran PPDB">
-      <p class="ppdb-stepper-label">Langkah {{ $registration ? '4' : '4' }} dari 4</p>
+      <p class="ppdb-stepper-label">Langkah 4 dari 4</p>
       <div class="ppdb-stepper-track">
+        <div class="ppdb-step-item is-done">
+          <span class="ppdb-step-bar"></span>
+          <span>Buat akun</span>
+        </div>
         <div class="ppdb-step-item is-done">
           <span class="ppdb-step-bar"></span>
           <span>Pilih jenjang</span>
@@ -31,10 +35,6 @@
         <div class="ppdb-step-item is-done">
           <span class="ppdb-step-bar"></span>
           <span>Isi formulir</span>
-        </div>
-        <div class="ppdb-step-item is-done">
-          <span class="ppdb-step-bar"></span>
-          <span>Kirim data</span>
         </div>
         <div class="ppdb-step-item is-current">
           <span class="ppdb-step-bar"></span>

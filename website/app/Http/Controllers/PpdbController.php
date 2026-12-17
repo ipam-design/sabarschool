@@ -2,9 +2,11 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\PpdbAccount;
 use App\Models\PpdbDocument;
 use App\Models\PpdbRegistration;
 use App\Models\PpdbSetting;
+use App\Models\PpdbStudent;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -41,7 +43,7 @@ class PpdbController extends Controller
             'summary' => 'Penguatan kepemimpinan, proyek kewirausahaan, magang, dan kemandirian remaja.',
             'docs' => 'Ijazah/Rapor terakhir, Akta (3 lbr), KK (3 lbr), Pasfoto 3x4 (4 lbr), KTP Ortu',
             'image' => 'assets/drive/1aVbKIOH-q1QYcz40sW0-mqbZkpIP4DQl.jpg',
-            'detail_url' => '/unit/sm',
+            'detail_url' => '/unit/sekolah-menengah',
         ],
         'inklusi' => [
             'badge' => 'SaNGaT',
@@ -71,8 +73,10 @@ class PpdbController extends Controller
         }
 
         $units = self::JENJANG_OPTIONS;
+        $accountId = $request->session()->get('ppdb_account_id');
+        $account = $accountId ? PpdbAccount::find($accountId) : null;
 
-        return view('pages.ppdb.register', compact('units', 'selectedJenjang'));
+        return view('pages.ppdb.register', compact('units', 'selectedJenjang', 'account'));
     }
 
     public function store(Request $request): RedirectResponse
@@ -137,6 +141,27 @@ class PpdbController extends Controller
             ]);
         }
 
+        $accountId = $request->session()->get('ppdb_account_id');
+        if ($accountId && PpdbAccount::query()->whereKey($accountId)->exists()) {
+            $jenjangMap = ['tk' => 'TK', 'sd' => 'SD', 'sm' => 'SMP', 'inklusi' => 'SD'];
+            $nikValue = trim((string) ($validated['nik'] ?? ''));
+            if ($nikValue !== '' && ! PpdbStudent::query()->where('nik', $nikValue)->exists()) {
+                PpdbStudent::create([
+                    'ppdb_account_id' => $accountId,
+                    'jenjang' => $jenjangMap[$validated['jenjang']] ?? 'SD',
+                    'tahun_ajaran' => $setting->academic_year ?: '2026/2027',
+                    'nama_lengkap' => $validated['student_name'],
+                    'nik' => $nikValue,
+                    'tempat_lahir' => 'Banyumas',
+                    'tanggal_lahir' => $validated['birth_date'],
+                    'jenis_kelamin' => $validated['gender'],
+                    'alamat' => $validated['address'],
+                    'asal_sekolah' => $validated['previous_school'] ?? null,
+                    'status_pendaftaran' => 'menunggu_verifikasi',
+                ]);
+            }
+        }
+
         return redirect()
             ->route('ppdb.status', ['code' => $registration->registration_code])
             ->with('ppdb_success', 'Pendaftaran berhasil dikirim! Simpan kode registrasi Anda untuk memantau jadwal observasi.');
@@ -148,6 +173,16 @@ class PpdbController extends Controller
         $registration = $code !== ''
             ? PpdbRegistration::query()->where('registration_code', $code)->first()
             : null;
+
+        if (! $registration && $code === '' && $request->session()->has('ppdb_account_id')) {
+            $account = PpdbAccount::find($request->session()->get('ppdb_account_id'));
+            if ($account) {
+                $registration = PpdbRegistration::query()
+                    ->where('parent_phone', $account->no_hp)
+                    ->latest()
+                    ->first();
+            }
+        }
 
         return view('pages.ppdb.status', compact('code', 'registration'));
     }

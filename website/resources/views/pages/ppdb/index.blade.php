@@ -9,6 +9,35 @@
 
 @section('content')
   <div class="ppdb-shell">
+    @if (session('ppdb_success'))
+      <div class="ppdb-top-banner" role="status">
+        <span aria-hidden="true">✓</span>
+        <span>{{ session('ppdb_success') }}</span>
+      </div>
+    @endif
+
+    <div class="ppdb-stepper" aria-label="Tahapan pendaftaran PPDB">
+      <p class="ppdb-stepper-label">Langkah {{ session()->has('ppdb_account_id') ? '2' : '1' }} dari 4</p>
+      <div class="ppdb-stepper-track">
+        <div class="ppdb-step-item {{ session()->has('ppdb_account_id') ? 'is-done' : 'is-current' }}">
+          <span class="ppdb-step-bar"></span>
+          <span>Buat akun</span>
+        </div>
+        <div class="ppdb-step-item {{ session()->has('ppdb_account_id') ? 'is-current' : '' }}">
+          <span class="ppdb-step-bar"></span>
+          <span>Pilih jenjang</span>
+        </div>
+        <div class="ppdb-step-item">
+          <span class="ppdb-step-bar"></span>
+          <span>Isi formulir</span>
+        </div>
+        <div class="ppdb-step-item">
+          <span class="ppdb-step-bar"></span>
+          <span>Pantau status</span>
+        </div>
+      </div>
+    </div>
+
     <section class="ppdb-hero-card" aria-labelledby="ppdb-title">
       <div class="ppdb-hero-copy">
         <span class="ppdb-status-pill"><span class="ppdb-status-dot" aria-hidden="true"></span> PMB 2026/2027 · Dibuka (1 Nov 2026 – 28 Feb 2027)</span>

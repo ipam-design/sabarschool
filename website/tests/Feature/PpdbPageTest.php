@@ -71,4 +71,57 @@ class PpdbPageTest extends TestCase
             ->assertOk()
             ->assertSee('tidak ditemukan');
     }
+
+    public function test_guardian_can_register_account_login_and_register_student(): void
+    {
+        $this->get('/ppdb/akun/daftar')
+            ->assertOk()
+            ->assertSee('Buat Akun Wali Murid')
+            ->assertSee('Langkah 1 dari 4');
+
+        $registerResponse = $this->post('/ppdb/akun/daftar', [
+            'nama_wali' => 'Siti Aminah',
+            'no_hp' => '081200001111',
+            'email' => 'siti@example.com',
+            'password' => 'rahasia123',
+            'password_confirmation' => 'rahasia123',
+        ]);
+
+        $registerResponse->assertRedirect(route('ppdb.index'));
+
+        $this->get('/ppdb/akun')
+            ->assertOk()
+            ->assertSee('Halo, Siti Aminah')
+            ->assertSee('PPDB26-0001');
+
+        $this->get('/ppdb/daftar?jenjang=sd')
+            ->assertOk()
+            ->assertSee('Langkah 3 dari 4')
+            ->assertSee('Siti Aminah')
+            ->assertSee('081200001111');
+
+        $this->post('/ppdb/daftar', [
+            'jenjang' => 'sd',
+            'student_name' => 'Zaki Pratama',
+            'nik' => '3302010101200001',
+            'birth_date' => '2019-06-15',
+            'gender' => 'L',
+            'parent_name' => 'Siti Aminah',
+            'parent_phone' => '081200001111',
+            'parent_email' => 'siti@example.com',
+            'address' => 'Jl. Raya Baturraden No. 88',
+        ])->assertRedirect();
+
+        $this->get('/ppdb/akun')
+            ->assertOk()
+            ->assertSee('Zaki Pratama');
+
+        $this->post('/ppdb/keluar')->assertRedirect(route('ppdb.index'));
+        $this->get('/ppdb/akun')->assertRedirect(route('ppdb.login'));
+
+        $this->post('/ppdb/masuk', [
+            'identity' => '081200001111',
+            'password' => 'rahasia123',
+        ])->assertRedirect(route('ppdb.account'));
+    }
 }

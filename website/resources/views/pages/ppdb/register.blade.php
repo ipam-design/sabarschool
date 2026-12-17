@@ -18,8 +18,12 @@
     </nav>
 
     <div class="ppdb-stepper" aria-label="Tahapan pendaftaran PPDB">
-      <p class="ppdb-stepper-label">Langkah 2 dari 4</p>
+      <p class="ppdb-stepper-label">Langkah 3 dari 4</p>
       <div class="ppdb-stepper-track">
+        <div class="ppdb-step-item is-done">
+          <span class="ppdb-step-bar"></span>
+          <span>Buat akun</span>
+        </div>
         <div class="ppdb-step-item is-done">
           <span class="ppdb-step-bar"></span>
           <span>Pilih jenjang</span>
@@ -27,10 +31,6 @@
         <div class="ppdb-step-item is-current">
           <span class="ppdb-step-bar"></span>
           <span>Isi formulir</span>
-        </div>
-        <div class="ppdb-step-item">
-          <span class="ppdb-step-bar"></span>
-          <span>Kirim data</span>
         </div>
         <div class="ppdb-step-item">
           <span class="ppdb-step-bar"></span>
@@ -99,19 +99,19 @@
 
             <div class="ppdb-field">
               <label for="parent_name">Nama Orang Tua / Wali *</label>
-              <input id="parent_name" name="parent_name" type="text" value="{{ old('parent_name') }}" placeholder="Nama lengkap Ayah / Bunda / Wali" required>
+              <input id="parent_name" name="parent_name" type="text" value="{{ old('parent_name', $account?->nama_wali) }}" placeholder="Nama lengkap Ayah / Bunda / Wali" required>
               @error('parent_name') <span class="ppdb-error">{{ $message }}</span> @enderror
             </div>
 
             <div class="ppdb-field">
               <label for="parent_phone">Nomor WhatsApp / Telepon Aktif *</label>
-              <input id="parent_phone" name="parent_phone" type="tel" value="{{ old('parent_phone') }}" placeholder="08xxxxxxxxxx" required>
+              <input id="parent_phone" name="parent_phone" type="tel" value="{{ old('parent_phone', $account?->no_hp) }}" placeholder="08xxxxxxxxxx" required>
               @error('parent_phone') <span class="ppdb-error">{{ $message }}</span> @enderror
             </div>
 
             <div class="ppdb-field">
               <label for="parent_email">Email Orang Tua (Opsional)</label>
-              <input id="parent_email" name="parent_email" type="email" value="{{ old('parent_email') }}" placeholder="email@contoh.com">
+              <input id="parent_email" name="parent_email" type="email" value="{{ old('parent_email', $account?->email) }}" placeholder="email@contoh.com">
               @error('parent_email') <span class="ppdb-error">{{ $message }}</span> @enderror
             </div>
 

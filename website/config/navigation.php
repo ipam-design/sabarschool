@@ -201,14 +201,15 @@ return [
             'pattern' => 'dropdown-2col',
             'hub' => ['label' => 'Portal PPDB 2026/2027', 'route' => ['ppdb.index']],
             'links' => [
+                ['label' => 'Buat Akun Wali Murid', 'route' => ['ppdb.account.register']],
+                ['label' => 'Masuk Akun PPDB', 'route' => ['ppdb.login']],
                 ['label' => 'Daftar Online PPDB', 'route' => ['ppdb.create']],
                 ['label' => 'Cek Status PPDB', 'route' => ['ppdb.status']],
-                ['label' => 'Persyaratan Pendaftaran', 'path' => '/requirements'],
+                ['label' => 'Persyaratan Pendaftaran', 'route' => ['requirements']],
                 ['label' => 'Biaya Sekolah', 'path' => '/spmb/biaya'],
                 ['label' => 'Tanya Jawab (FAQ)', 'path' => '/spmb/faq'],
-                ['label' => 'Murid Pindahan', 'path' => '/spmb/murid-pindahan'],
                 ['label' => 'Jadwalkan Kunjungan', 'route' => ['spmb.kunjungan']],
-                ['label' => 'Hubungi Kami', 'path' => '/contact'],
+                ['label' => 'Hubungi Kami', 'route' => ['contact']],
             ],
         ],
 
