@@ -43,7 +43,7 @@
 
     <footer>
       <a href="{{ route('admin.login') }}">← Kembali ke halaman login</a>
-      <small>© {{ date('Y') }} TOPKIDS Islamic School • Admin Authentication System</small>
+      <small>© {{ date('Y') }} SABAR well-being • Admin Authentication System</small>
     </footer>
   </section>
 @endsection

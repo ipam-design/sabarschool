@@ -8,7 +8,7 @@
   </div>
   <div class="admin-user">
     <span class="admin-avatar" aria-hidden="true">◯</span>
-    <div><strong>Admin TOPKIDS</strong><small>User Profile / Admin Role</small></div>
+    <div><strong>Admin SABAR</strong><small>User Profile / Admin Role</small></div>
     <form action="{{ route('admin.logout') }}" method="POST" class="admin-logout">
       @csrf
       <button type="submit">Keluar</button>

@@ -79,7 +79,7 @@
 
     <footer>
       <a href="{{ route('home') }}">← Kembali ke Halaman Utama Sekolah</a>
-      <small>© {{ date('Y') }} TOPKIDS Islamic School • Admin Authentication System</small>
+      <small>© {{ date('Y') }} SABAR well-being • Admin Authentication System</small>
     </footer>
   </section>
 @endsection
