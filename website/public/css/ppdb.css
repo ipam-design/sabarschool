@@ -28,7 +28,9 @@
   display: block;
   width: 100%;
   aspect-ratio: 16 / 10;
+  max-height: 280px;
   object-fit: cover;
+  object-position: center 30%;
 }
 
 .ppdb-hero-copy {
@@ -332,7 +334,9 @@
   display: block;
   width: 100%;
   aspect-ratio: 16 / 10;
+  max-height: 220px;
   object-fit: cover;
+  object-position: center 30%;
   border-radius: 12px;
 }
 
