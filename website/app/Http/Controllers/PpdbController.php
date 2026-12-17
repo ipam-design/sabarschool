@@ -106,11 +106,49 @@ class PpdbController extends Controller
             'address.required' => 'Alamat domisili wajib diisi.',
         ]);
 
+        $accountId = $request->session()->get('ppdb_account_id');
+        $account = $accountId ? PpdbAccount::find($accountId) : null;
+        if (! $account) {
+            $account = PpdbAccount::query()
+                ->where('no_hp', trim((string) $validated['parent_phone']))
+                ->first();
+        }
+
+        $setting = PpdbSetting::current();
+        $jenjangMap = ['tk' => 'TK', 'sd' => 'SD', 'sm' => 'SMP', 'inklusi' => 'SD'];
+        $nikValue = trim((string) ($validated['nik'] ?? ''));
+
+        $student = $nikValue !== ''
+            ? PpdbStudent::query()->where('nik', $nikValue)->first()
+            : null;
+
+        $studentData = [
+            'jenjang' => $jenjangMap[$validated['jenjang']] ?? 'SD',
+            'tahun_ajaran' => $setting->academic_year ?: '2026/2027',
+            'nama_lengkap' => $validated['student_name'],
+            'nik' => $nikValue !== '' ? $nikValue : null,
+            'tempat_lahir' => $student?->tempat_lahir ?: 'Banyumas',
+            'tanggal_lahir' => $validated['birth_date'],
+            'jenis_kelamin' => $validated['gender'],
+            'alamat' => $validated['address'],
+            'asal_sekolah' => $validated['previous_school'] ?? null,
+            'status_pendaftaran' => $student?->status_pendaftaran ?? 'menunggu_verifikasi',
+        ];
+
+        if ($student) {
+            if (! $student->ppdb_account_id && $account) {
+                $studentData['ppdb_account_id'] = $account->id;
+            }
+            $student->fill($studentData)->save();
+        } else {
+            $studentData['ppdb_account_id'] = $account?->id;
+            $student = PpdbStudent::create($studentData);
+        }
+
         do {
             $code = 'PPDB-2026-' . strtoupper(Str::random(5));
         } while (PpdbRegistration::query()->where('registration_code', $code)->exists());
 
-        $setting = PpdbSetting::current();
         $disk = $setting->upload_disk ?: 'local';
         $folder = $setting->uploadPathFor($code);
 
@@ -124,6 +162,8 @@ class PpdbController extends Controller
         $registration = PpdbRegistration::create([
             ...$validated,
             'user_id' => $request->user()?->id,
+            'ppdb_account_id' => $account?->id,
+            'ppdb_student_id' => $student->id,
             'registration_code' => $code,
             'photo_path' => $photoPath,
             'document_folder' => $folder,
@@ -134,32 +174,12 @@ class PpdbController extends Controller
             $file = $request->file('document_akta');
             PpdbDocument::create([
                 'ppdb_registration_id' => $registration->id,
+                'ppdb_student_id' => $student->id,
                 'document_type' => 'akta_kelahiran',
                 'file_path' => $file->store($folder, $disk),
                 'original_name' => $file->getClientOriginalName(),
                 'is_verified' => false,
             ]);
-        }
-
-        $accountId = $request->session()->get('ppdb_account_id');
-        if ($accountId && PpdbAccount::query()->whereKey($accountId)->exists()) {
-            $jenjangMap = ['tk' => 'TK', 'sd' => 'SD', 'sm' => 'SMP', 'inklusi' => 'SD'];
-            $nikValue = trim((string) ($validated['nik'] ?? ''));
-            if ($nikValue !== '' && ! PpdbStudent::query()->where('nik', $nikValue)->exists()) {
-                PpdbStudent::create([
-                    'ppdb_account_id' => $accountId,
-                    'jenjang' => $jenjangMap[$validated['jenjang']] ?? 'SD',
-                    'tahun_ajaran' => $setting->academic_year ?: '2026/2027',
-                    'nama_lengkap' => $validated['student_name'],
-                    'nik' => $nikValue,
-                    'tempat_lahir' => 'Banyumas',
-                    'tanggal_lahir' => $validated['birth_date'],
-                    'jenis_kelamin' => $validated['gender'],
-                    'alamat' => $validated['address'],
-                    'asal_sekolah' => $validated['previous_school'] ?? null,
-                    'status_pendaftaran' => 'menunggu_verifikasi',
-                ]);
-            }
         }
 
         return redirect()
@@ -178,7 +198,10 @@ class PpdbController extends Controller
             $account = PpdbAccount::find($request->session()->get('ppdb_account_id'));
             if ($account) {
                 $registration = PpdbRegistration::query()
-                    ->where('parent_phone', $account->no_hp)
+                    ->where(function ($query) use ($account) {
+                        $query->where('ppdb_account_id', $account->id)
+                            ->orWhere('parent_phone', $account->no_hp);
+                    })
                     ->latest()
                     ->first();
             }

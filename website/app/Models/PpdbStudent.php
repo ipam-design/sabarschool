@@ -36,6 +36,16 @@ class PpdbStudent extends Model
         return $this->belongsTo(PpdbAccount::class, 'ppdb_account_id');
     }
 
+    public function registrations()
+    {
+        return $this->hasMany(PpdbRegistration::class, 'ppdb_student_id');
+    }
+
+    public function documents()
+    {
+        return $this->hasMany(PpdbDocument::class, 'ppdb_student_id');
+    }
+
     // Generate nomor pendaftaran unik per anak otomatis (misal: REG26-SD-0001)
     protected static function booted(): void
     {

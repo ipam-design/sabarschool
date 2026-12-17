@@ -111,7 +111,10 @@ class PpdbAuthController extends Controller
         }
 
         $registrations = PpdbRegistration::query()
-            ->where('parent_phone', $account->no_hp)
+            ->where(function ($query) use ($account) {
+                $query->where('ppdb_account_id', $account->id)
+                    ->orWhere('parent_phone', $account->no_hp);
+            })
             ->latest()
             ->get();
 

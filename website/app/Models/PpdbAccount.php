@@ -55,4 +55,9 @@ class PpdbAccount extends Authenticatable
     {
         return $this->hasMany(PpdbStudent::class, 'ppdb_account_id');
     }
+
+    public function registrations()
+    {
+        return $this->hasMany(PpdbRegistration::class, 'ppdb_account_id');
+    }
 }

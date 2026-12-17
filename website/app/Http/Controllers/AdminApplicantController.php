@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Http\Response;
+use Illuminate\Support\Carbon;
 use Illuminate\View\View;
 
 class AdminApplicantController extends Controller
@@ -18,7 +19,7 @@ class AdminApplicantController extends Controller
         ]);
 
         $applicants = $this->query($filters)
-            ->orderByDesc('ppdb_accounts.created_at')
+            ->orderByDesc('ppdb_students.created_at')
             ->paginate(5)
             ->withQueryString();
 
@@ -36,11 +37,11 @@ class AdminApplicantController extends Controller
             'status' => ['nullable', 'string', 'max:80'],
         ]);
 
-        $rows = $this->query($filters)->orderByDesc('ppdb_accounts.created_at')->get();
+        $rows = $this->query($filters)->orderByDesc('ppdb_students.created_at')->get();
         $stream = fopen('php://temp', 'w+');
         fputcsv($stream, ['Nomor Akun', 'No. Pendaftaran', 'Nama Lengkap', 'Jenjang', 'Tanggal Daftar', 'Status Pendaftaran']);
         foreach ($rows as $row) {
-            fputcsv($stream, [$row->nomor_akun, $row->no_pendaftaran, $row->nama_lengkap, $row->jenjang, optional($row->created_at)->format('Y-m-d H:i:s'), $row->status_pendaftaran]);
+            fputcsv($stream, [$row->nomor_akun, $row->no_pendaftaran, $row->nama_lengkap, $row->jenjang, $row->created_at ? Carbon::parse($row->created_at)->format('Y-m-d H:i:s') : '', $row->status_pendaftaran]);
         }
         rewind($stream);
         $csv = stream_get_contents($stream);
@@ -54,14 +55,14 @@ class AdminApplicantController extends Controller
 
     private function query(array $filters)
     {
-        return DB::table('ppdb_accounts')
-            ->join('ppdb_students', 'ppdb_students.account_id', '=', 'ppdb_accounts.id')
+        return DB::table('ppdb_students')
+            ->leftJoin('ppdb_accounts', 'ppdb_students.ppdb_account_id', '=', 'ppdb_accounts.id')
             ->select([
                 'ppdb_accounts.nomor_akun',
                 'ppdb_students.no_pendaftaran',
                 'ppdb_students.nama_lengkap',
                 'ppdb_students.jenjang',
-                'ppdb_accounts.created_at',
+                'ppdb_students.created_at',
                 'ppdb_students.status_pendaftaran',
             ])
             ->when($filters['search'] ?? null, function ($query, $search): void {

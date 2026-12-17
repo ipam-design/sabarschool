@@ -10,6 +10,8 @@ class PpdbRegistration extends Model
 {
     protected $fillable = [
         'user_id',
+        'ppdb_account_id',
+        'ppdb_student_id',
         'registration_code',
         'jenjang',
         'student_name',
@@ -39,6 +41,16 @@ class PpdbRegistration extends Model
     public function user(): BelongsTo
     {
         return $this->belongsTo(User::class);
+    }
+
+    public function account(): BelongsTo
+    {
+        return $this->belongsTo(PpdbAccount::class, 'ppdb_account_id');
+    }
+
+    public function student(): BelongsTo
+    {
+        return $this->belongsTo(PpdbStudent::class, 'ppdb_student_id');
     }
 
     public function documents(): HasMany

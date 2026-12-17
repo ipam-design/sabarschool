@@ -9,6 +9,7 @@ class PpdbDocument extends Model
 {
     protected $fillable = [
         'ppdb_registration_id',
+        'ppdb_student_id',
         'document_type',
         'file_path',
         'original_name',
@@ -25,5 +26,10 @@ class PpdbDocument extends Model
     public function registration(): BelongsTo
     {
         return $this->belongsTo(PpdbRegistration::class, 'ppdb_registration_id');
+    }
+
+    public function student(): BelongsTo
+    {
+        return $this->belongsTo(PpdbStudent::class, 'ppdb_student_id');
     }
 }
