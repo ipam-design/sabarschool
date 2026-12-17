@@ -116,10 +116,22 @@
   </section>
   <section class="resources-gallery" data-spec-id="section-04" aria-label="Galeri kegiatan belajar SABar">
     <div class="book-gallery" data-spec-id="four-resource-book-covers-08">
-      <figure><img src="{{ asset('assets/news/article-07.jpg') }}" alt="Festival Literasi SABar" width="240" height="300" loading="lazy"></figure>
-      <figure><img src="{{ asset('assets/news/article-01.jpg') }}" alt="Proyek Sains Siswa SABar" width="240" height="300" loading="lazy"></figure>
-      <figure class="featured"><img src="{{ asset('assets/news/article-04.jpg') }}" alt="Kegiatan Market Day SABar" width="240" height="300" loading="lazy"></figure>
-      <figure><img src="{{ asset('assets/news/article-03.jpg') }}" alt="Edukasi Pengelolaan Sampah SABar" width="240" height="300" loading="lazy"></figure>
+      <figure>
+        <img src="{{ asset('assets/news/article-07.jpg') }}" alt="Festival Literasi SABar" width="240" height="300" loading="lazy">
+        <figcaption>Festival Literasi</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ asset('assets/news/article-01.jpg') }}" alt="Proyek Sains Siswa SABar" width="240" height="300" loading="lazy">
+        <figcaption>Proyek Sains Alam</figcaption>
+      </figure>
+      <figure class="featured">
+        <img src="{{ asset('assets/news/article-04.jpg') }}" alt="Kegiatan Market Day SABar" width="240" height="300" loading="lazy">
+        <figcaption>Market Day Siswa</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ asset('assets/news/article-03.jpg') }}" alt="Edukasi Pengelolaan Sampah SABar" width="240" height="300" loading="lazy">
+        <figcaption>Peduli Lingkungan</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -132,12 +144,12 @@
         <li>Memahami konsep kompleks lewat praktik langsung</li>
       </ul>
     </div>
-    <img class="skateboard classroom-photo" data-spec-id="skateboard-child-illustration-composition-10" src="{{ asset('assets/news/article-02.jpg') }}" alt="Kegiatan belajar kolaboratif bersama fasilitator SABar" width="420" height="280" loading="lazy">
+    <img class="skateboard classroom-photo" data-spec-id="skateboard-child-illustration-composition-10" src="{{ asset('assets/drive/1lCYtqbD58QlC0nP7FXsc3zrWTUjEQiwa.jpg') }}" alt="Kegiatan belajar kolaboratif bersama fasilitator SABar" width="640" height="400" loading="lazy">
   </section>
 
   <section class="quiz" data-spec-id="section-06">
     <div class="quiz-panel" data-spec-id="online-quiz-promotion-banner-11">
-      <img src="{{ asset('assets/news/featured.jpg') }}" alt="Kegiatan siswa dan komunitas Sekolah Alam Baturraden" width="480" height="320" loading="lazy">
+      <img src="{{ asset('assets/drive/1WQSdsEfuJGKLJ7ZXNU_it53NLSYQxadl.jpg') }}" alt="Kegiatan siswa dan komunitas Sekolah Alam Baturraden" width="640" height="360" loading="lazy">
       <div class="quiz-copy">
         <h2>Jelajahi 81+ Artikel &amp; Panduan Orang Tua</h2>
         <p>Temukan penjelasan lengkap seputar cara belajar, kurikulum, unit jenjang, program inklusi, hingga informasi biaya dan PPDB SABar.</p>
@@ -152,40 +164,6 @@
       <span class="badge trophy" aria-hidden="true">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
       </span>
-    </div>
-  </section>
-
-  <section class="spotlight" id="students" data-spec-id="section-07">
-    <div class="spotlight-heading">
-      <h2>Topik Populer<br>SABar</h2>
-      <span class="rule"></span>
-      <a class="pill" href="{{ route('articles.index') }}" data-spec-id="see-all-action-12">Lihat Semua <span>›</span></a>
-    </div>
-    <div class="profiles" id="profiles" data-spec-id="student-profile-trio-13">
-      <article class="profile">
-        <img class="topic-icon-img" src="{{ asset('assets/icons/icon-eksperimen.jpg') }}" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h3><a href="{{ route('articles.index', ['type' => 'cara-belajar']) }}">Cara Belajar</a></h3>
-          <p>Topik <b>13 artikel</b></p>
-          <p>Fokus <b>Praktik &amp; Fitrah</b></p>
-        </div>
-      </article>
-      <article class="profile">
-        <img class="topic-icon-img" src="{{ asset('assets/icons/icon-kurikulum.jpg') }}" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h3><a href="{{ route('articles.index', ['type' => 'Kurikulum']) }}">Kurikulum</a></h3>
-          <p>Topik <b>10 artikel</b></p>
-          <p>Fokus <b>4 Pilar &amp; Al-Qur'an</b></p>
-        </div>
-      </article>
-      <article class="profile">
-        <img class="topic-icon-img" src="{{ asset('assets/icons/icon-inklusi.jpg') }}" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h3><a href="{{ route('articles.index', ['type' => 'Wali murid & PPDB']) }}">Wali Murid &amp; PPDB</a></h3>
-          <p>Topik <b>9 artikel</b></p>
-          <p>Fokus <b>Biaya &amp; Kunjungan</b></p>
-        </div>
-      </article>
     </div>
   </section>
 

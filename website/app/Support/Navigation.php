@@ -24,7 +24,7 @@ class Navigation
         // Preview hook (?preview-nav=Program) renders one panel open for QA/screenshots.
         $preview = (string) request()->query('preview-nav', '');
         if ($preview === '1') {
-            $preview = 'Mengenal SABar';
+            $preview = 'Profil';
         }
         foreach ($entries as &$entry) {
             $entry['force_open'] = $preview !== '' && strcasecmp($entry['label'], $preview) === 0;

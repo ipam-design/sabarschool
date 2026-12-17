@@ -12,15 +12,6 @@ return [
     | (never pushing the page); on mobile all entries collapse into one
     | off-canvas drawer with exclusive accordions.
     |
-    | Entry shape:
-    |   label    string      visible label
-    |   path     string|null direct link target (null = button only)
-    |   group    bool        true = top-level section (mega/accordion)
-    |   pattern  string      mega | mega-tabbed | dropdown-2col | dropdown
-    |   hub      array       optional landing link shown on top of the panel
-    |   route    array       alternative to path: [route name, params] resolved by url()
-    |   columns  array       list of { title, links: [{ label, path }] }
-    |
     */
 
     'nav' => [
@@ -31,85 +22,59 @@ return [
         ],
 
         [
-            'label' => 'Mengenal SABar',
+            'label' => 'Profil',
             'path' => '/mengenal',
             'group' => true,
-            'pattern' => 'mega',
-            'hub' => ['label' => 'Mulai dari Selamat Datang', 'path' => '/mengenal/selamat-datang'],
-            'columns' => [
+            'pattern' => 'mega-tabbed',
+            'hub' => ['label' => 'Mengenal Sekolah Alam Baturraden', 'path' => '/mengenal/selamat-datang'],
+            'tabs' => [
                 [
-                    'title' => 'Perkenalan',
+                    'title' => 'Mengenal SABar',
                     'links' => [
                         ['label' => 'Mengenal SABar', 'path' => '/mengenal'],
                         ['label' => 'Selamat Datang', 'path' => '/mengenal/selamat-datang'],
                         ['label' => 'Sekilas SABar', 'path' => '/mengenal/satu-pandangan'],
-                    ],
-                ],
-                [
-                    'title' => 'Sekolah Alam',
-                    'links' => [
                         ['label' => 'Apa Itu Sekolah Alam?', 'path' => '/mengenal/apa-itu-sekolah-alam'],
                         ['label' => 'Mengapa Sekolah Alam?', 'path' => '/mengenal/mengapa-sekolah-alam'],
-                    ],
-                ],
-                [
-                    'title' => 'Perjalanan & Identitas',
-                    'links' => [
                         ['label' => 'Sejarah SABar', 'path' => '/mengenal/perjalanan'],
                         ['label' => 'SABar Hari Ini', 'path' => '/mengenal/sabar-hari-ini'],
                         ['label' => 'Visi, Misi & Nilai', 'path' => '/mengenal/visi-misi-nilai'],
-                    ],
-                ],
-                [
-                    'title' => 'Kelembagaan',
-                    'links' => [
                         ['label' => 'Yayasan & Pengelolaan', 'path' => '/mengenal/yayasan'],
                         ['label' => 'Legalitas & Akreditasi', 'path' => '/mengenal/legalitas'],
                         ['label' => 'SABar dalam Angka', 'path' => '/mengenal/dalam-angka'],
                         ['label' => 'Profil Lulusan', 'path' => '/lulusan'],
                     ],
                 ],
-            ],
-        ],
-
-        [
-            'label' => 'Cara Belajar',
-            'path' => '/cara-belajar/merawat-fitrah',
-            'group' => true,
-            'pattern' => 'mega',
-            'hub' => ['label' => 'Ringkasan Cara Belajar', 'path' => '/cara-belajar/merawat-fitrah'],
-            'columns' => [
                 [
-                    'title' => 'Pendekatan Utama',
+                    'title' => 'Unit & Jenjang',
                     'links' => [
-                        ['label' => 'Merawat Fitrah', 'path' => '/cara-belajar/merawat-fitrah'],
-                        ['label' => 'Setiap Anak Berbeda', 'path' => '/cara-belajar/setiap-anak-berbeda'],
-                        ['label' => 'Wellbeing School', 'path' => '/cara-belajar/wellbeing-school'],
-                        ['label' => 'Discover the Great in You', 'path' => '/cara-belajar/discover-the-great-in-you'],
+                        ['label' => 'Play Group & TK', 'path' => '/unit/tk', 'note' => 'Usia 2–6 tahun'],
+                        ['label' => 'SD Alam Baturraden', 'path' => '/unit/sd', 'note' => 'Kelas 1–6'],
+                        ['label' => 'Sekolah Menengah', 'path' => '/unit/sekolah-menengah', 'note' => 'Paket B & C'],
+                        ['label' => 'Sekolah Kemandirian', 'path' => '/unit/sekolah-kemandirian', 'note' => 'Pendampingan individual'],
+                        ['label' => 'SABar Learning Centre', 'path' => '/unit/sabar-learning-centre', 'note' => 'Cilacap'],
                     ],
                 ],
                 [
-                    'title' => 'Keseharian',
+                    'title' => 'Pendidikan Inklusif',
                     'links' => [
-                        ['label' => 'Sehari Bersama Sobat SABar', 'path' => '/cara-belajar/sehari-bersama-sobat-sabar'],
-                        ['label' => 'Pagi Dimulai dengan Adab', 'path' => '/cara-belajar/pagi-dimulai-dengan-adab'],
-                        ['label' => 'Tidak Selalu di Balik Meja', 'path' => '/cara-belajar/tidak-selalu-di-balik-meja'],
-                        ['label' => 'Belajar dengan Tangan', 'path' => '/cara-belajar/belajar-dengan-tangan'],
-                        ['label' => 'Berkebun', 'path' => '/cara-belajar/berkebun'],
-                        ['label' => 'Bermain Peran', 'path' => '/cara-belajar/bermain-peran'],
+                        ['label' => 'Sekolah untuk Semua', 'path' => '/inklusi'],
+                        ['label' => 'Belajar Bersama', 'path' => '/inklusi/belajar-bersama'],
+                        ['label' => 'SaNGaT SABar', 'path' => '/inklusi/sangat'],
+                        ['label' => 'Pendidikan & Terapi', 'path' => '/inklusi/pendidikan-dan-terapi'],
+                        ['label' => 'Unit Kemandirian', 'path' => '/inklusi/unit-kemandirian'],
+                        ['label' => 'Menuju Kemandirian Bermakna', 'path' => '/inklusi/kemandirian-bermakna'],
                     ],
                 ],
                 [
-                    'title' => 'Kemandirian',
+                    'title' => 'Orang Tua',
                     'links' => [
-                        ['label' => 'Mengurus Diri Sendiri', 'path' => '/cara-belajar/mengurus-diri-sendiri'],
-                        ['label' => 'Piring Tidak Hilang Sendiri', 'path' => '/cara-belajar/piring-tidak-hilang-sendiri'],
-                    ],
-                ],
-                [
-                    'title' => 'Penilaian',
-                    'links' => [
-                        ['label' => 'Lebih dari Nilai Rapor', 'path' => '/cara-belajar/bukan-hanya-nilai-rapor'],
+                        ['label' => 'Peran Orang Tua', 'path' => '/orang-tua'],
+                        ['label' => 'Parent Day', 'path' => '/orang-tua/parent-day'],
+                        ['label' => 'Family Day & Camp', 'path' => '/orang-tua/family-day-dan-family-camp'],
+                        ['label' => 'Progress Report', 'path' => '/orang-tua/progress-report'],
+                        ['label' => 'Sekolah Orang Tua SABar (SOS)', 'path' => '/orang-tua/sekolah-orang-tua'],
+                        ['label' => 'Tapake Ramane', 'path' => '/orang-tua/tapake-ramane'],
                     ],
                 ],
             ],
@@ -119,9 +84,9 @@ return [
             'label' => 'Kurikulum',
             'path' => '/kurikulum/empat-pilar',
             'group' => true,
-            'pattern' => 'mega',
+            'pattern' => 'mega-tabbed',
             'hub' => ['label' => 'Empat Pilar Sekolah Alam', 'path' => '/kurikulum/empat-pilar'],
-            'columns' => [
+            'tabs' => [
                 [
                     'title' => 'Empat Pilar',
                     'links' => [
@@ -134,19 +99,31 @@ return [
                     ],
                 ],
                 [
-                    'title' => "Al-Qur'an",
+                    'title' => "Al-Qur'an & Penilaian",
                     'links' => [
                         ['label' => "Bertumbuh Bersama Al-Qur'an", 'path' => '/kurikulum/bertumbuh-bersama-al-quran'],
                         ['label' => 'Tidak Hanya Menghafal', 'path' => '/kurikulum/tidak-hanya-menghafal'],
                         ['label' => "Target Qur'ani", 'path' => '/kurikulum/target-qurani'],
+                        ['label' => 'Penilaian Tanpa Ranking', 'path' => '/kurikulum/penilaian-dan-progress-report'],
+                        ['label' => 'Profil Lulusan', 'path' => '/lulusan'],
                     ],
                 ],
                 [
-                    'title' => 'Penilaian',
+                    'title' => 'Cara Belajar',
                     'links' => [
-                        ['label' => 'Penilaian Tanpa Ranking', 'path' => '/kurikulum/penilaian-dan-progress-report'],
+                        ['label' => 'Merawat Fitrah', 'path' => '/cara-belajar/merawat-fitrah'],
+                        ['label' => 'Setiap Anak Berbeda', 'path' => '/cara-belajar/setiap-anak-berbeda'],
+                        ['label' => 'Wellbeing School', 'path' => '/cara-belajar/wellbeing-school'],
+                        ['label' => 'Discover the Great in You', 'path' => '/cara-belajar/discover-the-great-in-you'],
+                        ['label' => 'Sehari Bersama Sobat SABar', 'path' => '/cara-belajar/sehari-bersama-sobat-sabar'],
+                        ['label' => 'Pagi Dimulai dengan Adab', 'path' => '/cara-belajar/pagi-dimulai-dengan-adab'],
+                        ['label' => 'Tidak Selalu di Balik Meja', 'path' => '/cara-belajar/tidak-selalu-di-balik-meja'],
+                        ['label' => 'Belajar dengan Tangan', 'path' => '/cara-belajar/belajar-dengan-tangan'],
+                        ['label' => 'Berkebun', 'path' => '/cara-belajar/berkebun'],
+                        ['label' => 'Bermain Peran', 'path' => '/cara-belajar/bermain-peran'],
+                        ['label' => 'Mengurus Diri Sendiri', 'path' => '/cara-belajar/mengurus-diri-sendiri'],
+                        ['label' => 'Lebih dari Nilai Rapor', 'path' => '/cara-belajar/bukan-hanya-nilai-rapor'],
                     ],
-                    'note' => ['label' => 'Profil Lulusan', 'path' => '/lulusan'],
                 ],
             ],
         ],
@@ -213,66 +190,25 @@ return [
         ],
 
         [
-            'label' => 'Pendidikan Inklusif',
-            'path' => '/inklusi',
+            'label' => 'Berita',
+            'path' => '/artikel',
+        ],
+
+        [
+            'label' => 'PPDB',
+            'path' => '/ppdb',
             'group' => true,
             'pattern' => 'dropdown-2col',
-            'hub' => ['label' => 'Sekolah untuk Semua', 'path' => '/inklusi'],
+            'hub' => ['label' => 'Portal PPDB 2026/2027', 'route' => ['ppdb.index']],
             'links' => [
-                ['label' => 'Sekolah untuk Semua', 'path' => '/inklusi'],
-                ['label' => 'Belajar Bersama', 'path' => '/inklusi/belajar-bersama'],
-                ['label' => 'SaNGaT SABar', 'path' => '/inklusi/sangat'],
-                ['label' => 'Pendidikan & Terapi', 'path' => '/inklusi/pendidikan-dan-terapi'],
-                ['label' => 'Unit Kemandirian', 'path' => '/inklusi/unit-kemandirian'],
-                ['label' => 'Menuju Kemandirian Bermakna', 'path' => '/inklusi/kemandirian-bermakna'],
-            ],
-        ],
-
-        [
-            'label' => 'Unit & Jenjang',
-            'path' => '/unit/tk',
-            'group' => true,
-            'pattern' => 'dropdown',
-            'hub' => ['label' => 'Pilih Jenjang Anak', 'path' => '/unit/tk'],
-            'links' => [
-                ['label' => 'Play Group & TK', 'path' => '/unit/tk', 'note' => 'Usia 2–6 tahun'],
-                ['label' => 'SD Alam Baturraden', 'path' => '/unit/sd', 'note' => 'Kelas 1–6'],
-                ['label' => 'Sekolah Menengah', 'path' => '/unit/sekolah-menengah', 'note' => 'Paket B & C'],
-                ['label' => 'Sekolah Kemandirian', 'path' => '/unit/sekolah-kemandirian', 'note' => 'Pendampingan individual'],
-                ['label' => 'SABar Learning Centre', 'path' => '/unit/sabar-learning-centre', 'note' => 'Cilacap'],
-            ],
-        ],
-
-        [
-            'label' => 'Orang Tua & SPMB',
-            'path' => '/spmb/faq',
-            'group' => true,
-            'pattern' => 'mega',
-            'hub' => ['label' => 'Jadwalkan Kunjungan', 'route' => ['spmb.kunjungan']],
-            'columns' => [
-                [
-                    'title' => 'SPMB',
-                    'links' => [
-                        ['label' => 'Portal PPDB 2026/2027', 'route' => ['ppdb.index']],
-                        ['label' => 'Daftar Online PPDB', 'route' => ['ppdb.create']],
-                        ['label' => 'Cek Status PPDB', 'route' => ['ppdb.status']],
-                        ['label' => 'Biaya Sekolah', 'path' => '/spmb/biaya'],
-                        ['label' => 'Tanya Jawab', 'path' => '/spmb/faq'],
-                        ['label' => 'Murid Pindahan', 'path' => '/spmb/murid-pindahan'],
-                        ['label' => 'Jadwalkan Kunjungan', 'route' => ['spmb.kunjungan']],
-                    ],
-                ],
-                [
-                    'title' => 'Peran Orang Tua',
-                    'links' => [
-                        ['label' => 'Peran Orang Tua', 'path' => '/orang-tua'],
-                        ['label' => 'Parent Day', 'path' => '/orang-tua/parent-day'],
-                        ['label' => 'Family Day & Camp', 'path' => '/orang-tua/family-day-dan-family-camp'],
-                        ['label' => 'Progress Report', 'path' => '/orang-tua/progress-report'],
-                        ['label' => 'Sekolah Orang Tua SABar (SOS)', 'path' => '/orang-tua/sekolah-orang-tua'],
-                        ['label' => 'Tapake Ramane', 'path' => '/orang-tua/tapake-ramane'],
-                    ],
-                ],
+                ['label' => 'Daftar Online PPDB', 'route' => ['ppdb.create']],
+                ['label' => 'Cek Status PPDB', 'route' => ['ppdb.status']],
+                ['label' => 'Persyaratan Pendaftaran', 'path' => '/requirements'],
+                ['label' => 'Biaya Sekolah', 'path' => '/spmb/biaya'],
+                ['label' => 'Tanya Jawab (FAQ)', 'path' => '/spmb/faq'],
+                ['label' => 'Murid Pindahan', 'path' => '/spmb/murid-pindahan'],
+                ['label' => 'Jadwalkan Kunjungan', 'route' => ['spmb.kunjungan']],
+                ['label' => 'Hubungi Kami', 'path' => '/contact'],
             ],
         ],
 
