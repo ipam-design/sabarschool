@@ -139,20 +139,101 @@ class ScrapeArticleRepository
         $wordCount = str_word_count(strip_tags($body));
         $readingMinutes = max(1, (int) ceil($wordCount / 200));
 
+        $body = $this->normalizeMarkdownImages($body);
+        $image = $this->normalizeImageUrl((string) ($meta['image'] ?? ''));
+        $imageAlt = trim((string) ($meta['image_alt'] ?? $headline));
+        $type = (string) ($meta['type'] ?? 'Artikel');
+
         return [
             'slug' => pathinfo($filePath, PATHINFO_FILENAME),
             'path' => $path,
             'url' => '/' . $path,
             'title' => (string) ($meta['title'] ?? $headline),
             'headline' => $headline,
-            'type' => (string) ($meta['type'] ?? 'Artikel'),
+            'type' => $type,
             'status' => (string) ($meta['status'] ?? ''),
             'rewritten' => (string) ($meta['rewritten'] ?? ''),
             'source_url' => $sourceUrl,
+            'image' => $image !== '' ? $image : null,
+            'thumbnail' => $image !== '' ? $image : $this->fallbackThumbnail($type, $path),
+            'image_alt' => $imageAlt,
             'excerpt' => $this->extractExcerpt($body),
             'reading_minutes' => $readingMinutes,
             'html' => $this->markdown->convert($body)->getContent(),
         ];
+    }
+
+    private function fallbackThumbnail(string $type, string $path): string
+    {
+        $pool = match (strtolower($type)) {
+            'cara-belajar' => [
+                '/assets/drive/1RQcAnv6LqPkZdJVqZTtJMHyb63pGE5_O.jpg',
+                '/assets/drive/1I-omZtnX3sXyVqMNyS3VzlsEY1K1qDeu.jpg',
+                '/assets/drive/19kOKvmDONLK6o0ePYOTD7xyonCthW-Cv.jpg',
+            ],
+            'kurikulum' => [
+                '/assets/drive/1WQSdsEfuJGKLJ7ZXNU_it53NLSYQxadl.jpg',
+                '/assets/drive/1-aDXnSUMdQojosTmN0PN2kfMUfkCqKJT.jpg',
+                '/assets/drive/1e1Z7ZsSb00vZ4J1CQFxbi_ahs76Fqtak.jpg',
+            ],
+            'unit & jenjang' => [
+                '/assets/drive/1M8YKaswz2msbn7Onl_5RkJ6jYF1vzUFl.jpg',
+                '/assets/drive/1repEfl8L90Fg6RTj2j59Ri_BfcjZi7q4.jpg',
+            ],
+            'wali murid & ppdb' => [
+                '/assets/news/article-06.jpg',
+                '/assets/news/article-10.jpg',
+            ],
+            'mengenal' => [
+                '/assets/drive/1aVbKIOH-q1QYcz40sW0-mqbZkpIP4DQl.jpg',
+                '/assets/news/featured.jpg',
+            ],
+            default => [
+                '/assets/news/article-01.jpg',
+                '/assets/news/article-02.jpg',
+                '/assets/news/article-04.jpg',
+                '/assets/news/article-07.jpg',
+            ],
+        };
+
+        return $pool[abs(crc32($path)) % count($pool)];
+    }
+
+    private function normalizeMarkdownImages(string $markdown): string
+    {
+        return preg_replace_callback(
+            '/!\[([^\]]*)\]\(([^)\s]+)\)/',
+            fn (array $m) => '![' . $m[1] . '](' . $this->normalizeImageUrl($m[2]) . ')',
+            $markdown
+        ) ?? $markdown;
+    }
+
+    private function normalizeImageUrl(string $url): string
+    {
+        $url = trim($url);
+        if ($url === '') {
+            return '';
+        }
+
+        $driveId = null;
+        if (preg_match('~^https?://drive\.google\.com/file/d/([A-Za-z0-9_-]+)~', $url, $m)) {
+            $driveId = $m[1];
+        } elseif (preg_match('~^https?://drive\.google\.com/(?:open|uc|thumbnail)\?(?:[^#]*&)?id=([A-Za-z0-9_-]+)~', $url, $m)) {
+            $driveId = $m[1];
+        } elseif (preg_match('~^https?://lh3\.googleusercontent\.com/d/([A-Za-z0-9_-]+)~', $url, $m)) {
+            $driveId = $m[1];
+        }
+
+        if ($driveId !== null) {
+            $localRelative = 'assets/drive/' . $driveId . '.jpg';
+            if (is_file(public_path($localRelative))) {
+                return '/' . $localRelative;
+            }
+
+            return 'https://lh3.googleusercontent.com/d/' . $driveId . '=w1200';
+        }
+
+        return $url;
     }
 
     private function extractExcerpt(string $markdownBody): string
@@ -161,7 +242,7 @@ class ScrapeArticleRepository
 
         foreach ($lines as $block) {
             $trimmed = trim($block);
-            if ($trimmed === '' || str_starts_with($trimmed, '#') || str_starts_with($trimmed, '|') || str_starts_with($trimmed, '>')) {
+            if ($trimmed === '' || str_starts_with($trimmed, '#') || str_starts_with($trimmed, '|') || str_starts_with($trimmed, '>') || str_starts_with($trimmed, '![')) {
                 continue;
             }
             // Skip standalone CTA link blocks like "[Jadwalkan Kunjungan](/spmb/kunjungan)"

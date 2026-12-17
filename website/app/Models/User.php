@@ -7,6 +7,7 @@ use Database\Factories\UserFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Hidden;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Contracts\Auth\CanResetPassword;
 use Illuminate\Auth\Passwords\CanResetPassword as CanResetPasswordTrait;
@@ -37,5 +38,10 @@ class User extends Authenticatable implements CanResetPassword
             'password' => 'hashed',
             'is_admin' => 'boolean',
         ];
+    }
+
+    public function ppdbRegistrations(): HasMany
+    {
+        return $this->hasMany(PpdbRegistration::class);
     }
 }

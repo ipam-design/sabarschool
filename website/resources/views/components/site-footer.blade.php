@@ -1,9 +1,8 @@
 <footer id="footer" data-spec-id="section-10">
   <div class="footer-grid" data-spec-id="footer-links-and-contact-groups-16">
     <div class="footer-brand">
-      <a class="brand" href="{{ route('home') }}">
-        <img class="brand-logo" src="{{ asset('assets/sabar-logo.jpg') }}" alt="" width="36" height="36">
-        <span class="brand-text">SABar<span>.</span></span>
+      <a class="footer-brand-pill" href="{{ route('home') }}" aria-label="Beranda Sekolah Alam Baturraden">
+        <img class="footer-brand-logo" src="{{ asset('assets/logo-sabar-official.png') }}" alt="Sekolah Alam Baturraden" width="148" height="74">
       </a>
       <p>Sekolah Alam Baturraden — tumbuh bersama alam, berakhlak, dan mandiri.</p>
       <address>

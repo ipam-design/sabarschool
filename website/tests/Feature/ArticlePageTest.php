@@ -57,6 +57,19 @@ class ArticlePageTest extends TestCase
             ->assertOk();
     }
 
+    public function test_article_renders_featured_and_inline_google_drive_images(): void
+    {
+        $this->get('/cara-belajar/berkebun')
+            ->assertOk()
+            ->assertSee('wp-featured-image')
+            ->assertSee('/assets/drive/1RQcAnv6LqPkZdJVqZTtJMHyb63pGE5_O.jpg', false)
+            ->assertSee('/assets/drive/1lCYtqbD58QlC0nP7FXsc3zrWTUjEQiwa.jpg', false);
+
+        $this->get('/artikel')
+            ->assertOk()
+            ->assertSee('wp-card-thumb');
+    }
+
     public function test_unknown_article_path_returns_404(): void
     {
         $this->get('/halaman-yang-tidak-ada-sama-sekali')

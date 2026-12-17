@@ -18,8 +18,10 @@
   background: var(--color-coral);
 }
 .requirements-page .requirements-content {
+  max-width: 1248px;
+  margin: 0 auto;
   min-height: 0;
-  padding: 48px 56px 64px;
+  padding: 40px 24px 60px;
 }
 .requirements-intro {
   font: 700 20px/1.45 Arial, sans-serif;

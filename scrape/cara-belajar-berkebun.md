@@ -5,6 +5,8 @@ type: "cara-belajar"
 status: "needs_human_rewrite"
 rewritten: "2026-12-03"
 rewriter: "muse-spark-1.3"
+image: "https://lh3.googleusercontent.com/d/1RQcAnv6LqPkZdJVqZTtJMHyb63pGE5_O=w1200"
+image_alt: "Kegiatan berkebun dan pengamatan tanaman di Green Lab SABar"
 ---
 # Berkebun: Ruang Belajar yang Hidup di SABar
 
@@ -15,6 +17,8 @@ Menaruh biji kacang hijau di atas kapas lembap ternyata membuka banyak pelajaran
 [Jadwalkan Kunjungan](/spmb/kunjungan)
 
 ## Awal Semester: Alat, Tanah, dan Benih
+
+![Siswa mengamati dan merawat tanaman di area Green Lab Sekolah Alam Baturraden](https://lh3.googleusercontent.com/d/1lCYtqbD58QlC0nP7FXsc3zrWTUjEQiwa=w1200)
 
 Kegiatan farming di TK Alam Baturraden berangkat dari perkara paling sederhana. Di pekan-pekan pembuka tahun ajaran, Sobat Kecil dari Mercury Class dan Venus Class dikenalkan pada perkakas berkebun serta raised bed, yaitu bedengan tanam yang tingginya disesuaikan dengan tubuh anak. Mereka menghafal nama setiap alat, mencoba cara memegangnya, dan belajar pula mengembalikannya ke tempat semula dalam keadaan rapi. Pekan sesudahnya, giliran tanah dan air yang mereka kenali, lalu "Benih Ajaib": biji jagung atau kacang hijau yang diletakkan di kapas basah dan dipantau setiap hari.
 

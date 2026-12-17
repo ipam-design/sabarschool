@@ -1,39 +1,75 @@
 @extends('layouts.app')
 
 @section('hero')
-  <div class="hero-grid">
-    <div class="hero-heading" id="top">
-      <p class="hero-eyebrow">Sekolah Alam Baturraden (SABar)</p>
-      <h1>Tumbuh Bersama Alam, Berakhlak &amp; Mandiri<sup>◦</sup></h1>
-      <p class="tagline">Biarkan anak menjadi sutradara sekaligus pelaku dalam proses belajarnya</p>
+  <div class="hero-grid hero-pmb-grid">
+    <div class="hero-heading hero-pmb-copy" id="top">
+      <div class="hero-official-brand">
+        <img src="{{ asset('assets/logo-sabar-official.png') }}" alt="Logo Resmi Sekolah Alam Baturraden" width="128" height="64">
+      </div>
+      <h1>Sekolah Alam<br>Baturraden</h1>
+      <p class="hero-subhead">TK, SD dan Sekolah Kemandirian</p>
+      <p class="hero-copy">SABAR School adalah sekolah berwawasan islami yang menginspirasi sistem pendidikan berkualitas melalui pengalaman langsung bersama alam.</p>
       <div class="hero-cta-group">
-        <a class="pill" href="{{ route('articles.index') }}" data-spec-id="get-started-action-02">Jelajahi Artikel <span>›</span></a>
-        <a class="pill-secondary" href="{{ route('spmb.kunjungan') }}">Jadwalkan Kunjungan</a>
+        <a class="pill" href="{{ route('ppdb.create') }}" data-spec-id="get-started-action-02">Daftar PMB 2026/2027 <span>›</span></a>
+        <a class="pill-secondary" href="#programs">Lihat Program</a>
       </div>
+      <p class="hero-live-status">
+        <span class="hero-live-dot" aria-hidden="true"></span>
+        Pendaftaran 2026/2027 sedang dibuka
+      </p>
     </div>
 
-    <div class="hero-portraits" data-spec-id="hero-child-portrait-pair-04">
-      <img class="hero-girl hero-photo-card" src="{{ asset('assets/news/article-10.jpg') }}" alt="Rutinitas welcoming pagi siswa Sekolah Alam Baturraden" width="220" height="240">
-      <img class="hero-boy hero-photo-card" src="{{ asset('assets/news/article-09.jpg') }}" alt="Siswa mempresentasikan proyek sains di Sekolah Alam Baturraden" width="220" height="240">
-    </div>
-
-    <div class="hero-summary">
-      <p class="hero-copy">Bukan sekadar teori di balik meja, siswa mengalami langsung eksperimen, berkebun, proyek kewirausahaan, dan pembelajaran berbasis alam.</p>
-      <div class="statistics" data-spec-id="hero-student-program-statistics-03">
-        <div class="stat students">
-          <span class="stat-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-          </span>
-          <div><strong>4 Pilar</strong><p>Akhlak, Logika,<br>Kepemimpinan &amp; Bisnis</p></div>
+    <aside class="pmb-card" aria-label="Ringkasan PMB 2026/2027" data-spec-id="hero-student-program-statistics-03">
+      <div class="pmb-card-head">
+        <div>
+          <h2>PMB 2026/2027</h2>
+          <p>Sekolah Islam · TK, SD &amp; Kemandirian · Bahasa Indonesia &amp; English</p>
         </div>
-        <div class="stat programs">
-          <span class="stat-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-          </span>
-          <div><strong>81+</strong><p>Artikel panduan &amp;<br>cerita praktik belajar</p></div>
-        </div>
+        <span class="pmb-badge-open">Dibuka</span>
       </div>
-    </div>
+
+      <p class="pmb-date-row">
+        <span aria-hidden="true">📅</span>
+        <span>1 Nov 2026 – 28 Feb 2027</span>
+      </p>
+
+      <div class="pmb-unit-list">
+        <a class="pmb-unit-row" href="{{ route('ppdb.index', ['jenjang' => 'tk']) }}">
+          <span class="pmb-unit-logo">
+            <img src="{{ asset('assets/logo-tk-alam.png') }}" alt="Logo TK Alam Baturraden" width="52" height="32">
+          </span>
+          <span class="pmb-unit-info">
+            <strong>Play Group &amp; TK Alam</strong>
+            <small>Usia 3,5 – 6 thn · Mercury &amp; Venus Class</small>
+          </span>
+          <span class="pmb-unit-arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="pmb-unit-row" href="{{ route('ppdb.index', ['jenjang' => 'sd']) }}">
+          <span class="pmb-unit-logo">
+            <img src="{{ asset('assets/logo-sd-alam.png') }}" alt="Logo SD Alam Baturraden" width="52" height="32">
+          </span>
+          <span class="pmb-unit-info">
+            <strong>Sekolah Dasar</strong>
+            <small>Kelas 1 sampai 6 · 4 Pilar Kurikulum</small>
+          </span>
+          <span class="pmb-unit-arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="pmb-unit-row" href="{{ route('ppdb.index', ['jenjang' => 'sm']) }}">
+          <span class="pmb-unit-logo">
+            <img src="{{ asset('assets/logo-pkbm-alam.png') }}" alt="Logo PKBM Alam Purwokerto" width="56" height="26">
+          </span>
+          <span class="pmb-unit-info">
+            <strong>Sekolah Menengah &amp; Kemandirian</strong>
+            <small>Setara SMP/SMA · PKBM Alam Purwokerto</small>
+          </span>
+          <span class="pmb-unit-arrow" aria-hidden="true">›</span>
+        </a>
+      </div>
+
+      <a class="pmb-card-footer-link" href="{{ route('ppdb.index') }}">
+        Lihat alur dan persyaratan <span>→</span>
+      </a>
+    </aside>
   </div>
 @endsection
 
@@ -80,10 +116,22 @@
   </section>
   <section class="resources-gallery" data-spec-id="section-04" aria-label="Galeri kegiatan belajar SABar">
     <div class="book-gallery" data-spec-id="four-resource-book-covers-08">
-      <figure><img src="{{ asset('assets/news/article-07.jpg') }}" alt="Festival Literasi SABar" width="240" height="300" loading="lazy"></figure>
-      <figure><img src="{{ asset('assets/news/article-01.jpg') }}" alt="Proyek Sains Siswa SABar" width="240" height="300" loading="lazy"></figure>
-      <figure class="featured"><img src="{{ asset('assets/news/article-04.jpg') }}" alt="Kegiatan Market Day SABar" width="240" height="300" loading="lazy"></figure>
-      <figure><img src="{{ asset('assets/news/article-03.jpg') }}" alt="Edukasi Pengelolaan Sampah SABar" width="240" height="300" loading="lazy"></figure>
+      <figure>
+        <img src="{{ asset('assets/news/article-07.jpg') }}" alt="Festival Literasi SABar" width="240" height="300" loading="lazy">
+        <figcaption>Festival Literasi</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ asset('assets/news/article-01.jpg') }}" alt="Proyek Sains Siswa SABar" width="240" height="300" loading="lazy">
+        <figcaption>Proyek Sains Alam</figcaption>
+      </figure>
+      <figure class="featured">
+        <img src="{{ asset('assets/news/article-04.jpg') }}" alt="Kegiatan Market Day SABar" width="240" height="300" loading="lazy">
+        <figcaption>Market Day Siswa</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ asset('assets/news/article-03.jpg') }}" alt="Edukasi Pengelolaan Sampah SABar" width="240" height="300" loading="lazy">
+        <figcaption>Peduli Lingkungan</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -96,12 +144,12 @@
         <li>Memahami konsep kompleks lewat praktik langsung</li>
       </ul>
     </div>
-    <img class="skateboard classroom-photo" data-spec-id="skateboard-child-illustration-composition-10" src="{{ asset('assets/news/article-02.jpg') }}" alt="Kegiatan belajar kolaboratif bersama fasilitator SABar" width="420" height="280" loading="lazy">
+    <img class="skateboard classroom-photo" data-spec-id="skateboard-child-illustration-composition-10" src="{{ asset('assets/drive/1lCYtqbD58QlC0nP7FXsc3zrWTUjEQiwa.jpg') }}" alt="Kegiatan belajar kolaboratif bersama fasilitator SABar" width="640" height="400" loading="lazy">
   </section>
 
   <section class="quiz" data-spec-id="section-06">
     <div class="quiz-panel" data-spec-id="online-quiz-promotion-banner-11">
-      <img src="{{ asset('assets/news/featured.jpg') }}" alt="Kegiatan siswa dan komunitas Sekolah Alam Baturraden" width="480" height="320" loading="lazy">
+      <img src="{{ asset('assets/drive/1WQSdsEfuJGKLJ7ZXNU_it53NLSYQxadl.jpg') }}" alt="Kegiatan siswa dan komunitas Sekolah Alam Baturraden" width="640" height="360" loading="lazy">
       <div class="quiz-copy">
         <h2>Jelajahi 81+ Artikel &amp; Panduan Orang Tua</h2>
         <p>Temukan penjelasan lengkap seputar cara belajar, kurikulum, unit jenjang, program inklusi, hingga informasi biaya dan PPDB SABar.</p>
@@ -116,40 +164,6 @@
       <span class="badge trophy" aria-hidden="true">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
       </span>
-    </div>
-  </section>
-
-  <section class="spotlight" id="students" data-spec-id="section-07">
-    <div class="spotlight-heading">
-      <h2>Topik Populer<br>SABar</h2>
-      <span class="rule"></span>
-      <a class="pill" href="{{ route('articles.index') }}" data-spec-id="see-all-action-12">Lihat Semua <span>›</span></a>
-    </div>
-    <div class="profiles" id="profiles" data-spec-id="student-profile-trio-13">
-      <article class="profile">
-        <img class="topic-icon-img" src="{{ asset('assets/icons/icon-eksperimen.jpg') }}" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h3><a href="{{ route('articles.index', ['type' => 'cara-belajar']) }}">Cara Belajar</a></h3>
-          <p>Topik <b>13 artikel</b></p>
-          <p>Fokus <b>Praktik &amp; Fitrah</b></p>
-        </div>
-      </article>
-      <article class="profile">
-        <img class="topic-icon-img" src="{{ asset('assets/icons/icon-kurikulum.jpg') }}" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h3><a href="{{ route('articles.index', ['type' => 'Kurikulum']) }}">Kurikulum</a></h3>
-          <p>Topik <b>10 artikel</b></p>
-          <p>Fokus <b>4 Pilar &amp; Al-Qur'an</b></p>
-        </div>
-      </article>
-      <article class="profile">
-        <img class="topic-icon-img" src="{{ asset('assets/icons/icon-inklusi.jpg') }}" alt="" width="72" height="72" loading="lazy">
-        <div>
-          <h3><a href="{{ route('articles.index', ['type' => 'Wali murid & PPDB']) }}">Wali Murid &amp; PPDB</a></h3>
-          <p>Topik <b>9 artikel</b></p>
-          <p>Fokus <b>Biaya &amp; Kunjungan</b></p>
-        </div>
-      </article>
     </div>
   </section>
 

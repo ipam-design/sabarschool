@@ -1,8 +1,11 @@
 @php($nav = \App\Support\Navigation::main())
 <header class="site-header" data-spec-id="site-brand-and-navigation-01" data-nav>
   <a class="brand" href="{{ url('/') }}" aria-label="Beranda SABar">
-    <img class="brand-logo" src="{{ asset('assets/sabar-logo.jpg') }}" alt="" width="34" height="34">
-    <span class="brand-text">SABar<span>.</span></span>
+    <img class="brand-logo" src="{{ asset('assets/logo-sabar-mark.png') }}" alt="" width="40" height="40">
+    <span class="brand-stack">
+      <span class="brand-text">SABAR</span>
+      <span class="brand-sub">Wellbeing school</span>
+    </span>
   </a>
 
   <nav id="primary-nav" class="site-nav" aria-label="Navigasi utama" data-nav-root>
@@ -140,7 +143,19 @@
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
       </span>
     </button>
-    <a class="header-cta" href="{{ url('/spmb/kunjungan') }}">Kunjungan</a>
+    @if (session()->has('ppdb_account_id'))
+      <a class="header-cta" href="{{ route('ppdb.account') }}">Akun saya</a>
+      <form method="post" action="{{ route('ppdb.logout') }}" style="display:inline">
+        @csrf
+        <button type="submit" class="header-cta">Keluar</button>
+      </form>
+    @elseif (request()->routeIs('ppdb.*'))
+      <a class="header-cta" href="{{ route('ppdb.login') }}">Masuk</a>
+      <a class="header-cta-primary" href="{{ route('ppdb.account.register') }}">Daftar Sekarang</a>
+    @else
+      <a class="header-cta" href="{{ route('ppdb.login') }}">Masuk</a>
+      <a class="header-cta-primary" href="{{ route('ppdb.create') }}">Daftar Sekarang</a>
+    @endif
     <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Buka menu navigasi" data-drawer-open>
       <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
       <span class="nav-toggle-label">Menu</span>

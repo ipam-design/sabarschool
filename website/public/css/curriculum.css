@@ -1,5 +1,5 @@
 /* Curriculum-specific layout; header & footer are unified in app.css. */
-.curriculum-content { padding: 48px 56px 64px; font: 15px/1.65 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; }
+.curriculum-content { max-width: 1248px; margin: 0 auto; padding: 40px 24px 60px; font: 15px/1.65 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; }
 .curriculum-intro { display: grid; grid-template-columns: minmax(260px, 380px) minmax(0, 1fr); align-items: center; gap: 45px; background: var(--color-surface-light); padding: 28px; min-height: 247px; border-radius: 18px; border: 1px solid var(--color-border-subtle); }
 .curriculum-intro-image { border: 1px solid var(--color-primary); border-radius: 14px; padding: 12px; background: var(--color-framing); }
 .curriculum-intro-image img { display: block; width: 100%; height: 210px; object-fit: cover; border-radius: 10px; }

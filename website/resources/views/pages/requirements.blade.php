@@ -29,7 +29,7 @@
           <li>Melunasi biaya pendaftaran dan administrasi yang telah ditentukan.</li>
           <li>Mengikuti rangkaian observasi / wawancara yang dijadwalkan bersama orang tua dan calon siswa.</li>
         </ul>
-        <img class="requirements-image" src="{{ asset('assets/requirements/admission-cartoon-temporary.png') }}" width="930" height="462" alt="Ilustrasi sementara: calon siswa dan pendamping mengisi dokumen pendaftaran sekolah">
+        <img class="requirements-image" src="{{ asset('assets/drive/19kOKvmDONLK6o0ePYOTD7xyonCthW-Cv.jpg') }}" width="2400" height="1344" alt="Kegiatan observasi dan belajar siswa Sekolah Alam Baturraden">
       </div>
     </div>
 

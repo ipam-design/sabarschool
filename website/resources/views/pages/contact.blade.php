@@ -73,7 +73,7 @@
         @if ($contact->maps_url)
           <iframe class="contact-map" src="{{ $contact->maps_url }}" title="Peta lokasi sekolah" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         @endif
-        <img class="contact-illustration" src="{{ asset('assets/contact/contact-cartoon-temporary.png') }}" width="850" height="402" alt="Ilustrasi sementara bertema komunikasi: ponsel, percakapan, dan simbol panggilan">
+        <img class="contact-illustration" src="{{ asset('assets/drive/1I-omZtnX3sXyVqMNyS3VzlsEY1K1qDeu.jpg') }}" width="2400" height="1344" alt="Suasana kegiatan belajar di Sekolah Alam Baturraden">
       </div>
     </div>
   </section>

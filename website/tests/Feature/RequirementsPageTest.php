@@ -14,6 +14,6 @@ class RequirementsPageTest extends TestCase
             ->assertSee('Berikut adalah persyaratan pendaftaran')
             ->assertSee('Berusia minimal 6 tahun')
             ->assertSee('Mengikuti rangkaian observasi / wawancara')
-            ->assertSee('assets/requirements/admission-cartoon-temporary.png');
+            ->assertSee('assets/drive/19kOKvmDONLK6o0ePYOTD7xyonCthW-Cv.jpg');
     }
 }

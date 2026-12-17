@@ -5,6 +5,8 @@ type: "Unit & Jenjang"
 status: "needs_review"
 rewritten: "2026-12-03"
 rewriter: "muse-spark-1.3"
+image: "https://lh3.googleusercontent.com/d/1M8YKaswz2msbn7Onl_5RkJ6jYF1vzUFl=w1200"
+image_alt: "Kegiatan siswa Play Group dan TK Alam Baturraden"
 ---
 # Play Group & TK Alam Baturraden
 
@@ -13,6 +15,8 @@ Masa kanak-kanak awal adalah waktu untuk bermain, mencoba banyak hal, dan berlat
 Situs unit bisa dibuka di [TK Alam Baturraden](https://tk-alam-baturraden.asis.id), dan Ayah Bunda juga dapat [menjadwalkan kunjungan](/spmb/kunjungan).
 
 ## Dua Kelas dengan Nama Planet
+
+![Eksplorasi alam dan aktivitas luar ruang Sobat Kecil TK Alam Baturraden](https://lh3.googleusercontent.com/d/1e1Z7ZsSb00vZ4J1CQFxbi_ahs76Fqtak=w1200)
 
 Unit ini adalah gerbang pertama SABar School bagi anak usia dini. Ada dua kelas, keduanya dinamai planet yang paling dekat dengan matahari: Mercury Class untuk TK A dan Venus Class untuk TK B. Anak kelompok bermain yang berusia sekitar tiga setengah tahun belajar bersama Mercury Class, jadi peserta termuda punya kakak kelas untuk ditiru.
 

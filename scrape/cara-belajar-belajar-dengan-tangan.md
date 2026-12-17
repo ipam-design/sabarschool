@@ -5,6 +5,8 @@ type: "cara-belajar"
 status: "needs_human_rewrite"
 rewritten: "2026-12-03"
 rewriter: "muse-spark-1.3"
+image: "https://lh3.googleusercontent.com/d/1I-omZtnX3sXyVqMNyS3VzlsEY1K1qDeu=w1200"
+image_alt: "Siswa belajar langsung dengan praktik tangan di Sekolah Alam Baturraden"
 ---
 # Belajar lewat Pengalaman: Tangan, Tubuh, dan Rasa Ingin Tahu
 
@@ -15,6 +17,8 @@ Bagi anak usia dini, dunia dipahami melalui jari yang menyentuh, lidah yang menc
 [Jadwalkan Kunjungan](/spmb/kunjungan)
 
 ## Tangan Sibuk, Pikiran Bekerja
+
+![Aktivitas belajar praktik langsung siswa Sekolah Alam Baturraden](https://lh3.googleusercontent.com/d/161KCHtixZAhDkcOGARFm4TlJPdB95ZUy=w1200)
 
 Di tengah lingkaran diletakkan sebuah kotak tertutup. Bergiliran anak menyelipkan tangan, meraba isinya, lalu menebak dengan bersemangat: sikat, batu, atau benda lain. Di sisi lain tersedia teropong untuk menyimak bisikan, mangkuk berisi bumbu dapur untuk diendus, serta gelas minuman aneka rasa untuk dicoba. Demikianlah pekan panca indra dijalani Sobat Kecil di Mercury Class dan Venus Class. Tidak ada tulisan "lima indra manusia" di papan tulis; kelima indra itu langsung dipakai.
 

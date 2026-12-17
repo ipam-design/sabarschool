@@ -23,16 +23,16 @@
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  min-height: 44px;
-  padding: 10px 8px;
+  gap: 4px;
+  min-height: 38px;
+  padding: 8px 6px;
   border: 0;
   background: none;
-  border-radius: 10px;
+  border-radius: 8px;
   color: var(--color-ink);
   font: inherit;
   font-weight: 600;
-  font-size: 13.5px;
+  font-size: 12.5px;
   white-space: nowrap;
   cursor: pointer;
   transition: color .2s ease, background-color .2s ease;
@@ -387,15 +387,15 @@
 }
 
 /* Drawer + panels are mobile/desktop exclusive */
-@media (min-width: 961px) {
+@media (min-width: 1181px) {
   .nav-drawer, .nav-scrim { display: none !important; }
 }
-@media (max-width: 1279px) and (min-width: 961px) {
-  .nav-link { font-size: 12.5px; padding: 10px 6px; }
-  .nav-chevron { width: 7px; height: 7px; }
+@media (max-width: 1280px) and (min-width: 1181px) {
+  .nav-link { font-size: 12px; padding: 8px 5px; }
+  .nav-chevron { width: 6px; height: 6px; }
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1180px) {
   .nav-panel { display: none !important; }
   .nav-list { display: none; }
   .nav-toggle { display: inline-flex; }
