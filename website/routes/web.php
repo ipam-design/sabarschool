@@ -4,6 +4,7 @@ use App\Http\Controllers\AdminAuthController;
 use App\Http\Controllers\AdminNewsController;
 use App\Http\Controllers\AdminContactController;
 use App\Http\Controllers\AdminCurriculumController;
+use App\Http\Controllers\AdminApplicantController;
 use App\Http\Controllers\CurriculumController;
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\ArticleController;
@@ -31,7 +32,8 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::get('kurikulum', [AdminCurriculumController::class, 'edit'])->name('curriculum');
         Route::put('kurikulum', [AdminCurriculumController::class, 'update'])->name('curriculum.update');
         Route::view('pengaturan-ppdb', 'pages.admin')->name('settings');
-        Route::view('data-pendaftar', 'pages.admin')->name('applicants');
+        Route::get('data-pendaftar', [AdminApplicantController::class, 'index'])->name('applicants');
+        Route::get('data-pendaftar/export', [AdminApplicantController::class, 'export'])->name('applicants.export');
         Route::view('persyaratan-dokumen', 'pages.admin')->name('documents');
         Route::get('kontak-sekolah', [AdminContactController::class, 'edit'])->name('contacts');
         Route::put('kontak-sekolah', [AdminContactController::class, 'update'])->name('contacts.update');

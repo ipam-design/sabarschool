@@ -7,7 +7,7 @@
       </a>
       <p>Sekolah Alam Baturraden — tumbuh bersama alam, berakhlak, dan mandiri.</p>
       <address>
-        <a href="mailto:supports@edukids.com">✉ supports@edukids.com</a>
+        <a href="mailto:supports@sabar.sch.ac.id">✉ supports@sabar.sch.ac.id</a>
         <a href="tel:2705550117">☏ (270) 555-0117</a>
       </address>
     </div>

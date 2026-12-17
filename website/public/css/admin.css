@@ -69,6 +69,7 @@ body.admin-body { margin: 0; background: var(--color-surround); color: var(--col
  .admin-content { width:100%; margin-left:0; padding:18px 18px 0; }
  .admin-footer { margin-left:-18px; margin-right:-18px; padding-left:18px; padding-right:18px; }
  .admin-user small { display:none; }
+ .admin-applicants-toolbar { align-items:stretch; flex-direction:column; }.admin-applicant-search { width:100%; }.admin-filter select, .admin-filter-submit, .admin-export-button { width:100%; justify-content:center; }.admin-export-or { display:none; }.admin-applicants-table { min-width:0; }.admin-applicants-table thead { display:none; }.admin-applicants-table, .admin-applicants-table tbody, .admin-applicants-table tr, .admin-applicants-table td { display:block; width:100%; }.admin-applicants-table tr { padding:12px 16px; border-bottom:1px solid var(--color-border-subtle); }.admin-applicants-table td { display:flex; justify-content:space-between; gap:16px; padding:7px 0; border:0; }.admin-applicants-table td::before { content:attr(data-label); color:var(--color-muted-candidate); font-weight:600; }.admin-applicants-pagination { align-items:flex-start; flex-direction:column; gap:12px; padding:14px 16px; }
  .admin-curriculum-toolbar { align-items:stretch; flex-direction:column; }.admin-curriculum-actions { justify-content:stretch; }.admin-curriculum-actions > * { flex:1; }
  .admin-contact-grid--two, .admin-contact-grid--three { grid-template-columns:1fr; }
  .admin-contact-card { padding:18px 16px; }
@@ -87,6 +88,15 @@ body.admin-body { margin: 0; background: var(--color-surround); color: var(--col
  .admin-news-table .news-actions::before { margin-right:auto; }
  .admin-news-pagination { align-items:flex-start; flex-direction:column; padding:14px 16px; }
 }
+
+/* --- Applicant data page --- */
+.admin-applicants-page { max-width:1100px; }
+.admin-applicants-toolbar { display:flex; align-items:center; gap:12px; margin:12px 0 24px; flex-wrap:wrap; }
+.admin-applicant-search, .admin-filter select { height:40px; border:1px solid var(--color-muted-candidate); border-radius:8px; background:var(--color-surface); color:var(--color-ink); }
+.admin-applicant-search { width:292px; display:flex; align-items:center; gap:8px; padding:0 11px; }.admin-applicant-search span { color:var(--color-muted-candidate); font-size:22px; }.admin-applicant-search input { width:100%; border:0; outline:0; background:transparent; color:inherit; font:inherit; }
+.admin-filter select { padding:0 28px 0 11px; font:inherit; }.admin-filter-submit { height:40px; border:1px solid var(--color-primary); border-radius:8px; background:var(--color-primary-btn); color:var(--color-on-primary); padding:0 13px; font-weight:700; }
+.admin-export-button { height:40px; display:inline-flex; align-items:center; padding:0 13px; border:1px solid var(--color-muted-candidate); border-radius:8px; background:var(--color-framing); color:var(--color-ink); font-weight:600; }.admin-export-button:hover { color:var(--color-primary); border-color:var(--color-primary); }.admin-export-or { color:var(--color-muted-candidate); }
+.admin-applicants-card { overflow:hidden; border:1px solid var(--color-muted-candidate); border-radius:10px; background:var(--color-surface); }.admin-applicants-table-wrap { overflow-x:auto; }.admin-applicants-table { width:100%; min-width:820px; border-collapse:collapse; }.admin-applicants-table th,.admin-applicants-table td { padding:14px 20px; border-bottom:1px solid var(--color-border-subtle); text-align:left; }.admin-applicants-table th { white-space:nowrap; }.admin-applicants-table tbody tr:hover { background:var(--color-sky-soft); }.applicant-status { display:inline-block; padding:3px 10px; border:1px solid var(--color-muted-candidate); border-radius:999px; font-size:12px; white-space:nowrap; }.applicant-detail { display:inline-flex; align-items:center; min-height:34px; padding:0 13px; border:1px solid var(--color-border-subtle); border-radius:8px; }.applicant-detail:hover { border-color:var(--color-primary); color:var(--color-primary); }.admin-applicants-pagination { display:flex; align-items:center; justify-content:space-between; padding:14px 20px; color:var(--color-muted-candidate); }
 
 /* --- Curriculum editor page --- */
 .admin-curriculum-page { max-width:1100px; }
