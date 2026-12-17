@@ -15,6 +15,7 @@ class PpdbController extends Controller
     private const JENJANG_OPTIONS = [
         'tk' => [
             'badge' => 'TK',
+            'logo' => 'assets/logo-tk-alam.png',
             'title' => 'Play Group & TK Alam',
             'subtitle' => 'Usia 3,5 – 6 tahun · Mercury & Venus Class',
             'summary' => 'Pengenalan adab, taman sensori, motorik, dan fitrah belajar lewat bermain bersama alam.',
@@ -24,6 +25,7 @@ class PpdbController extends Controller
         ],
         'sd' => [
             'badge' => 'SD',
+            'logo' => 'assets/logo-sd-alam.png',
             'title' => 'Sekolah Dasar Alam',
             'subtitle' => 'Kelas 1 – 6 · Formal (NPSN 69888674)',
             'summary' => 'Pembelajaran berbasis proyek, literasi Al-Qur\'an, dan Empat Pilar Kurikulum SABar.',
@@ -33,6 +35,7 @@ class PpdbController extends Controller
         ],
         'sm' => [
             'badge' => 'SM',
+            'logo' => 'assets/logo-pkbm-alam.png',
             'title' => 'Sekolah Menengah & Kemandirian',
             'subtitle' => 'Setara SMP / SMA · PKBM Alam Purwokerto',
             'summary' => 'Penguatan kepemimpinan, proyek kewirausahaan, magang, dan kemandirian remaja.',
@@ -42,6 +45,7 @@ class PpdbController extends Controller
         ],
         'inklusi' => [
             'badge' => 'SaNGaT',
+            'logo' => 'assets/logo-sabar-mark.png',
             'title' => 'Layanan Pendidikan Inklusi',
             'subtitle' => 'Pendampingan Khusus · Observasi Terpadu',
             'summary' => 'Pendampingan individual bersama fasilitator dan tim inklusi sesuai kebutuhan anak.',

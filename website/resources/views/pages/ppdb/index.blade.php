@@ -41,7 +41,9 @@
               <img src="{{ asset($unit['image']) }}" alt="{{ $unit['title'] }}" width="2400" height="1344" loading="lazy">
             </div>
             <div class="ppdb-unit-top">
-              <span class="ppdb-unit-badge">{{ $unit['badge'] }}</span>
+              <span class="ppdb-unit-logo-wrap">
+                <img src="{{ asset($unit['logo']) }}" alt="Logo {{ $unit['title'] }}" loading="lazy">
+              </span>
               <div>
                 <h3>{{ $unit['title'] }}</h3>
                 <p class="ppdb-unit-sub">{{ $unit['subtitle'] }}</p>

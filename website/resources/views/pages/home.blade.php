@@ -3,6 +3,9 @@
 @section('hero')
   <div class="hero-grid hero-pmb-grid">
     <div class="hero-heading hero-pmb-copy" id="top">
+      <div class="hero-official-brand">
+        <img src="{{ asset('assets/logo-sabar-official.png') }}" alt="Logo Resmi Sekolah Alam Baturraden" width="128" height="64">
+      </div>
       <h1>Sekolah Alam<br>Baturraden</h1>
       <p class="hero-subhead">TK, SD dan Sekolah Kemandirian</p>
       <p class="hero-copy">SABAR School adalah sekolah berwawasan islami yang menginspirasi sistem pendidikan berkualitas melalui pengalaman langsung bersama alam.</p>
@@ -32,7 +35,9 @@
 
       <div class="pmb-unit-list">
         <a class="pmb-unit-row" href="{{ route('ppdb.index', ['jenjang' => 'tk']) }}">
-          <span class="pmb-unit-code">TK</span>
+          <span class="pmb-unit-logo">
+            <img src="{{ asset('assets/logo-tk-alam.png') }}" alt="Logo TK Alam Baturraden" width="52" height="32">
+          </span>
           <span class="pmb-unit-info">
             <strong>Play Group &amp; TK Alam</strong>
             <small>Usia 3,5 – 6 thn · Mercury &amp; Venus Class</small>
@@ -40,7 +45,9 @@
           <span class="pmb-unit-arrow" aria-hidden="true">›</span>
         </a>
         <a class="pmb-unit-row" href="{{ route('ppdb.index', ['jenjang' => 'sd']) }}">
-          <span class="pmb-unit-code">SD</span>
+          <span class="pmb-unit-logo">
+            <img src="{{ asset('assets/logo-sd-alam.png') }}" alt="Logo SD Alam Baturraden" width="52" height="32">
+          </span>
           <span class="pmb-unit-info">
             <strong>Sekolah Dasar</strong>
             <small>Kelas 1 sampai 6 · 4 Pilar Kurikulum</small>
@@ -48,7 +55,9 @@
           <span class="pmb-unit-arrow" aria-hidden="true">›</span>
         </a>
         <a class="pmb-unit-row" href="{{ route('ppdb.index', ['jenjang' => 'sm']) }}">
-          <span class="pmb-unit-code">SM</span>
+          <span class="pmb-unit-logo">
+            <img src="{{ asset('assets/logo-pkbm-alam.png') }}" alt="Logo PKBM Alam Purwokerto" width="56" height="26">
+          </span>
           <span class="pmb-unit-info">
             <strong>Sekolah Menengah &amp; Kemandirian</strong>
             <small>Setara SMP/SMA · PKBM Alam Purwokerto</small>
