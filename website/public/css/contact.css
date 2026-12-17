@@ -21,7 +21,8 @@
 .contact-details dt { color: var(--color-ink); font: 700 13px Arial, sans-serif; }
 .contact-details dd { margin: 6px 0 0; color: var(--color-muted-candidate); font: 14px/1.55 Arial, sans-serif; overflow-wrap: anywhere; }
 .contact-details dd a { color: var(--color-primary); text-decoration: underline; text-underline-offset: 3px; }
-.contact-illustration { display: block; width: 100%; height: auto; aspect-ratio: 425/201; object-fit: cover; margin-top: 29px; border-radius: 10px; }
+.contact-illustration, .contact-map { display: block; width: 100%; height: auto; aspect-ratio: 425/201; object-fit: cover; margin-top: 29px; border-radius: 10px; border: 0; background: var(--color-surface-light); }
+.contact-map { min-height: 220px; }
 @media (max-width: 700px) {
   .contact-heading { height: 140px; padding: 32px 20px; }
   .contact-heading h1 { font-size: 28px; }

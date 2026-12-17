@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5B3DF5">
+  <link rel="icon" href="{{ asset('assets/sabar-logo.jpg') }}">
+  <title>@yield('title', 'Admin Panel') — SABAR</title>
+  <link rel="stylesheet" href="{{ asset('css/theme.css') }}">
+  <link rel="stylesheet" href="{{ asset('css/admin.css') }}">
+</head>
+<body class="admin-body">
+  <a class="skip-link" href="#admin-content">Lewati ke konten utama</a>
+  <div class="admin-shell">
+    <x-admin-header />
+    <div class="admin-main">
+      <x-admin-sidebar />
+      <main id="admin-content" class="admin-content" tabindex="-1">
+        @yield('content')
+        <x-admin-footer />
+      </main>
+    </div>
+  </div>
+  @stack('scripts')
+  <script>
+    // Idle watch: mirrors the server-side 15-minute timeout so an unattended tab
+    // returns to the login page instead of leaving admin data on screen.
+    (function () {
+      var timeout = {{ (int) config('admin.idle_timeout', 15) * 60 * 1000 }};
+      var timer;
+      var loginUrl = {{ Illuminate\Support\Js::from(route('admin.login')) }};
+      function reset() {
+        clearTimeout(timer);
+        timer = setTimeout(function () { window.location.href = loginUrl; }, timeout);
+      }
+      ['pointerdown', 'keydown', 'scroll', 'visibilitychange'].forEach(function (event) {
+        document.addEventListener(event, reset, { passive: true });
+      });
+      reset();
+    })();
+  </script>
+</body>
+</html>

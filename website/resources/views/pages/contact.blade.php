@@ -46,21 +46,33 @@
         <dl class="contact-details">
           <div>
             <dt>Kampus TK &amp; SD Alam Baturraden</dt>
-            <dd>Jl. Raya Baturaden RT.02 RW.05, Perumahan Citra Pesona, Kabupaten Banyumas</dd>
+            <dd>{{ $contact->address }}</dd>
           </div>
           <div>
-            <dt>Kampus PKBM Alam Purwokerto (SM &amp; Kemandirian)</dt>
-            <dd>Jl. Raya Baturraden, RT.01 RW.01 Pabuaran, Kecamatan Purwokerto Utara</dd>
+            <dt>Kontak Resmi Sekolah</dt>
+            <dd>
+              @if ($contact->phone)<a href="tel:{{ preg_replace('/[^0-9+]/', '', $contact->phone) }}">{{ $contact->phone }}</a>@endif
+              @if ($contact->whatsapp) · <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', $contact->whatsapp) }}">WhatsApp {{ $contact->whatsapp }}</a>@endif
+              @if ($contact->email) · <a href="mailto:{{ $contact->email }}">{{ $contact->email }}</a>@endif
+            </dd>
           </div>
           <div>
-            <dt>Legalitas &amp; Akreditasi</dt>
-            <dd>Terdaftar di Kemendikdasmen &amp; Dinas Pendidikan Kab. Banyumas (<a href="/mengenal/legalitas">lihat detail NPSN &amp; akreditasi</a>)</dd>
+            <dt>Jam Operasional</dt>
+            <dd>{{ $contact->hours }}</dd>
           </div>
           <div>
-            <dt>Informasi PPDB &amp; Biaya</dt>
-            <dd><a href="/spmb/biaya">Rincian Biaya Pendidikan</a> · <a href="/spmb/faq">FAQ Pendaftaran</a></dd>
+            <dt>Website &amp; Media Sosial</dt>
+            <dd>
+              @if ($contact->website)<a href="{{ str_starts_with($contact->website, 'http') ? $contact->website : 'https://'.$contact->website }}">{{ $contact->website }}</a>@endif
+              @if ($contact->instagram) · {{ $contact->instagram }}@endif
+              @if ($contact->facebook) · {{ $contact->facebook }}@endif
+              @if ($contact->youtube) · {{ $contact->youtube }}@endif
+            </dd>
           </div>
         </dl>
+        @if ($contact->maps_url)
+          <iframe class="contact-map" src="{{ $contact->maps_url }}" title="Peta lokasi sekolah" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        @endif
         <img class="contact-illustration" src="{{ asset('assets/contact/contact-cartoon-temporary.png') }}" width="850" height="402" alt="Ilustrasi sementara bertema komunikasi: ponsel, percakapan, dan simbol panggilan">
       </div>
     </div>

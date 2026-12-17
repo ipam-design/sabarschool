@@ -1,0 +1,21 @@
+
+ ### Configuration changes
+
+ Removed runtime password hash storage from .env.
+
+ .env now only contains the initial seed credentials:
+
+ ```env
+   ADMIN_EMAIL=admin@topkids.sch.id
+   ADMIN_INITIAL_PASSWORD=change-this-immediately
+ ```
+
+ The initial admin is created by the database seeder:
+
+ ```bash
+   php artisan migrate
+   php artisan db:seed
+ ```
+
+ Change ADMIN_INITIAL_PASSWORD before running the seeder in a real environment.
+

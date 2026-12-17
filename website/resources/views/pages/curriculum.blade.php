@@ -9,6 +9,11 @@
 
 @section('content')
   <div class="curriculum-content">
+    @if ($curriculum ?? null)
+      <section class="curriculum-managed-content" aria-label="Konten kurikulum terkelola">
+        {!! $curriculum->content !!}
+      </section>
+    @else
     <section class="curriculum-intro" aria-labelledby="curriculum-title">
       <div class="curriculum-intro-image">
         <img src="{{ asset('assets/curriculum/curriculum-intro-temporary.jpg') }}" alt="Suasana belajar bersama alam di Sekolah Alam Baturraden" width="960" height="640">
@@ -65,4 +70,5 @@
       <p><a class="curriculum-inline-link" href="/kurikulum/empat-pilar">Baca penjelasan lengkap Empat Pilar Kurikulum SABar ›</a></p>
     </section>
   </div>
+  @endif
 @endsection
