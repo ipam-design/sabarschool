@@ -48,7 +48,7 @@
 
     <div class="ppdb-register-layout">
       <div class="ppdb-form-card">
-        <form action="{{ route('ppdb.store') }}" method="post">
+        <form action="{{ route('ppdb.store') }}" method="post" enctype="multipart/form-data">
           @csrf
           <div class="ppdb-form-grid">
             <div class="ppdb-field is-full">
@@ -67,6 +67,12 @@
               <label for="student_name">Nama Lengkap Calon Siswa *</label>
               <input id="student_name" name="student_name" type="text" value="{{ old('student_name') }}" placeholder="Sesuai Akta Kelahiran" required>
               @error('student_name') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
+
+            <div class="ppdb-field">
+              <label for="nik">NIK Calon Siswa (Opsional)</label>
+              <input id="nik" name="nik" type="text" value="{{ old('nik') }}" placeholder="16 digit NIK sesuai KK">
+              @error('nik') <span class="ppdb-error">{{ $message }}</span> @enderror
             </div>
 
             <div class="ppdb-field">
@@ -119,6 +125,18 @@
               <label for="address">Alamat Domisili Lengkap *</label>
               <textarea id="address" name="address" placeholder="Jalan, RT/RW, Desa/Kelurahan, Kecamatan, Kabupaten" required>{{ old('address') }}</textarea>
               @error('address') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
+
+            <div class="ppdb-field">
+              <label for="photo">Pasfoto Calon Siswa 3x4 (Opsional)</label>
+              <input id="photo" name="photo" type="file" accept="image/*">
+              @error('photo') <span class="ppdb-error">{{ $message }}</span> @enderror
+            </div>
+
+            <div class="ppdb-field">
+              <label for="document_akta">Scan Akta Kelahiran (Opsional, PDF/JPG)</label>
+              <input id="document_akta" name="document_akta" type="file" accept=".pdf,image/*">
+              @error('document_akta') <span class="ppdb-error">{{ $message }}</span> @enderror
             </div>
 
             <div class="ppdb-field is-full">

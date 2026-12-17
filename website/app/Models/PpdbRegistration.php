@@ -3,13 +3,17 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class PpdbRegistration extends Model
 {
     protected $fillable = [
+        'user_id',
         'registration_code',
         'jenjang',
         'student_name',
+        'nik',
         'birth_date',
         'gender',
         'previous_school',
@@ -17,6 +21,8 @@ class PpdbRegistration extends Model
         'parent_phone',
         'parent_email',
         'address',
+        'photo_path',
+        'document_folder',
         'visit_date',
         'notes',
         'status',
@@ -28,6 +34,16 @@ class PpdbRegistration extends Model
             'birth_date' => 'date',
             'visit_date' => 'date',
         ];
+    }
+
+    public function user(): BelongsTo
+    {
+        return $this->belongsTo(User::class);
+    }
+
+    public function documents(): HasMany
+    {
+        return $this->hasMany(PpdbDocument::class);
     }
 
     public function jenjangLabel(): string
@@ -44,9 +60,10 @@ class PpdbRegistration extends Model
     public function statusLabel(): string
     {
         return match ($this->status) {
-            'submitted' => 'Berkas Terkirim — Menunggu Konfirmasi Jadwal Observasi',
+            'submitted' => 'Menunggu Verifikasi — Berkas Terkirim',
             'observation_scheduled' => 'Jadwal Observasi & Wawancara Ditetapkan',
             'accepted' => 'Diterima — Siap Daftar Ulang',
+            'rejected' => 'Tidak Lolos / Dibatalkan',
             default => ucfirst($this->status),
         };
     }

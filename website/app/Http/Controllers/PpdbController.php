@@ -2,7 +2,9 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\PpdbDocument;
 use App\Models\PpdbRegistration;
+use App\Models\PpdbSetting;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -74,6 +76,7 @@ class PpdbController extends Controller
         $validated = $request->validate([
             'jenjang' => ['required', 'in:tk,sd,sm,inklusi'],
             'student_name' => ['required', 'string', 'max:120'],
+            'nik' => ['nullable', 'string', 'max:20'],
             'birth_date' => ['required', 'date', 'before:today'],
             'gender' => ['required', 'in:L,P'],
             'previous_school' => ['nullable', 'string', 'max:120'],
@@ -83,6 +86,8 @@ class PpdbController extends Controller
             'address' => ['required', 'string', 'max:500'],
             'visit_date' => ['nullable', 'date', 'after_or_equal:today'],
             'notes' => ['nullable', 'string', 'max:500'],
+            'photo' => ['nullable', 'image', 'max:2048'],
+            'document_akta' => ['nullable', 'file', 'mimes:pdf,jpg,jpeg,png', 'max:4096'],
         ], [
             'jenjang.required' => 'Silakan pilih jenjang yang dituju.',
             'student_name.required' => 'Nama lengkap calon siswa wajib diisi.',
@@ -97,11 +102,36 @@ class PpdbController extends Controller
             $code = 'PPDB-2026-' . strtoupper(Str::random(5));
         } while (PpdbRegistration::query()->where('registration_code', $code)->exists());
 
+        $setting = PpdbSetting::current();
+        $disk = $setting->upload_disk ?: 'local';
+        $folder = $setting->uploadPathFor($code);
+
+        $photoPath = null;
+        if ($request->hasFile('photo')) {
+            $photoPath = $request->file('photo')->store($folder, $disk);
+        }
+
+        unset($validated['photo'], $validated['document_akta']);
+
         $registration = PpdbRegistration::create([
             ...$validated,
+            'user_id' => $request->user()?->id,
             'registration_code' => $code,
+            'photo_path' => $photoPath,
+            'document_folder' => $folder,
             'status' => 'submitted',
         ]);
+
+        if ($request->hasFile('document_akta')) {
+            $file = $request->file('document_akta');
+            PpdbDocument::create([
+                'ppdb_registration_id' => $registration->id,
+                'document_type' => 'akta_kelahiran',
+                'file_path' => $file->store($folder, $disk),
+                'original_name' => $file->getClientOriginalName(),
+                'is_verified' => false,
+            ]);
+        }
 
         return redirect()
             ->route('ppdb.status', ['code' => $registration->registration_code])
