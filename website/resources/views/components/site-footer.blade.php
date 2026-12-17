@@ -2,7 +2,7 @@
   <div class="footer-grid" data-spec-id="footer-links-and-contact-groups-16">
     <div class="footer-brand">
       <a class="brand" href="{{ route('home') }}">
-        <img class="brand-logo" src="{{ asset('assets/sabar-logo.jpg') }}" alt="" width="36" height="36">
+        <img class="brand-logo" src="{{ asset('assets/logo-sabar-official.png') }}" alt="" width="36" height="36">
         <span class="brand-text">SABar<span>.</span></span>
       </a>
       <p>Sekolah Alam Baturraden — tumbuh bersama alam, berakhlak, dan mandiri.</p>

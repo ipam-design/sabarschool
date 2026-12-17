@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#6C3DD6">
-  <link rel="icon" href="{{ asset('assets/sabar-logo.jpg') }}">
+  <link rel="icon" href="{{ asset('assets/logo-sabar-official.png') }}">
   <title>@yield('title', 'Sekolah Alam Baturraden (SABar) — Belajar Bersama Alam')</title>
   <script>
     (function () {
