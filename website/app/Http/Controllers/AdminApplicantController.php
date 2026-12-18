@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Http\Response;
 use Illuminate\Support\Carbon;
@@ -27,6 +28,32 @@ class AdminApplicantController extends Controller
         $statuses = DB::table('ppdb_students')->whereNotNull('status_pendaftaran')->distinct()->orderBy('status_pendaftaran')->pluck('status_pendaftaran');
 
         return view('pages.admin-applicants', compact('applicants', 'levels', 'statuses', 'filters'));
+    }
+
+    public function show(int $student): View
+    {
+        $studentRecord = DB::table('ppdb_students')->where('id', $student)->first();
+        abort_if($studentRecord === null, 404);
+
+        $account = DB::table('ppdb_accounts')->where('id', $studentRecord->ppdb_account_id)->first();
+        $registration = DB::table('ppdb_registrations')->where('ppdb_student_id', $studentRecord->id)->first();
+
+        return view('pages.admin-applicant-show', compact('studentRecord', 'account', 'registration'));
+    }
+
+    public function updateStatus(Request $request, int $student): RedirectResponse
+    {
+        $data = $request->validate([
+            'status_pendaftaran' => ['required', 'in:draft,menunggu_verifikasi,diterima,ditolak'],
+        ]);
+
+        $updated = DB::table('ppdb_students')->where('id', $student)->update([
+            'status_pendaftaran' => $data['status_pendaftaran'],
+            'updated_at' => now(),
+        ]);
+        abort_unless($updated > 0, 404);
+
+        return redirect()->route('admin.applicants.show', $student)->with('status', 'Status pendaftaran berhasil diperbarui.');
     }
 
     public function export(Request $request): Response
@@ -58,6 +85,7 @@ class AdminApplicantController extends Controller
         return DB::table('ppdb_students')
             ->leftJoin('ppdb_accounts', 'ppdb_students.ppdb_account_id', '=', 'ppdb_accounts.id')
             ->select([
+                'ppdb_students.id',
                 'ppdb_accounts.nomor_akun',
                 'ppdb_students.no_pendaftaran',
                 'ppdb_students.nama_lengkap',

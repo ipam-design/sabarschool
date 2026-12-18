@@ -39,6 +39,8 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::put('pengaturan-ppdb', [AdminPpdbSettingController::class, 'update'])->name('settings.update');
         Route::get('data-pendaftar', [AdminApplicantController::class, 'index'])->name('applicants');
         Route::get('data-pendaftar/export', [AdminApplicantController::class, 'export'])->name('applicants.export');
+        Route::get('data-pendaftar/{student}', [AdminApplicantController::class, 'show'])->whereNumber('student')->name('applicants.show');
+        Route::put('data-pendaftar/{student}', [AdminApplicantController::class, 'updateStatus'])->whereNumber('student')->name('applicants.update');
         Route::get('persyaratan-dokumen', [AdminDocumentController::class, 'index'])->name('documents');
         Route::get('kontak-sekolah', [AdminContactController::class, 'edit'])->name('contacts');
         Route::put('kontak-sekolah', [AdminContactController::class, 'update'])->name('contacts.update');
