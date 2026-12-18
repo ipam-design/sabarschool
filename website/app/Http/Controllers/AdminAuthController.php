@@ -20,13 +20,15 @@ class AdminAuthController extends Controller
 
     public function showLogin(Request $request): View
     {
+        $mailFailed = false;
         if (! $request->session()->has(self::OTP_KEY)) {
-            $this->issueOtp($request);
+            $mailFailed = ! $this->issueOtp($request);
         }
 
         return view('pages.admin-login', [
             'adminEmail' => (string) config('admin.seed_email'),
             'otpExpiresIn' => $this->otpSecondsRemaining($request),
+            'mailFailed' => $mailFailed,
         ]);
     }
 
@@ -37,7 +39,9 @@ class AdminAuthController extends Controller
             return back()->withErrors(['otp' => 'Terlalu banyak permintaan token. Coba lagi nanti.']);
         }
         RateLimiter::hit($key, (int) config('admin.otp_resend_cooldown', 60));
-        $this->issueOtp($request);
+        if (! $this->issueOtp($request)) {
+            return back()->withErrors(['otp' => 'Gagal mengirim token ke email. Periksa pengaturan email server.']);
+        }
 
         return redirect()->route('admin.login')->with('status', 'Token keamanan telah dikirim ke email admin.');
     }
@@ -153,18 +157,26 @@ class AdminAuthController extends Controller
         return redirect()->route('admin.login')->with('status', 'Password berhasil diperbarui. Silakan masuk.');
     }
 
-    private function issueOtp(Request $request): void
+    private function issueOtp(Request $request): bool
     {
         $code = str_pad((string) random_int(0, 999999), 6, '0', STR_PAD_LEFT);
         $ttl = max(30, (int) config('admin.otp_ttl', 120));
+        try {
+            Mail::raw("Kode OTP login admin SABAR: {$code}\n\nBerlaku {$ttl} detik.", function ($message): void {
+                $message->to((string) config('admin.seed_email'))->subject('SABAR — Token keamanan admin');
+            });
+        } catch (\Throwable $e) {
+            \Illuminate\Support\Facades\Log::error('Admin OTP mail failed: '.$e->getMessage());
+            return false;
+        }
+
         $request->session()->put(self::OTP_KEY, [
             'code' => $code,
             'expires_at' => now()->addSeconds($ttl)->timestamp,
         ]);
-        Mail::raw("Kode OTP login admin SABAR: {$code}\n\nBerlaku {$ttl} detik.", function ($message): void {
-            $message->to((string) config('admin.seed_email'))->subject('SABAR — Token keamanan admin');
-        });
         $request->session()->put('admin.otp.sent_at', now()->timestamp);
+
+        return true;
     }
 
     private function otpMatches(Request $request, string $given): bool

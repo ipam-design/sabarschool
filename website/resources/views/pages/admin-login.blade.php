@@ -4,7 +4,7 @@
 
 @section('content')
   <div class="admin-login-brand">
-    <img src="{{ asset('assets/sabar-logo.jpg') }}" alt="" width="78" height="78">
+    <img src="{{ asset('assets/logo-sabar-mark.png') }}" alt="" width="78" height="78">
     <div><strong>SABAR SCHOOL<br>ADMIN PANEL</strong><span>Masuk ke Panel Administrasi</span></div>
   </div>
 
@@ -19,6 +19,13 @@
       <div class="admin-alert admin-alert--error" role="alert">
         <span aria-hidden="true">!</span>
         <p>{{ $errors->first('login') }}</p>
+      </div>
+    @endif
+
+    @if (! empty($mailFailed))
+      <div class="admin-alert admin-alert--error" role="alert">
+        <span aria-hidden="true">!</span>
+        <p>Gagal mengirim token ke email admin. Periksa konfigurasi SMTP server.</p>
       </div>
     @endif
 

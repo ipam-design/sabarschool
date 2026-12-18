@@ -1,6 +1,6 @@
 <aside class="admin-sidebar" id="admin-sidebar">
   <a class="admin-brand" href="{{ route('admin.dashboard') }}" aria-label="Dashboard admin SABAR">
-    <img src="{{ asset('assets/sabar-logo.jpg') }}" alt="" width="40" height="40">
+    <img src="{{ asset('assets/logo-sabar-mark.png') }}" alt="" width="40" height="40">
     <span><strong>SABAR</strong><small>well-being ADMIN</small></span>
   </a>
   <nav aria-label="Navigasi admin">

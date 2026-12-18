@@ -13,6 +13,12 @@ class EnsureAdminAuthenticated
 
     public function handle(Request $request, Closure $next): Response
     {
+        // TEMPORARY bypass requested for local development. Remove this block
+        // and set ADMIN_AUTH_BYPASS=false once email/OTP delivery is sorted out.
+        if (config('admin.auth_bypass')) {
+            return $next($request);
+        }
+
         if (! Auth::guard('admin')->check()) {
             return $request->expectsJson()
                 ? response()->json(['message' => 'Unauthenticated.'], 401)
