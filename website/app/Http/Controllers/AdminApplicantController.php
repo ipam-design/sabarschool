@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Http\Response;
@@ -52,11 +53,53 @@ class AdminApplicantController extends Controller
         ]);
     }
 
+    public function show(int $id): View
+    {
+        $student = DB::table('ppdb_students')->where('id', $id)->first();
+        abort_if($student === null, 404);
+
+        $account = DB::table('ppdb_accounts')->where('id', $student->ppdb_account_id)->first();
+        $registration = DB::table('ppdb_registrations')->where('ppdb_student_id', $student->id)->first();
+
+        return view('pages.admin-applicant-show', compact('student', 'account', 'registration'));
+    }
+
+    public function updateStatus(Request $request, int $id): RedirectResponse
+    {
+        $exists = DB::table('ppdb_students')->where('id', $id)->exists();
+        abort_unless($exists, 404);
+
+        $data = $request->validate([
+            'status_pendaftaran' => ['required', 'in:draft,menunggu_verifikasi,diterima,ditolak'],
+        ]);
+
+        DB::table('ppdb_students')->where('id', $id)->update([
+            'status_pendaftaran' => $data['status_pendaftaran'],
+            'updated_at' => now(),
+        ]);
+
+        return redirect()
+            ->route('admin.applicants.show', $id)
+            ->with('status', 'Status pendaftaran berhasil diperbarui menjadi '.$this->statusLabel($data['status_pendaftaran']).'.');
+    }
+
+    private function statusLabel(string $status): string
+    {
+        return match ($status) {
+            'draft' => 'Draft',
+            'menunggu_verifikasi' => 'Menunggu Verifikasi',
+            'diterima' => 'Diterima',
+            'ditolak' => 'Ditolak',
+            default => ucfirst($status),
+        };
+    }
+
     private function query(array $filters)
     {
         return DB::table('ppdb_accounts')
-            ->join('ppdb_students', 'ppdb_students.account_id', '=', 'ppdb_accounts.id')
+            ->join('ppdb_students', 'ppdb_students.ppdb_account_id', '=', 'ppdb_accounts.id')
             ->select([
+                'ppdb_students.id',
                 'ppdb_accounts.nomor_akun',
                 'ppdb_students.no_pendaftaran',
                 'ppdb_students.nama_lengkap',

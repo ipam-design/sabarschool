@@ -192,3 +192,50 @@ body.admin-body { margin: 0; background: var(--color-surround); color: var(--col
 .admin-logout { margin-left:6px; }
 .admin-logout button { min-height:34px; padding:0 12px; border:1px solid var(--color-border-subtle); border-radius:999px; background:var(--color-framing); color:var(--color-ink); font-size:12px; font-weight:700; }
 .admin-logout button:hover { border-color:var(--color-coral); color:var(--color-coral); }
+
+/* --- Applicant detail page --- */
+.admin-applicant-detail-page { max-width:1100px; }
+.admin-applicant-detail-head { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; margin:12px 0 18px; }
+.admin-applicant-detail-head h2 { margin:0; font:700 22px/1.3 Arial,sans-serif; }
+.admin-applicant-detail-head p { margin:3px 0 0; color:var(--color-muted-candidate); font-size:13px; }
+.admin-detail-card { margin-bottom:16px; padding:20px; border:1px solid var(--color-muted-candidate); border-radius:10px; background:var(--color-surface); }
+.admin-detail-card h3 { margin:0 0 14px; font:600 16px/1.3 Arial,sans-serif; }
+.admin-detail-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 16px; }
+.admin-form-field--wide { grid-column:1 / -1; }
+.admin-applicant-detail-form .admin-form-field input[readonly],
+.admin-applicant-detail-form .admin-form-field textarea[readonly] { background:var(--color-surface-light); color:var(--color-ink); }
+.admin-applicant-detail-form .admin-form-field select { width:100%; min-height:42px; padding:9px 11px; border:1px solid var(--color-muted-candidate); border-radius:9px; background:var(--color-surface); color:var(--color-ink); font:inherit; }
+.admin-applicant-detail-form .admin-form-field select:focus { outline:0; border-color:var(--color-primary); box-shadow:0 0 0 3px #5b3df51c; }
+.admin-applicant-status-row { display:flex; align-items:flex-end; gap:14px; }
+.admin-applicant-status-row .admin-form-field { flex:1; max-width:420px; }
+.admin-detail-hint { margin:12px 0 0; color:var(--color-muted-candidate); font-size:13px; }
+.admin-detail-hint .applicant-status { margin-left:4px; }
+@media (max-width: 760px) {
+  .admin-applicant-detail-head { flex-direction:column; }
+  .admin-detail-grid { grid-template-columns:1fr; }
+  .admin-applicant-status-row { flex-direction:column; align-items:stretch; }
+  .admin-applicant-status-row .admin-form-field { max-width:none; }
+}
+
+/* --- Theme alignment overrides --- */
+.admin-body { background:var(--color-surround); color:var(--color-ink); }
+.admin-shell { background:var(--color-surface); }
+.admin-header, .admin-sidebar, .admin-content, .admin-footer { border-color:var(--color-border-subtle); }
+.admin-header { background:var(--color-header-bg); color:var(--color-ink); }
+.admin-sidebar { background:var(--color-surface); }
+.admin-content { background:var(--color-surface-light); }
+.admin-brand img { border:1px solid var(--color-border-subtle); border-radius:10px; box-shadow:0 4px 10px #28164c12; }
+.admin-sidebar nav a.is-active { background:var(--color-sky-soft); color:var(--color-primary); box-shadow:inset 3px 0 var(--color-primary); }
+.admin-sidebar nav a:hover { background:var(--color-sky-soft); }
+.admin-header h1, .admin-dashboard-heading h2, .admin-applicant-detail-head h2 { font-family:Georgia,'Times New Roman',serif; }
+.admin-news-table-card, .admin-applicants-card, .admin-documents-card, .admin-detail-card, .admin-contact-card, .admin-curriculum-card, .admin-ppdb-card, .admin-dashboard-panel, .admin-dashboard-stats article { box-shadow:0 8px 24px #5b3df50b; border-color:var(--color-border-subtle); }
+.admin-news-table th, .admin-applicants-table th, .admin-documents-table th { background:var(--color-surface-light); }
+.admin-news-table tbody tr:hover, .admin-applicants-table tbody tr:hover, .admin-documents-table tbody tr:hover { background:var(--color-sky-soft); }
+.admin-form-field input, .admin-form-field select, .admin-form-field textarea, .admin-applicant-search, .admin-filter select, .admin-document-search, .admin-news-search { border-color:var(--color-border-subtle); background:var(--color-framing); }
+.admin-primary-button, .admin-filter-submit { background:var(--color-primary-btn); border-color:var(--color-primary-btn); color:var(--color-on-primary); }
+.admin-primary-button:hover, .admin-filter-submit:hover { background:var(--color-primary); }
+.admin-secondary-button, .admin-export-button, .admin-add-button { border-color:var(--color-border-subtle); background:var(--color-framing); }
+.admin-alert--error { border-color:var(--color-coral); background:var(--color-sun-soft); color:var(--color-ink); }
+.admin-alert--success { border-color:var(--color-mint); background:var(--color-surface-light); }
+.admin-footer { background:linear-gradient(140deg,var(--color-panel),var(--color-panel-light)); color:var(--color-on-dark); }
+@media (max-width:760px) { .admin-header { background:var(--color-header-bg-scrolled); } }

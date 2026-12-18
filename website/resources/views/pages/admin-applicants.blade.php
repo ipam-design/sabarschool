@@ -21,7 +21,7 @@
         <thead><tr><th>No. Pendaftaran</th><th>Nama Lengkap</th><th>Jenjang</th><th>Tanggal Daftar</th><th>Status</th><th>Aksi</th></tr></thead>
         <tbody>
           @forelse($applicants as $applicant)
-            <tr><td data-label="No. Pendaftaran">{{ $applicant->no_pendaftaran }}</td><td data-label="Nama Lengkap">{{ $applicant->nama_lengkap }}</td><td data-label="Jenjang">{{ $applicant->jenjang }}</td><td data-label="Tanggal Daftar">{{ optional($applicant->created_at)->format('d M Y') }}</td><td data-label="Status"><span class="applicant-status">{{ $applicant->status_pendaftaran }}</span></td><td data-label="Aksi"><a class="applicant-detail" href="#">Detail</a></td></tr>
+            <tr><td data-label="No. Pendaftaran">{{ $applicant->no_pendaftaran }}</td><td data-label="Nama Lengkap">{{ $applicant->nama_lengkap }}</td><td data-label="Jenjang">{{ $applicant->jenjang }}</td><td data-label="Tanggal Daftar">{{ optional($applicant->created_at)->format('d M Y') }}</td><td data-label="Status"><span class="applicant-status">{{ $applicant->status_pendaftaran }}</span></td><td data-label="Aksi"><a class="applicant-detail" href="{{ route('admin.applicants.show', $applicant->id) }}">Detail</a></td></tr>
           @empty
             <tr><td class="news-empty" colspan="6">Belum ada data pendaftar.</td></tr>
           @endforelse

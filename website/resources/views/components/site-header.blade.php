@@ -1,7 +1,7 @@
 @php($nav = \App\Support\Navigation::main())
 <header class="site-header" data-spec-id="site-brand-and-navigation-01" data-nav>
   <a class="brand" href="{{ url('/') }}" aria-label="Beranda SABar">
-    <img class="brand-logo" src="{{ asset('assets/sabar-logo.jpg') }}" alt="" width="34" height="34">
+    <img class="brand-logo" src="{{ asset('assets/logo-sabar-mark.png') }}" alt="" width="34" height="34">
     <span class="brand-text">SABar<span>.</span></span>
   </a>
 
